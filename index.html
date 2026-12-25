@@ -686,14 +686,14 @@ const S=[
  ex:[{l:'ar',w:'هيك',r:'hēk',ipa:'heːk',g:'like this',f:'ه'},{l:'ar',w:'هون',r:'hōn',ipa:'hoːn',g:'here',f:'ه'}],rel:['hh','x']},
 {id:'jzh',sym:'ʒ',name:'Levantine J (jīm)',desc:'voiced postalveolar fricative',cat:'c',place:[4],langs:['ar'],st:'tricky',
  anchor:'English has it as the "s" in "measure" or "vision", but never at the start of a word.',
- how:['Say "measure" and hold the middle sound.','Now start words with it: جميل ʒamīl.','Don\'t add a "d" in front. That would be [dʒ], like English "j", which is what MSA and many Jordanians and Palestinians use.'],
+ how:['Say "measure" and hold the middle sound.','Now start words with it: جميل ʒamīl.','Don\'t add a "d" in front. That would be [dʒ], like English "j", which is what Standard Arabic and some cities, such as Amman and Aleppo, use.'],
  ex:[{l:'ar',w:'جميل',r:'jamīl',ipa:'ʒamiːl',g:'beautiful',f:'ج'},{l:'ar',w:'جاي',r:'jāy',ipa:'ʒaːj',g:'coming',f:'ج'},{l:'ar',w:'رجّال',r:'rijjāl',ipa:'riʒʒaːl',g:'man',f:'ج'}],
- note:'Syrian and Lebanese speakers say ج as [ʒ]. Many Palestinians and Jordanians say [dʒ], and Egyptians say [ɡ].',rel:['h']},
+ note:'Damascus, Beirut, Jerusalem and Haifa say ج as [ʒ]. Amman, Hebron and Aleppo say [dʒ], and Egyptians say [ɡ].',rel:['h']},
 // ----- vowels -----
 {id:'vi',sym:'i',name:'Pure "ee"',desc:'close front unrounded vowel',cat:'v',vx:[0,0],langs:['es','zh','ar'],st:'tricky',
  anchor:'English "ee" in "see", but shorter and without gliding into a y.',
  how:['Spread your lips, put your tongue high and forward, and hold it still.'],
- ex:[{l:'es',w:'sí',ipa:'si',g:'yes',f:'í'},{l:'zh',w:'一',r:'yī',ipa:'i˥',g:'one',f:'i'},{l:'ar',w:'بِنْت',r:'bint',ipa:'bint',g:'girl',f:'ِ'}],rel:['vy','ve']},
+ ex:[{l:'es',w:'sí',ipa:'si',g:'yes',f:'í'},{l:'zh',w:'一',r:'yī',ipa:'i˥',g:'one',f:'i'},{l:'ar',w:'تين',r:'tīn',ipa:'tiːn',g:'figs',f:'ي'}],rel:['vy','ve']},
 {id:'vy',sym:'y',name:'Pinyin ü',desc:'close front rounded vowel',cat:'v',vx:[0,0],round:true,langs:['zh'],st:'new',
  anchor:'English has no equivalent. It\'s like French "tu" or German "über".',
  how:['Say "ee" and hold your tongue exactly where it is.','Now round your lips tightly, as if for "oo". Don\'t move your tongue.'],
@@ -753,7 +753,7 @@ const SEGS={
 const MAPS={
  es:{title:'Spanish letters',rows:[['b, v','[b] after a pause or m/n; [β] elsewhere','pu|beta'],['d','[d̪] after a pause or n/l; [ð] elsewhere','td|eth'],['g (+a,o,u)','[ɡ] after a pause or n; [ɣ] elsewhere','gh'],['j, g (+e,i)','[x]','x'],['ñ','[ɲ]','ny'],['r / rr','[ɾ] tap / [r] trill (word-initial r is trilled)','tap|r'],['ll, y','[ʝ] (Argentina: [ʃ])','yy'],['c (+e,i), z','[s] in Latin America / [θ] in Spain','th'],['p, t, k','unaspirated, t dental','pu|td'],['h','silent',''],['a e i o u','pure vowels, no glides','va|ve|vi|vo|vu']]},
  zh:{title:'Pinyin',rows:[['b / p','[p] / [pʰ]','pu|ph'],['d / t','[t] / [tʰ]','pu|ph'],['g / k','[k] / [kʰ]','pu|ph'],['z / c','[ts] / [tsʰ]','ts|tsh'],['zh / ch','[ʈʂ] / [ʈʂʰ]','tsr|tsrh'],['sh / r','[ʂ] / [ɻ]','sr|rr'],['j / q / x','[tɕ] / [tɕʰ] / [ɕ]','tc|tch|xx'],['h','[x]','x'],['ü (and u after j q x y)','[y]','vy'],['e','[ɤ] alone; [ə] in -en, -eng','vgam|vschwa'],['-i after z c s zh ch sh r','[ɨ] buzzy vowel','vbuzz']]},
- ar:{title:'Arabic letters (Levantine)',rows:[['ء أ','[ʔ]','gs'],['ق','[ʔ] in everyday speech; [q] in formal words','gs|q'],['ت / ط','[t̪] / [tˤ]','td|emt'],['د / ض','[d̪] / [dˤ]','td|emd'],['س / ص','[s] / [sˤ]','ems'],['ث','[t] or [s] (MSA [θ])','th'],['ذ','[d] or [z] (MSA [ð])','eth'],['ظ','[zˤ] (MSA [ðˤ])','emz'],['ج','[ʒ] in Syria and Lebanon; [dʒ] in Jordan and Palestine','jzh'],['ه / ح / خ','[h] / [ħ] / [x]','h|hh|x'],['ع','[ʕ]','ain'],['غ','[ɣ] (often [ʁ])','gh'],['ر','[r] or [ɾ]','r'],['ي و (in the middle)','often [eː] [oː]','ve|vo'],['ا و ي (long)','[aː] [uː] [iː]','va|vu|vi']]}
+ ar:{title:'Arabic letters (Levantine)',rows:[['ء أ','[ʔ]','gs'],['ق','[ʔ] in the cities; [ɡ] or [k] in some regions; [q] in formal words','gs|q'],['ت / ط','[t̪] / [tˤ]','td|emt'],['د / ض','[d̪] / [dˤ]','td|emd'],['س / ص','[s] / [sˤ]','ems'],['ث','[t] or [s] (MSA [θ])','th'],['ذ','[d] or [z] (MSA [ð])','eth'],['ظ','[zˤ] (MSA [ðˤ])','emz'],['ج','[ʒ] in Damascus, Beirut and Jerusalem; [dʒ] in Amman and Aleppo','jzh'],['ه / ح / خ','[h] / [ħ] / [x]','h|hh|x'],['ع','[ʕ]','ain'],['غ','[ɣ] (often [ʁ])','gh'],['ر','[r] or [ɾ]','r'],['ي و (in the middle)','often [eː] [oː]','ve|vo'],['ا و ي (long)','[aː] [uː] [iː]','va|vu|vi']]}
 };
 
 // ---------- STORAGE ----------
@@ -1757,9 +1757,9 @@ lw('zh',[['妈','ma˥','mom','mā'],['麻','ma˧˥','hemp','má'],['马','ma˨˩
  ['不是','pu˧˥ ʂɨ˥˩','is not','bú shì'],['不对','pu˧˥ tweɪ˥˩','not right','bú duì'],['不好','pu˥˩ xaʊ˨˩˦','not good','bù hǎo'],['不来','pu˥˩ laɪ˧˥','not coming','bù lái'],['一个','i˧˥ kə','one (of something)','yí ge'],['一天','i˥˩ tʰjɛn˥','one day','yì tiān'],['一年','i˥˩ njɛn˧˥','one year','yì nián'],['一起','i˥˩ tɕʰi˨˩˦','together','yìqǐ'],['第一','ti˥˩ i˥','first','dì yī'],
  ['盘','pʰan˧˥','plate','pán'],['旁','pʰɑŋ˧˥','side','páng'],['陈','ʈʂʰən˧˥','Chen (surname)','chén'],['成','ʈʂʰəŋ˧˥','to become','chéng'],['金','tɕin˥','gold','jīn'],['京','tɕiŋ˥','capital','jīng'],['对','tweɪ˥˩','correct','duì'],['春','ʈʂʰwən˥','spring','chūn'],['六','ljoʊ˥˩','six','liù'],['月','ɥɛ˥˩','moon; month','yuè'],['风','fəŋ˥','wind','fēng'],
  ['哪儿','nɑɻ˨˩˦','where','nǎr'],['一点儿','i˥˩ tjɑɻ˨˩˦','a little','yìdiǎnr'],['玩儿','wɑɻ˧˥','to play','wánr']]);
-lw('ar',[['مرة','mara','woman','mara'],['مرّة','marra','once; a time','marra'],['علم','ʕalam','flag','ʿalam'],['علّم','ʕallam','he taught','ʿallam'],['حمام','ħamaːm','pigeons','ḥamām'],['حمّام','ħammaːm','bathroom','ḥammām'],['جمل','ʒamal','camel','jamal'],['جمال','ʒamaːl','beauty','jamāl'],['كتب','katab','he wrote','katab'],['كاتب','kaːteb','writer','kāteb'],
+lw('ar',[['بِنْت','bint','girl','bint'],['مرة','mara','woman','mara'],['مرّة','marra','once; a time','marra'],['علم','ʕalam','flag','ʿalam'],['علّم','ʕallam','he taught','ʿallam'],['حمام','ħamaːm','pigeons','ḥamām'],['حمّام','ħammaːm','bathroom','ḥammām'],['جمل','ʒamal','camel','jamal'],['جمال','ʒamaːl','beauty','jamāl'],['كتب','katab','he wrote','katab'],['كاتب','kaːteb','writer','kāteb'],
  ['البيت','ilbeːt','the house','il-bēt'],['الباب','ilbaːb','the door','il-bāb'],['الكتاب','liktaːb','the book','li-ktāb'],['الشمس','iʃʃams','the sun','iš-šams'],['النور','innuːr','the light','in-nūr'],['الدار','id̪d̪aːr','the home','id-dār'],
- ['دهب','d̪ahab','gold','dahab'],['ضهر','dˤuhr','noon','ḍuhr'],['ضو','dˤoː','light','ḍō'],['كبير','kbiːr','big','kbīr'],['مدرسة','ˈmadrase','school','madrase'],['مكتبة','ˈmaktabe','library','maktabe'],['بيروت','beːˈruːt','Beirut','bēyrūt']]);
+ ['دهب','d̪ahab','gold','dahab'],['ضهر','dˤahr','back (of the body)','ḍahr'],['ضو','dˤaww','light','ḍaww'],['كبير','kbiːr','big','kbīr'],['مدرسة','ˈmadrase','school','madrase'],['مكتبة','ˈmaktabe','library','maktabe'],['بيروت','beːˈruːt','Beirut','bēyrūt']]);
 // Standard Arabic recordings (earlier MSA voice) for the comparison lesson
 lw('ar',[['قَلْب','qalb','heart (MSA)','qalb'],['ثَلاثة','θalaːθa','three (MSA)','thalātha'],['ذَهَب','ðahab','gold (MSA)','dhahab'],['ظُهْر','ðˤuhr','noon (MSA)','ẓuhr'],['جَمِيل','dʒamiːl','beautiful (MSA)','jamīl'],['عَيْن','ʕajn','eye (MSA)','ʿayn'],['صَيْف','sˤajf','summer (MSA)','ṣayf'],['ضَوْء','dˤawʔ','light (MSA)','ḍawʾ']]);
 lw('en',[['say (EN)','seɪ','say'],['may (EN)','meɪ','may'],['day (EN)','deɪ','day'],['see (EN)','si','see'],['no (EN)','noʊ','no'],['low (EN)','loʊ','low'],['two (EN)','tʰu','two'],['father (EN)','ˈfɑðɚ','father'],['banana (EN)','bəˈnænə','banana'],
@@ -1784,9 +1784,9 @@ lw('ar',[['هرم','haram','pyramid','haram'],['حرم','ħaram','sanctuary','�
  ['تاب','taːb','repented','tāb'],['طاب','tˤaːb','became pleasant','ṭāb'],['توب','toːb','garment','tōb'],['طوب','tˤoːb','bricks','ṭōb'],['سدّ','sadd','dam','sadd'],['صدّ','sˤadd','pushed back','ṣadd'],['دلّ','dall','pointed out','dall'],['ضلّ','dˤall','kept on','ḍall'],
  ['عامل','ʕaːmel','worker','ʿāmel'],['خبز','xebez','bread','khebez'],['مطبخ','matˤbax','kitchen','maṭbakh'],['شغل','ʃeɣel','work','sheghel'],['مشغول','maʃˈɣuːl','busy','mashghūl'],['ولد','walad','boy','walad'],['ورد','ward','roses','ward'],['جوّا','ʒuwwa','inside','juwwa'],
  ['سيّارة','sajjaːra','car','sayyāra'],['قهوة','ʔahwe','coffee','ʾahwe'],['قال','ʔaːl','he said','ʾāl'],['دقيقة','dʔiːʔa','minute','dʾīʾa'],['القدس','ilʔuds','Jerusalem','il-ʾuds'],['قمر','ʔamar','moon','ʾamar'],['كبيرة','kbiːre','big (f.)','kbīre'],['بيضة','beːdˤa','egg','bēḍa'],
- ['ساعة','saːʕa','hour; watch','sāʿa'],['شجرة','ʃaʒara','tree','shajara'],['ذكي','zaki','smart','zaki'],['ثقافة','saʔaːfe','culture','saʾāfe'],['كتاب','ktaːb','book','ktāb'],['مكتب','ˈmaktab','office','maktab'],
+ ['ساعة','saːʕa','hour; watch','sāʿa'],['شجرة','ʃaʒara','tree','shajara'],['ذكي','zaki','smart','zaki'],['ثقافة','saqaːfe','culture','saqāfe'],['كتاب','ktaːb','book','ktāb'],['مكتب','ˈmaktab','office','maktab'],
  ['بالبيت','bilbeːt','at home','bil-bēt'],['بنت كبيرة','bint ikbiːre','a big girl','bint ikbīre'],['من بيروت','mim beːruːt','from Beirut','mim bērūt'],['شو عم تعمل؟','ʃuː ʕam taʕmel','What are you doing?','shū ʿam taʿmel?'],['وين رايح؟','weːn raːjeħ','Where are you going?','wēn rāyeḥ?'],
- ['بدّي قهوة','biddi ʔahwe','I want coffee','biddi ʾahwe'],['ما بعرف','ma baʕref',"I don't know",'ma baʿref'],['الحمد لله','ilħamdilla','thank God','il-ḥamdilla'],['إن شاء الله','inʃaˈlla','God willing','inshalla'],['تشرّفنا','tʃarrafna','nice to meet you','tsharrafna'],['كيف حالك؟','keːf ħaːlak','How are you?','kēf ḥālak?']]);
+ ['بدّي قهوة','biddi ʔahwe','I want coffee','biddi ʾahwe'],['ما بعرف','ma baʕref',"I don't know",'ma baʿref'],['الحمد لله','ilħamdilla','thank God','il-ḥamdilla'],['إن شاء الله','inˈʃalla','God willing','inshalla'],['تشرّفنا','tʃarrafna','nice to meet you','tsharrafna'],['كيف حالك؟','keːf ħaːlak','How are you?','kēf ḥālak?']]);
 lw('zh',[['叫', 'tɕjaʊ˥˩', 'to call', 'jiào'], ['小', 'ɕjaʊ˨˩˦', 'small', 'xiǎo'], ['想', 'ɕjɑŋ˨˩˦', 'to want; to think', 'xiǎng'], ['两', 'ljɑŋ˨˩˦', 'two (of something)', 'liǎng'], ['快', 'kʰwaɪ˥˩', 'fast', 'kuài'], ['关', 'kwan˥', 'to close', 'guān'], ['晚', 'wan˨˩˦', 'late; evening', 'wǎn'], ['黄', 'xwɑŋ˧˥', 'yellow', 'huáng'], ['远', 'ɥɛn˨˩˦', 'far', 'yuǎn'], ['全', 'tɕʰɥɛn˧˥', 'whole', 'quán'], ['选', 'ɕɥɛn˨˩˦', 'to choose', 'xuǎn'], ['云', 'yn˧˥', 'cloud', 'yún'], ['军', 'tɕyn˥', 'army', 'jūn'], ['儿', 'ɚ˧˥', 'child; son', 'ér'], ['二', 'aɚ˥˩', 'two', 'èr'], ['耳', 'ɚ˨˩˦', 'ear', 'ěr'], ['波', 'pwo˥', 'wave', 'bō'], ['我', 'wo˨˩˦', 'I; me', 'wǒ'], ['多', 'two˥', 'many', 'duō'], ['国', 'kwo˧˥', 'country', 'guó'], ['狗', 'koʊ˨˩˦', 'dog', 'gǒu'], ['走', 'tsoʊ˨˩˦', 'to walk', 'zǒu'], ['手', 'ʂoʊ˨˩˦', 'hand', 'shǒu'], ['口', 'kʰoʊ˨˩˦', 'mouth', 'kǒu'], ['炉', 'lu˧˥', 'stove', 'lú'], ['驴', 'ly˧˥', 'donkey', 'lǘ'], ['五', 'u˨˩˦', 'five', 'wǔ'], ['无', 'u˧˥', 'without', 'wú'], ['你', 'ni˨˩˦', 'you', 'nǐ'], ['气', 'tɕʰi˥˩', 'air', 'qì'], ['力', 'li˥˩', 'strength', 'lì'], ['擦', 'tsʰa˥', 'to wipe', 'cā'], ['插', 'ʈʂʰa˥', 'to insert', 'chā'], ['三', 'san˥', 'three', 'sān'], ['山', 'ʂan˥', 'mountain', 'shān'], ['色', 'sɤ˥˩', 'colour', 'sè'], ['社', 'ʂɤ˥˩', 'society', 'shè'], ['前', 'tɕʰjɛn˧˥', 'front; before', 'qián'], ['缠', 'ʈʂʰan˧˥', 'to wrap', 'chán'], ['渣', 'ʈʂa˥', 'dregs', 'zhā'], ['心', 'ɕin˥', 'heart', 'xīn'], ['星', 'ɕiŋ˥', 'star', 'xīng'], ['分', 'fən˥', 'to divide; minute', 'fēn'], ['伤', 'ʂɑŋ˥', 'wound', 'shāng'], ['他们', 'tʰa˥ mən', 'they', 'tāmen'], ['你们', 'ni˨˩ mən', 'you (plural)', 'nǐmen'], ['我的', 'wo˨˩ tə', 'my, mine', 'wǒ de'], ['姐姐', 'tɕjɛ˨˩ tɕjɛ', 'older sister', 'jiějie'], ['再次', 'tsaɪ˥˧ tsʰɨ˥˩', 'once again', 'zàicì'], ['大概', 'ta˥˧ kaɪ˥˩', 'probably', 'dàgài']]);
 lw('zh',[['来','laɪ˧˥','to come','lái'],['闹','naʊ˥˩','noisy','nào'],['古','ku˨˩˦','ancient','gǔ']]);
 lw('zh',[['让','ɻɑŋ˥˩','let; allow','ràng'],['肉','ɻoʊ˥˩','meat','ròu'],['认识','ɻən˥˩ ʂɨ','to know (someone)','rènshi'],['容易','ɻʊŋ˧˥ i˥˩','easy','róngyì'],['词','tsʰɨ˧˥','word','cí'],['红','xʊŋ˧˥','red','hóng'],['熊','ɕjʊŋ˧˥','bear','xióng'],['用','jʊŋ˥˩','to use','yòng']]);
@@ -1995,7 +1995,7 @@ const SYM_NOTES={
   'm':'م, same as English m.','n':'ن, same as English n.',
   'l':'ل, a light, clear l.',
   'ʃ':'ش, the "sh" of "ship".',
-  'ʒ':'ج in Syria and Lebanon: the s of "measure".',
+  'ʒ':'ج in Damascus, Beirut and Jerusalem: the s of "measure".',
   'x':'خ: a scrape at the back of the mouth, like the ch of "Bach".',
   'ɣ':'غ: the voiced partner of خ, like a gentle gargle.',
   'ħ':'ح: a strong, squeezed h made in the throat, with no scrape.',
@@ -2010,7 +2010,7 @@ const SYM_NOTES={
   'aj':'The Standard Arabic "ay". Levantine turns it into long [eː].',
   'ɹ':'The English r. Arabic ر is a tap or a trill.',
   'ɾ':'A single tap of the tongue. A doubled ر is held longer, as a trill.',
-  'dʒ':'The "j" of "judge". Jordan and Palestine say ج this way; Syria and Lebanon say [ʒ].',
+  'dʒ':'The "j" of "judge". Amman and Aleppo say ج this way; Damascus, Beirut and Jerusalem say [ʒ].',
   'v':'English v. Arabic doesn\'t have it: و as a consonant is [w].',
   'ɡ':'The g of "go". City Levantine has no letter for it: غ is the gargled [ɣ] and ق is [ʔ].',
   'd̪':'d with the tongue on the teeth. This is plain د, with none of the heaviness of ض.',
@@ -2871,7 +2871,7 @@ const UNITS=[
        Q(null,'[ʔ] is…',['the catch in "uh-oh"','a kind of r','a long a'],0,'')])],adds:['r:a01']},
 
  {id:'a02',title:'Vowels: short and long',kind:'sounds',min:9,steps:[
-   txt('Six vowels, plus two',`Arabic has three short vowels <span class="ipa">[a i u]</span> and three long ones <span class="ipa">[aː iː uː]</span>. Levantine adds two long vowels of its own, <span class="ipa">[eː]</span> and <span class="ipa">[oː]</span>: بيت <i>bēt</i> "house" and يوم <i>yōm</i> "day" (Standard Arabic has <i>bayt</i>, <i>yawm</i>).<br><br>Two habits to fix:<ul><li><b>Length matters.</b> كتب <i>katab</i> "he wrote" vs كاتب <i>kāteb</i> "writer". Hold long vowels about twice as long.</li><li><b>No glides.</b> Like Spanish, <span class="ipa">[eː]</span> and <span class="ipa">[oː]</span> hold still. English "say" and "no" glide.</li></ul>The vowel a also changes colour: bright, near "cat", next to most consonants, but deep, near "father", next to emphatics and q.`),
+   txt('Six vowels, plus two',`Arabic has three short vowels <span class="ipa">[a i u]</span> and three long ones <span class="ipa">[aː iː uː]</span>. Levantine adds two long vowels of its own, <span class="ipa">[eː]</span> and <span class="ipa">[oː]</span>: بيت <i>bēt</i> "house" and يوم <i>yōm</i> "day" (Standard Arabic has <i>bayt</i>, <i>yawm</i>).<br><br>Two habits to fix:<ul><li><b>Length matters.</b> كتب <i>katab</i> "he wrote" vs كاتب <i>kāteb</i> "writer". Hold long vowels about twice as long.</li><li><b>No glides.</b> Like Spanish, <span class="ipa">[eː]</span> and <span class="ipa">[oː]</span> hold still. English "say" and "no" glide.</li></ul>The vowel a also changes colour: bright, near "cat", next to most consonants, but deep, near "father", next to the emphatic consonants you'll meet later.`),
    cm('English glides, Arabic holds','',[['say (EN)','بيت','<span class="ipa">[eɪ]</span> vs <span class="ipa">[eː]</span>'],['no (EN)','يوم','<span class="ipa">[oʊ]</span> vs <span class="ipa">[oː]</span>'],['father (EN)','باب','A long, open a.']]),
    lst('Long vowels',['باب','نُور','تين','بيت','يوم']),
    lst('Short vs long',['جمل','جمال','كتب','كاتب']),
@@ -2884,12 +2884,12 @@ const UNITS=[
    bd([{w:'باب',a:'b aː b',x:'a æ',why:'Long a.'},{w:'نُور',a:'n uː r',x:'u ʊ ɹ',why:'Long u, and r is a tap or trill.'},{w:'بيت',a:'b eː t',x:'eɪ e',why:'Long ē, no glide.'}]),
    spk(['جمال','بيت','يوم'])],adds:['p:ar-len','r:a02']},
  {id:'a18',title:'Levantine ē and ō',kind:'sounds',min:8,steps:[
-   txt('Where ē and ō come from',`Standard Arabic has two diphthongs, <span class="ipa">[aj]</span> and <span class="ipa">[aw]</span>. In Levantine they have become long, steady vowels:<ul><li><span class="ipa">[aj]</span> → <span class="ipa">[eː]</span>: <i>bayt</i> → بيت <i>bēt</i> "house", <i>ʿayn</i> → عين <i>ʿēn</i> "eye"</li><li><span class="ipa">[aw]</span> → <span class="ipa">[oː]</span>: <i>yawm</i> → يوم <i>yōm</i> "day", <i>tawb</i> → توب <i>tōb</i> "garment"</li></ul>The script writes them with ي and و, the same letters used for <span class="ipa">[iː]</span> and <span class="ipa">[uː]</span>. Nothing in normal spelling tells you which one a word has: تين is <i>tīn</i> but بيت is <i>bēt</i>. You learn it with each word, by ear.`),
+   txt('Where ē and ō come from',`Standard Arabic has two diphthongs, <span class="ipa">[aj]</span> and <span class="ipa">[aw]</span>. In Levantine they have become long, steady vowels:<ul><li><span class="ipa">[aj]</span> → <span class="ipa">[eː]</span>: <i>bayt</i> → بيت <i>bēt</i> "house", <i>ʿayn</i> → عين <i>ʿēn</i> "eye"</li><li><span class="ipa">[aw]</span> → <span class="ipa">[oː]</span>: <i>yawm</i> → يوم <i>yōm</i> "day", <i>thawb</i> → توب <i>tōb</i> "garment"</li></ul>The script writes them with ي and و, the same letters used for <span class="ipa">[iː]</span> and <span class="ipa">[uː]</span>. Nothing in normal spelling tells you which one a word has: تين is <i>tīn</i> but بيت is <i>bēt</i>. You learn it with each word, by ear.`),
    cm('No glide','English "say" and "no" glide toward another vowel. Levantine ē and ō hold one position from start to finish, like Spanish e and o, only longer.',[['say (EN)','بيت',''],['no (EN)','يوم','']]),
    lst('ē',['بيت','عين','صيف','خيمة','غيمة','زيت']),
    lst('ō',['يوم','توب','طوب']),
    lst('Same letter, different vowel',['تين','بيت','نُور','يوم']),
-   fl('Hold it still',`Say <i>bēt</i> and hold the vowel for two full seconds: "beeeeet" with the "e" of "bed" made long. Watch your jaw in a mirror: it shouldn't rise at the end. Then do <i>yōm</i>, keeping your lips in the same rounded shape until the m.`,['بيت','يوم'],`That's it: long, steady vowels.`,`Exaggerate the length first, then make sure nothing moves. If your jaw closes at the end, you're saying the English "ay".`,'Could you keep the vowel steady?'),
+   fl('Hold it still',`Say <i>bēt</i> and hold the vowel for two full seconds: start to say "bait", freeze before the "y" glide, and keep that vowel going. Watch your jaw in a mirror: it shouldn't rise at the end. Then do <i>yōm</i>, keeping your lips in the same rounded shape until the m.`,['بيت','يوم'],`That's it: long, steady vowels.`,`Exaggerate the length first, then make sure nothing moves. If your jaw closes at the end, you're saying the English "ay".`,'Could you keep the vowel steady?'),
    rq([HR('بيت',['[beːt]','[biːt]','[bajt]'],0,'Levantine ē. Standard Arabic has bayt.'),
        HR('يوم',['[joːm]','[juːm]','[jawm]'],0,'Levantine ō.'),
        RD('xeːme',['خيمة (tent)','غيمة (cloud)'],0,'خيمة','[x] is خ.'),
@@ -2897,12 +2897,13 @@ const UNITS=[
    bd([{w:'يوم',a:'j oː m',x:'aw uː',why:'ي is the consonant [j]; و is the long vowel [oː].'},{w:'خيمة',a:'x eː m e',x:'aj a',why:'ē, and the feminine ending -e.'}]),
    spk(['بيت','يوم','عين'])],adds:['r:a18']},
  {id:'a19',title:'Bright and dark a; the -a / -e ending',kind:'sounds',min:8,steps:[
-   txt('Two colours of a',`Arabic a changes colour depending on its neighbours:<ul><li><b>Bright</b>, close to the a of "cat": next to most consonants. باب, جمال, كتب.</li><li><b>Dark</b>, close to the a of "father": next to the emphatics ص ض ط ظ, and usually ق, خ, غ and ر. صار, طيب, راس.</li></ul>Transcriptions (including this app) write both as <span class="ipa">[a]</span> because the colour is predictable. Letting the consonant colour the vowel is a big part of sounding natural.`),
+   txt('Two colours of a',`Arabic a changes colour depending on its neighbours:<ul><li><b>Bright</b>, close to the a of "cat": next to most consonants. باب, جمال, كتب.</li><li><b>Dark</b>, close to the a of "father": next to the emphatics ص ض ط ظ, and often next to ر. صار, طيب, راس.</li></ul>Transcriptions (including this app) write both as <span class="ipa">[a]</span> because the colour is predictable. Letting the consonant colour the vowel is a big part of sounding natural.<br><br>City Levantine ق is only a catch, so it doesn't darken a: قال <i>ʾāl</i> and قلب <i>ʾalb</i> are bright.`),
    lst('Bright a',['باب','جمال','كتب']),lst('Dark a',['صار','طيب','راس']),
-   txt('The feminine ending ة',`Many nouns and adjectives end in ة (tāʾ marbūṭa). Levantine says it as <span class="ipa">[e]</span> after most consonants: مدرسة <i>madrase</i>, كبيرة <i>kbīre</i>, قهوة <i>ʾahwe</i>. But after the "back" consonants (emphatics, ح ع خ غ, ق) and usually after ر, it stays <span class="ipa">[a]</span>: بيضة <i>bēḍa</i>, منيحة <i>mnīḥa</i>, ساعة <i>sāʿa</i>, شجرة <i>shajara</i>.<br><br>It's the same rule as the colour of a: back consonants pull the vowel back. (Lebanese speakers raise it even further, toward <span class="ipa">[i]</span>.)`),
+   txt('The feminine ending ة',`Many nouns and adjectives end in ة (tāʾ marbūṭa). Levantine says it as <span class="ipa">[e]</span> after most consonants: مدرسة <i>madrase</i>, كبيرة <i>kbīre</i>, قهوة <i>ʾahwe</i>. But after the consonants made at the back or in the throat (the emphatics, ح ع خ غ ه ء and ق), it stays <span class="ipa">[a]</span>: بيضة <i>bēḍa</i>, منيحة <i>mnīḥa</i>, ساعة <i>sāʿa</i>.<br><br><b>After ر</b> it is <span class="ipa">[a]</span>, as in شجرة <i>shajara</i>, unless the word ends in <i>-īr</i>: then it is <span class="ipa">[e]</span>, as in كبيرة <i>kbīre</i>. (Lebanese speakers raise it even further, toward <span class="ipa">[i]</span>.)`),
    lst('Ending in -e',['مدرسة','كبيرة','قهوة','طاولة']),lst('Ending in -a',['سبعة','بيضة','ساعة','شجرة']),
    rq([Q('بيضة','How does بيضة end?',['-e','-a'],1,'After the emphatic ض, -a.'),
-       Q('كبيرة','How does كبيرة end?',['-e','-a'],0,'After plain r in this word, -e.'),
+       Q('كبيرة','How does كبيرة end?',['-e','-a'],0,'After -īr the ending is -e. After any other r it is -a, as in shajara.'),
+       Q('شجرة','How does شجرة end?',['-e','-a'],1,'After ر the ending is -a, unless the word ends in -īr.'),
        Q('ساعة','How does ساعة end?',['-e','-a'],1,'After ع, -a.'),
        HR('مدرسة',['[ˈmadrase]','[ˈmadrasa]'],0,'After s, -e.'),
        Q(null,'Next to an emphatic consonant, a sounds…',['brighter, like "cat"','darker, like "father"'],1,'')]),
@@ -3004,13 +3005,13 @@ const UNITS=[
        Q(null,'In Levantine, ق is usually said as…',['[k]','[ʔ]','[ɡ]'],1,'The [q] survives in formal words.')]),
    bd([{w:'قلب',a:'ʔ a l b',x:'q k',why:'Levantine ق = [ʔ].'},{w:'هلق',a:'h a l l a ʔ',x:'q ħ',why:'Doubled l, final [ʔ].'}]),
    spk(['قلب','هلق','أنا'])],adds:['s:gs','s:q','p:ar-kq','r:a08']},
- {id:'a23',title:'ق: three pronunciations',kind:'sounds',min:7,steps:[
-   txt('One letter, three sounds',`ق is pronounced differently depending on who's talking and what they're saying:<ul><li><b>City Levantine</b> (Damascus, Beirut, Jerusalem, Amman): <span class="ipa">[ʔ]</span>, the glottal stop. قال <i>ʾāl</i> "he said", قهوة <i>ʾahwe</i> "coffee".</li><li><b>Formal, religious and Standard words</b>: <span class="ipa">[q]</span>, made with the very back of the tongue against the uvula. قرآن <i>qurʾān</i>, استقلال <i>istiqlāl</i>.</li><li><b>Rural and Bedouin speech</b>, common in Jordan and Palestine: <span class="ipa">[ɡ]</span>, so قال is <i>gāl</i>.</li></ul>This course uses the city <span class="ipa">[ʔ]</span>, but you'll hear all three.`),
+ {id:'a23',title:'ق: four pronunciations',kind:'sounds',min:7,steps:[
+   txt('One letter, four sounds',`ق is pronounced differently depending on who's talking and what they're saying:<ul><li><b>City Levantine</b> (Damascus, Beirut, Jerusalem, Amman): <span class="ipa">[ʔ]</span>, the glottal stop. قال <i>ʾāl</i> "he said", قهوة <i>ʾahwe</i> "coffee".</li><li><b>Formal, religious and Standard words</b>: <span class="ipa">[q]</span>, made with the very back of the tongue against the uvula. قرآن <i>qurʾān</i>, استقلال <i>istiqlāl</i>, ثقافة <i>saqāfe</i> "culture". Druze speakers and some villages keep this [q] in everyday words too.</li><li><b>Bedouin speech and much of Jordan</b>: <span class="ipa">[ɡ]</span>, so قال is <i>gāl</i>. In Amman you'll hear both <i>gāl</i> and <i>ʾāl</i>.</li><li><b>Villages in central Palestine</b>: <span class="ipa">[k]</span>, so قال is <i>kāl</i>.</li></ul>This course uses the city <span class="ipa">[ʔ]</span>, which is understood everywhere.`),
    lst('ق = [ʔ]',['قال','قهوة','قلب','دقيقة','قمر','القدس']),
-   lst('ق = [q]',['قرآن','استقلال']),
+   lst('ق = [q]',['قرآن','استقلال','ثقافة']),
    rq([HR('قهوة',['[ʔahwe]','[qahwe]','[kahwe]'],0,'City Levantine [ʔ].'),
        RD('dʔiːʔa',['دقيقة (minute)','دكيكة'],0,'دقيقة','Both ق are [ʔ].'),
-       Q(null,'In rural Jordanian speech, قال is often…',['[ɡaːl]','[xaːl]','[kaːl]'],0,''),
+       Q(null,'In Bedouin speech and much of Jordan, قال is often…',['[ɡaːl]','[xaːl]','[ʔaːl]'],0,'City speakers say [ʔaːl]. Some Palestinian villages say [kaːl].'),
        Q('قرآن','Why is قرآن said with [q]?',['It\'s a formal, religious word','ق is always [q] at the start of a word'],0,'')]),
    bd([{w:'قال',a:'ʔ aː l',x:'q k',why:'City ق = [ʔ].'},{w:'قمر',a:'ʔ a m a r',x:'q ɡ',why:'City ق = [ʔ].'}]),
    spk(['قال','قهوة','قمر'])],adds:['r:a23']},
@@ -3041,7 +3042,7 @@ const UNITS=[
    spk(['صار','صيف','طيب'])],adds:['s:ems','s:emt','p:ar-emph','r:a09']},
 
  {id:'a10',title:'Emphatics: ḍ, ẓ and emphasis spreading',kind:'rule',min:9,steps:[snd('emd'),snd('emz'),
-   txt('Emphasis spreads','The dark colour doesn\'t stay on one consonant. It spreads across the vowels next to it and often across the whole word: in صغير <i>ṣɣīr</i> even the ī sounds lower. So when you see ص ط ض ظ (and often ق, خ, غ and ر), darken the whole syllable, not just one letter.'),
+   txt('Emphasis spreads','The dark colour doesn\'t stay on one consonant. It spreads across the vowels next to it and often across the whole word: in صغير <i>ṣɣīr</i> even the ī sounds lower. So when you see ص ط ض ظ (and often ر), darken the whole syllable, not just one letter.'),
    lst('Dark whole words',['ضروري','أبيض','ظريف','مظبوط','صغير','طاولة']),
    rq([Q('صغير','In صغير ṣɣīr, the ī sounds…',['bright, like "ee"','darker and lower, coloured by ṣ'],1,'Emphasis spreads across the word.'),
        Q('طاولة','In طاولة, the ā after ṭ sounds…',['like "cat"','like "father" or even "aw"'],1,'Emphatics darken a toward "aw".'),
@@ -3050,7 +3051,7 @@ const UNITS=[
    spk(['ضروري','ظريف','صغير']),
    bd([{w:'ضار',a:'dˤ aː r',x:'d̪ d',why:'ض = [dˤ].'},{w:'ظريف',a:'zˤ a r iː f',x:'z ð',why:'Levantine ظ = [zˤ].'}])],adds:['s:emd','s:emz','r:ar6']},
  {id:'a24',title:'ث ذ ظ: the Standard th sounds',kind:'sounds',min:8,steps:[
-   txt('Three sounds Levantine replaced',`Standard Arabic has three "th" sounds: ث <span class="ipa">[θ]</span> as in "think", ذ <span class="ipa">[ð]</span> as in "this", and ظ <span class="ipa">[ðˤ]</span>, an emphatic version of ð.<br><br>Levantine replaced them in two ways:<ul><li><b>Everyday words</b>: <span class="ipa">[t] [d] [dˤ]</span>. تلاتة <i>tlāte</i> "three", دهب <i>dahab</i> "gold", ضهر <i>ḍahr</i> "back".</li><li><b>Words borrowed from Standard Arabic</b>: <span class="ipa">[s] [z] [zˤ]</span>. ثقافة <i>saʾāfe</i> "culture", ذكي <i>zaki</i> "smart", ظريف <i>ẓarīf</i> "nice".</li></ul>You'll hear the original th sounds in the news, in formal speech and in the Quran, so it's worth knowing all three versions.`),
+   txt('Three sounds Levantine replaced',`Standard Arabic has three "th" sounds: ث <span class="ipa">[θ]</span> as in "think", ذ <span class="ipa">[ð]</span> as in "this", and ظ <span class="ipa">[ðˤ]</span>, an emphatic version of ð.<br><br>Levantine replaced them in two ways:<ul><li><b>Everyday words</b>: <span class="ipa">[t] [d] [dˤ]</span>. تلاتة <i>tlāte</i> "three", دهب <i>dahab</i> "gold", ضهر <i>ḍahr</i> "back".</li><li><b>Words borrowed from Standard Arabic</b>: <span class="ipa">[s] [z] [zˤ]</span>. ثقافة <i>saqāfe</i> "culture", ذكي <i>zaki</i> "smart", ظريف <i>ẓarīf</i> "nice".</li></ul>Borrowed words often keep the deep ق too: it's <i>saqāfe</i>, not <i>saʾāfe</i>.<br><br>You'll hear the original th sounds in the news, in formal speech and in the Quran, so it's worth knowing all three versions.`),
    cm('English has them','',[['think (EN)','ثَلاثة','ث = [θ]'],['this (EN)','ذَهَب','ذ = [ð]']]),
    lst('Standard Arabic',['ثَلاثة','ذَهَب','ظُهْر']),
    lst('Everyday Levantine',['تلاتة','دهب','ضهر']),
@@ -3081,7 +3082,7 @@ const UNITS=[
        Q('علم','Which word did you hear?',['علم ʿalam (flag)','علّم ʿallam (he taught)'],0,'A single, quick l.'),
        Q('حمّام','Which word did you hear?',['حمام ḥamām (pigeons)','حمّام ḥammām (bathroom)'],1,'The m is held: ḥam-mām.')]),
    bd([{w:'مرّة',a:'m a r r a',x:'ɾ',why:'Doubled r: hold it twice as long (a trill).'},{w:'علّم',a:'ʕ a l l a m',x:'ʔ',why:'Doubled l.'}])],adds:['p:ar-gem','r:ar8']},
- {id:'a13',title:'Rule: the article il- and sun letters',kind:'rule',min:7,steps:[txt('il-, and when the l disappears','Levantine "the" is <b>il-</b> (or l- before a vowel or a consonant cluster). Before letters made with the tongue tip, called <b>sun letters</b> (ت ث د ذ ر ز س ش ص ض ط ظ ل ن, and in Levantine often ج), the l merges into the next consonant, which doubles: الشمس is <i>iš-šams</i>, not "il-shams". Before the other letters, the <b>moon letters</b>, the l stays: الباب <i>il-bāb</i>.<br><br>Spelling always shows ال, so you have to apply this yourself.'),
+ {id:'a13',title:'Rule: the article il- and sun letters',kind:'rule',min:7,steps:[txt('il-, and when the l disappears','Levantine "the" is <b>il-</b> (just <b>l-</b> after a vowel). If the word starts with two consonants, a helping vowel comes in: الكتاب is <i>li-ktāb</i> "the book". Before letters made with the tongue tip, called <b>sun letters</b> (ت ث د ذ ر ز س ش ص ض ط ظ ل ن, and in Levantine often ج), the l merges into the next consonant, which doubles: الشمس is <i>iš-šams</i>, not "il-shams". Before the other letters, the <b>moon letters</b>, the l stays: الباب <i>il-bāb</i>.<br><br>Spelling always shows ال, so you have to apply this yourself.'),
    lst('Moon letters: l stays',['البيت','الباب','الكتاب']),
    lst('Sun letters: l merges',['الشمس','النور','الدار']),
    rq([Q('الشمس','الشمس is said…',['il-šams','iš-šams'],1,'ش is a sun letter, so the l merges.'),
@@ -3100,10 +3101,10 @@ const UNITS=[
    spk(['كتير','منيح','مدرسة']),
    bd([{w:'كتير',a:'k t̪ iː r',x:'i ə',why:'Levantine drops the first vowel: k-t-ī-r.'}])],adds:['r:ar11']},
  {id:'a25',title:'Rule: word stress',kind:'rule',min:8,steps:[
-   txt('Where the stress goes',`Levantine stress is predictable from the shape of the word. Check from the end:<ol><li>If the <b>last syllable</b> has a long vowel plus a consonant, or ends in two consonants, stress it: جميل <i>ja-<b>MĪL</b></i>, كتاب <i><b>KTĀB</b></i>, مشغول <i>mash-<b>GHŪL</b></i>.</li><li>Otherwise, if the <b>second-to-last</b> syllable is heavy (long vowel, or ends in a consonant), stress it: حبيبي <i>ḥa-<b>BĪ</b>-bi</i>, سيّارة <i>say-<b>YĀ</b>-ra</i>, قهوة <i><b>ʾAH</b>-we</i>.</li><li>Otherwise, stress the <b>third-to-last</b>: مدرسة <i><b>MAD</b>-ra-se</i>, مرحبا <i><b>MAR</b>-ḥa-ba</i>, مكتبة <i><b>MAK</b>-ta-be</i>.</li></ol>English speakers tend to stress the wrong long vowel. Long vowels attract stress, but only in the positions above.`),
+   txt('Where the stress goes',`Levantine stress is predictable from the shape of the word. Check from the end:<ol><li>If the <b>last syllable</b> has a long vowel plus a consonant, or ends in two consonants, stress it: جميل <i>ja-<b>MĪL</b></i>, كتاب <i><b>KTĀB</b></i>, مشغول <i>mash-<b>GHŪL</b></i>.</li><li>Otherwise, if the <b>second-to-last</b> syllable is heavy (long vowel, or ends in a consonant), stress it: حبيبي <i>ḥa-<b>BĪ</b>-bi</i>, سيّارة <i>say-<b>YĀ</b>-ra</i>, قهوة <i><b>ʾAH</b>-we</i>.</li><li>Otherwise, stress the <b>third-to-last</b>: مدرسة <i><b>MAD</b>-ra-se</i>, مرحبا <i><b>MAR</b>-ḥa-ba</i>, مكتبة <i><b>MAK</b>-ta-be</i>. If there are only two syllables, stress the first: ولد <i><b>WA</b>-lad</i>.</li></ol>English speakers tend to stress the wrong long vowel. Long vowels attract stress, but only in the positions above.`),
    lst('Rule 1: heavy last syllable',['جميل','كتاب','مشغول']),
    lst('Rule 2: heavy second-to-last',['حبيبي','سيّارة','قهوة']),
-   lst('Rule 3: third-to-last',['مدرسة','مرحبا','مكتبة']),
+   lst('Rule 3: third-to-last, or the first of two',['مدرسة','مرحبا','مكتبة','ولد']),
    rq([Q('جميل','Where is the stress in جميل?',['JA-mīl','ja-MĪL'],1,'Last syllable: long vowel + consonant.'),
        Q('مدرسة','Where is the stress in مدرسة?',['MAD-ra-se','mad-RA-se','mad-ra-SE'],0,'ra is light, so the stress moves back.'),
        Q('حبيبي','Where is the stress in حبيبي?',['ḥa-BĪ-bi','ḤA-bī-bi'],0,'bī is long.'),
@@ -3111,17 +3112,18 @@ const UNITS=[
    bd([{w:'مكتب',a:'ˈ m a k t a b',x:'aː',why:'Second-to-last syllable mak is heavy.'},{w:'مدرسة',a:'ˈ m a d r a s e',x:'a',why:'Stress on the third-to-last.'}]),
    spk(['جميل','حبيبي','مدرسة'])],adds:['r:a25']},
  {id:'a26',title:'Rule: linking and helping vowels',kind:'rule',min:7,steps:[
-   txt('How words join',`<ul><li><b>il- loses its i after a vowel or a preposition</b>: ب + البيت → بالبيت <i>bil-bēt</i> "at home". The i only appears at the start of a phrase.</li><li><b>Helping vowel</b>: Levantine doesn't allow three consonants in a row, even across words. A short <span class="ipa">[i]</span> slips in: بنت كبيرة → <i>bint <b>i</b>kbīre</i> "a big girl".</li><li><b>n before b becomes m</b>, just like in Spanish: من بيروت → <i>mim bērūt</i> "from Beirut".</li></ul>`),
-   lst('Linking in action',['بالبيت','بنت كبيرة','من بيروت']),
+   txt('How words join',`<ul><li><b>il- loses its i after a vowel</b>: حلو اليوم → <i>ḥilu <b>l</b>-yōm</i> "nice today", and ب + البيت → بالبيت <i>bil-bēt</i> "at home". After a consonant the i stays: صباح الخير → <i>ṣabāḥ <b>il</b>-khēr</i> "good morning".</li><li><b>Helping vowel</b>: Levantine doesn't allow three consonants in a row, even across words. A short <span class="ipa">[i]</span> slips in: بنت كبيرة → <i>bint <b>i</b>kbīre</i> "a big girl".</li><li><b>n before b becomes m</b>, just like in Spanish: من بيروت → <i>mim bērūt</i> "from Beirut".</li></ul>`),
+   lst('The i of il- drops after a vowel',['بالبيت','الطقس حلو اليوم']),lst('The i of il- stays after a consonant',['صباح الخير','وين الحمّام؟']),lst('Helping vowel, and n before b',['بنت كبيرة','من بيروت']),
    rq([Q('بنت كبيرة','What do you hear between بنت and كبيرة?',['Nothing','A short helping vowel [i]'],1,'Three consonants n-t-k would meet.'),
        Q('من بيروت','How is من pronounced here?',['[min]','[mim]'],1,'n → m before b.'),
-       Q('بالبيت','بالبيت is said…',['bi-il-bēt','bil-bēt'],1,'The i of il- drops after a vowel.')]),
+       Q('بالبيت','بالبيت is said…',['bi-il-bēt','bil-bēt'],1,'bi- ends in a vowel, so il- loses its i.'),
+       Q('وين الحمّام؟','Why does il- keep its i here?',['It comes after a consonant','It is a question'],0,'wēn ends in n, a consonant: wēn il-ḥammām.')]),
    spk(['بالبيت','بنت كبيرة','من بيروت'])],adds:['r:a26']},
- {id:'a15',title:'Rule: Levantine vs Standard Arabic',kind:'rule',min:7,steps:[txt('Same words, different sounds','Books, news and signs use Modern Standard Arabic (MSA). People in Damascus, Beirut, Amman and Jerusalem speak Levantine, which changes some sounds in regular ways:<ul><li>ق [q] → <b>[ʔ]</b></li><li>ث [θ] → <b>[t]</b> (or [s] in learned words)</li><li>ذ [ð] → <b>[d]</b> (or [z])</li><li>ظ [ðˤ] → <b>[zˤ]</b> or [dˤ]</li><li>ج [dʒ] → <b>[ʒ]</b> in Syria and Lebanon</li><li>ay → <b>ē</b>, aw → <b>ō</b></li><li>final -a → often <b>-e</b></li></ul>Below, each pair is the MSA recording first, then the Levantine one.'),
-   lst('MSA → Levantine',['قَلْب','قلب','ثَلاثة','تلاتة','ذَهَب','دهب','ظُهْر','ضهر','جَمِيل','جميل','عَيْن','عين','صَيْف','صيف','ضَوْء','ضو']),
+ {id:'a15',title:'Rule: Levantine vs Standard Arabic',kind:'rule',min:7,steps:[txt('Same words, different sounds','Books, news and signs use Modern Standard Arabic (MSA). People in Damascus, Beirut, Amman and Jerusalem speak Levantine, which changes some sounds in regular ways:<ul><li>ق [q] → <b>[ʔ]</b></li><li>ث [θ] → <b>[t]</b> (or [s] in learned words)</li><li>ذ [ð] → <b>[d]</b> (or [z])</li><li>ظ [ðˤ] → <b>[zˤ]</b> or [dˤ]</li><li>ج [dʒ] → <b>[ʒ]</b> in Damascus, Beirut and Jerusalem (Amman and Aleppo keep [dʒ])</li><li>ay → <b>ē</b>, aw → <b>ō</b> (but ضو "light" keeps its glide: <i>ḍaww</i>)</li><li>final -a → often <b>-e</b></li></ul>Below, each pair is the MSA recording first, then the Levantine one.'),
+   lst('MSA → Levantine',['قَلْب','قلب','ثَلاثة','تلاتة','ذَهَب','دهب','جَمِيل','جميل','عَيْن','عين','صَيْف','صيف','ضَوْء','ضو']),
    rq([Q(null,'MSA ثلاثة θalāθa ("three") in Levantine is…',['θalāθa','tlāte','salāse'],1,'ث → t, the vowels shorten, and final -a → -e.'),
        Q('قلب','This Levantine قلب starts with…',['[q]','[ʔ]','[k]'],1,'ق → ʔ.'),
-       Q('جميل','In Damascus or Beirut, the ج in جميل is…',['[dʒ], like "jam"','[ʒ], like "measure"','[ɡ]'],1,'Egyptian uses [ɡ]; MSA and Jordan use [dʒ].'),
+       Q('جميل','In Damascus or Beirut, the ج in جميل is…',['[dʒ], like "jam"','[ʒ], like "measure"','[ɡ]'],1,'Egyptian uses [ɡ]; Standard Arabic and Amman use [dʒ].'),
        Q('عين','MSA ʿayn becomes Levantine…',['ʿēn','ʿīn','ʿān'],0,'ay → ē.'),
        Q('دهب','MSA ذهب ðahab becomes…',['dahab','zahab','θahab'],0,'In everyday words ذ → d.')]),
    cm('Standard Arabic\'s th sounds','Standard Arabic keeps two sounds English has. Levantine usually replaces them with t/s and d/z.',[['think (EN)','ثَلاثة','ث = [θ]'],['this (EN)','ذَهَب','ذ = [ð]']])],adds:['r:ar10']},
@@ -3135,7 +3137,7 @@ const UNITS=[
        Q(null,'The reply to صباح الخير is…',['صباح النور','مرحبا'],0,'')]),
    spk(['صباح الخير','كيفك','إنت تعبان؟'])],adds:['r:a16']},
  {id:'a27',title:'Phrases: everyday Levantine',kind:'rule',min:9,steps:[
-   txt('Rhythm',`Unlike Spanish, Levantine rhythm is closer to English: stressed syllables stand out and unstressed short vowels are quick (or drop out altogether). Long vowels keep their full length even when unstressed.<br><br>Shadow each phrase below: play it, then play it again and speak along at the same time, matching the rhythm and the throat sounds.`),
+   txt('Rhythm',`Unlike Spanish, Levantine rhythm is closer to English: stressed syllables stand out and unstressed short vowels are quick (or drop out altogether). Long vowels keep their full length even when unstressed, at least in Damascus. Palestinian and Lebanese speakers usually shorten them.<br><br>You'll meet two ways to say "how": <i>kīf</i> in كيفك <i>kīfak</i>, and <i>kēf</i> in كيف حالك؟ <i>kēf ḥālak?</i> below. Both are common; it depends on the region.<br><br>Shadow each phrase below: play it, then play it again and speak along at the same time, matching the rhythm and the throat sounds.`),
    lst('Everyday phrases',['كيف حالك؟','الحمد لله','شو عم تعمل؟','وين رايح؟','بدّي قهوة','ما بعرف','إن شاء الله','تشرّفنا']),
    rq([Q('الحمد لله','In الحمد لله, the ح is…',['[h]','[ħ]'],1,'ḥamd.'),
        Q('بدّي قهوة','How is قهوة said here?',['qahwa','ʾahwe'],1,'City ق = [ʔ], -e ending.'),
@@ -3924,6 +3926,8 @@ function route(){
   const h=(location.hash||'#today').slice(1);
   // Deep link: #sound/<id> opens that sound's card on the Sounds tab (used by the Migaku userscript in tools/)
   if(h.indexOf('sound/')===0){let id=h.slice(6);try{id=decodeURIComponent(id)}catch(e){}history.replaceState(null,'','#learn');route();if(BYID[id])openSound(id);return}
+  // Deep link: #lesson/<id> opens that lesson
+  if(h.indexOf('lesson/')===0){let id=h.slice(7);try{id=decodeURIComponent(id)}catch(e){}id=LESSON_ALIAS[id]||id;history.replaceState(null,'','#lessons');route();if(LBYID[id])openLesson(id);return}
   const v=VIEWS.includes(h)?h:'today';
   VIEWS.forEach(x=>document.getElementById('v-'+x).classList.toggle('on',x===v));
   document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===v));
