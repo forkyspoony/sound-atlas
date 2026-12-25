@@ -195,13 +195,13 @@
   {
    "w": "مرحبا",
    "r": "marḥaba",
-   "ipa": "marħaba",
+   "ipa": "ˈmarħaba",
    "g": "hello"
   },
   {
    "w": "كيفك",
    "r": "kīfak",
-   "ipa": "kiːfak",
+   "ipa": "ˈkiːfak",
    "g": "how are you? (to a man)"
   },
   {
@@ -213,26 +213,26 @@
   {
    "w": "هلق",
    "r": "hallaʾ",
-   "ipa": "hallaʔ",
+   "ipa": "ˈhallaʔ",
    "g": "now",
    "t": "هلّأ"
   },
   {
    "w": "كتير",
    "r": "ktīr",
-   "ipa": "kt̪iːr",
+   "ipa": "ktiːr",
    "g": "a lot"
   },
   {
    "w": "حلو",
    "r": "ḥilu",
-   "ipa": "ħilu",
+   "ipa": "ˈħɪlu",
    "g": "nice"
   },
   {
    "w": "خلص",
-   "r": "xalaṣ",
-   "ipa": "xalasˤ",
+   "r": "khalaṣ",
+   "ipa": "ˈxɑlɑsˤ",
    "g": "enough"
   },
   {
@@ -263,25 +263,25 @@
   {
    "w": "طيب",
    "r": "ṭayyeb",
-   "ipa": "tˤajjeb",
+   "ipa": "ˈtˤɑjjeb",
    "g": "OK"
   },
   {
    "w": "جميل",
    "r": "jamīl",
-   "ipa": "ʒamiːl",
+   "ipa": "ʒaˈmiːl",
    "g": "beautiful"
   },
   {
    "w": "تلاتة",
    "r": "tlāte",
-   "ipa": "tlaːte",
+   "ipa": "ˈtlaːte",
    "g": "three"
   },
   {
    "w": "بدي",
    "r": "biddi",
-   "ipa": "biddi",
+   "ipa": "ˈbɪddi",
    "g": "I want"
   },
   {
@@ -299,7 +299,7 @@
   {
    "w": "ظريف",
    "r": "ẓarīf",
-   "ipa": "zˤariːf",
+   "ipa": "zˤɑˈriːf",
    "g": "charming"
   }
  ]

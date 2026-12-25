@@ -3,7 +3,7 @@
 Read `HANDOFF.md` first. It covers the brief, status, decisions and a line map of `index.html`.
 
 ## Ground rules
-- `index.html` is the whole app (vanilla JS, no build). It's about 431 KB, so **don't read it
+- `index.html` is the whole app (vanilla JS, no build). It's about 650 KB, so **don't read it
   whole**. Use grep and the line map in HANDOFF.md, then read ranges.
 - Content lives in JS constants inside `index.html` (`S`, `UNITS`, `LW`, `PAIRS`, `PHRASES`,
   `TERMS`, …). `content/*.json` is an exported snapshot for reference. Regenerate it with
@@ -21,7 +21,7 @@ Read `HANDOFF.md` first. It covers the brief, status, decisions and a line map o
 - Serve locally with `python3 -m http.server 8765`, then open http://localhost:8765/.
 - Syntax check: extract the main `<script>` and run `node --check` on it.
 - Regression: use Playwright to open each `#view`, run through lessons with `openLesson(id)`,
-  and watch for `pageerror`. All 74 lessons passed on 2026-11-08.
+  and watch for `pageerror`. All 76 lessons passed on 2026-12-25.
 - Sign-in won't work on localhost unless localhost is an authorized Firebase domain. Test
   sync on the live site.
 

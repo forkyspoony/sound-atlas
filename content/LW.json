@@ -839,138 +839,152 @@
   "g": "to play",
   "r": "wánr"
  },
+ "كتير": {
+  "l": "ar",
+  "w": "كتير",
+  "ipa": "ktiːr",
+  "g": "a lot; very",
+  "r": "ktīr"
+ },
+ "بِنْت": {
+  "l": "ar",
+  "w": "بِنْت",
+  "ipa": "bɪnt",
+  "g": "girl",
+  "r": "bint"
+ },
  "مرة": {
   "l": "ar",
   "w": "مرة",
-  "ipa": "mara",
+  "ipa": "ˈmara",
   "g": "woman",
   "r": "mara"
  },
  "مرّة": {
   "l": "ar",
   "w": "مرّة",
-  "ipa": "marra",
+  "ipa": "ˈmarra",
   "g": "once; a time",
   "r": "marra"
  },
  "علم": {
   "l": "ar",
   "w": "علم",
-  "ipa": "ʕalam",
+  "ipa": "ˈʕalam",
   "g": "flag",
   "r": "ʿalam"
  },
  "علّم": {
   "l": "ar",
   "w": "علّم",
-  "ipa": "ʕallam",
+  "ipa": "ˈʕallam",
   "g": "he taught",
   "r": "ʿallam"
  },
  "حمام": {
   "l": "ar",
   "w": "حمام",
-  "ipa": "ħamaːm",
+  "ipa": "ħaˈmaːm",
   "g": "pigeons",
   "r": "ḥamām"
  },
  "حمّام": {
   "l": "ar",
   "w": "حمّام",
-  "ipa": "ħammaːm",
+  "ipa": "ħamˈmaːm",
   "g": "bathroom",
   "r": "ḥammām"
  },
  "جمل": {
   "l": "ar",
   "w": "جمل",
-  "ipa": "ʒamal",
+  "ipa": "ˈʒamal",
   "g": "camel",
   "r": "jamal"
  },
  "جمال": {
   "l": "ar",
   "w": "جمال",
-  "ipa": "ʒamaːl",
+  "ipa": "ʒaˈmaːl",
   "g": "beauty",
   "r": "jamāl"
  },
  "كتب": {
   "l": "ar",
   "w": "كتب",
-  "ipa": "katab",
+  "ipa": "ˈkatab",
   "g": "he wrote",
   "r": "katab"
  },
  "كاتب": {
   "l": "ar",
   "w": "كاتب",
-  "ipa": "kaːteb",
+  "ipa": "ˈkaːteb",
   "g": "writer",
   "r": "kāteb"
  },
  "البيت": {
   "l": "ar",
   "w": "البيت",
-  "ipa": "ilbeːt",
+  "ipa": "ɪlˈbeːt",
   "g": "the house",
   "r": "il-bēt"
  },
  "الباب": {
   "l": "ar",
   "w": "الباب",
-  "ipa": "ilbaːb",
+  "ipa": "ɪlˈbaːb",
   "g": "the door",
   "r": "il-bāb"
  },
  "الكتاب": {
   "l": "ar",
   "w": "الكتاب",
-  "ipa": "liktaːb",
+  "ipa": "lɪkˈtaːb",
   "g": "the book",
   "r": "li-ktāb"
  },
  "الشمس": {
   "l": "ar",
   "w": "الشمس",
-  "ipa": "iʃʃams",
+  "ipa": "ɪʃˈʃams",
   "g": "the sun",
-  "r": "iš-šams"
+  "r": "ish-shams"
  },
  "النور": {
   "l": "ar",
   "w": "النور",
-  "ipa": "innuːr",
+  "ipa": "ɪnˈnuːr",
   "g": "the light",
   "r": "in-nūr"
  },
  "الدار": {
   "l": "ar",
   "w": "الدار",
-  "ipa": "id̪d̪aːr",
+  "ipa": "ɪdˈdaːr",
   "g": "the home",
   "r": "id-dār"
  },
  "دهب": {
   "l": "ar",
   "w": "دهب",
-  "ipa": "d̪ahab",
+  "ipa": "ˈdahab",
   "g": "gold",
   "r": "dahab"
  },
  "ضهر": {
   "l": "ar",
   "w": "ضهر",
-  "ipa": "dˤuhr",
-  "g": "noon",
-  "r": "ḍuhr"
+  "ipa": "dˤɑhr",
+  "g": "back (of the body)",
+  "r": "ḍahr"
  },
  "ضو": {
   "l": "ar",
   "w": "ضو",
-  "ipa": "dˤoː",
+  "ipa": "dˤɑww",
   "g": "light",
-  "r": "ḍō"
+  "r": "ḍaww"
  },
  "كبير": {
   "l": "ar",
@@ -998,40 +1012,40 @@
   "w": "بيروت",
   "ipa": "beːˈruːt",
   "g": "Beirut",
-  "r": "bēyrūt"
+  "r": "bērūt"
  },
  "قَلْب": {
   "l": "ar",
   "w": "قَلْب",
-  "ipa": "qalb",
+  "ipa": "qɑlb",
   "g": "heart (MSA)",
   "r": "qalb"
  },
  "ثَلاثة": {
   "l": "ar",
   "w": "ثَلاثة",
-  "ipa": "θalaːθa",
+  "ipa": "θaˈlaːθa",
   "g": "three (MSA)",
   "r": "thalātha"
  },
  "ذَهَب": {
   "l": "ar",
   "w": "ذَهَب",
-  "ipa": "ðahab",
+  "ipa": "ˈðahab",
   "g": "gold (MSA)",
   "r": "dhahab"
  },
  "ظُهْر": {
   "l": "ar",
   "w": "ظُهْر",
-  "ipa": "ðˤuhr",
+  "ipa": "ðˤʊhr",
   "g": "noon (MSA)",
   "r": "ẓuhr"
  },
  "جَمِيل": {
   "l": "ar",
   "w": "جَمِيل",
-  "ipa": "dʒamiːl",
+  "ipa": "dʒaˈmiːl",
   "g": "beautiful (MSA)",
   "r": "jamīl"
  },
@@ -1045,14 +1059,14 @@
  "صَيْف": {
   "l": "ar",
   "w": "صَيْف",
-  "ipa": "sˤajf",
+  "ipa": "sˤɑjf",
   "g": "summer (MSA)",
   "r": "ṣayf"
  },
  "ضَوْء": {
   "l": "ar",
   "w": "ضَوْء",
-  "ipa": "dˤawʔ",
+  "ipa": "dˤɑwʔ",
   "g": "light (MSA)",
   "r": "ḍawʾ"
  },
@@ -2000,15 +2014,15 @@
  "إنت تعبان.": {
   "l": "ar",
   "w": "إنت تعبان.",
-  "ipa": "ˈʔinta taʕˈbaːn",
-  "g": "You're tired.",
+  "ipa": "ˈʔɪnta taʕˈbaːn",
+  "g": "You're tired. (to a man)",
   "r": "inta taʿbān"
  },
  "إنت تعبان؟": {
   "l": "ar",
   "w": "إنت تعبان؟",
-  "ipa": "ˈʔinta taʕˈbaːn",
-  "g": "Are you tired?",
+  "ipa": "ˈʔɪnta taʕˈbaːn",
+  "g": "Are you tired? (to a man)",
   "r": "inta taʿbān?"
  },
  "زيت": {
@@ -2025,45 +2039,269 @@
   "g": "no",
   "r": "lā"
  },
+ "ضُهر": {
+  "l": "ar",
+  "w": "ضُهر",
+  "ipa": "dˤʊhr",
+  "g": "noon",
+  "r": "ḍuhr"
+ },
+ "كيفِك؟": {
+  "l": "ar",
+  "w": "كيفِك؟",
+  "ipa": "ˈkiːfɪk",
+  "g": "how are you? (to a woman)",
+  "r": "kīfik?"
+ },
+ "شو اسمِك؟": {
+  "l": "ar",
+  "w": "شو اسمِك؟",
+  "ipa": "ʃuː ˈɪsmɪk",
+  "g": "What's your name? (to a woman)",
+  "r": "shū ismik?"
+ },
+ "شو بدِّك؟": {
+  "l": "ar",
+  "w": "شو بدِّك؟",
+  "ipa": "ʃuː ˈbɪddɪk",
+  "g": "What do you want? (to a woman)",
+  "r": "shū biddik?"
+ },
+ "إنتِ تعبانة؟": {
+  "l": "ar",
+  "w": "إنتِ تعبانة؟",
+  "ipa": "ˈʔɪnti taʕˈbaːne",
+  "g": "Are you tired? (to a woman)",
+  "r": "inti taʿbāne?"
+ },
+ "وين رايحة؟": {
+  "l": "ar",
+  "w": "وين رايحة؟",
+  "ipa": "weːn ˈraːjħa",
+  "g": "Where are you going? (to a woman)",
+  "r": "wēn rāyḥa?"
+ },
+ "من وين إنتِ؟": {
+  "l": "ar",
+  "w": "من وين إنتِ؟",
+  "ipa": "mɪn weːn ˈʔɪnti",
+  "g": "Where are you from? (to a woman)",
+  "r": "min wēn inti?"
+ },
+ "تفضّلي.": {
+  "l": "ar",
+  "w": "تفضّلي.",
+  "ipa": "ˈtfɑdˤdˤɑli",
+  "g": "Go ahead / here you are (to a woman)",
+  "r": "tfaḍḍali"
+ },
+ "عن إذنِك.": {
+  "l": "ar",
+  "w": "عن إذنِك.",
+  "ipa": "ʕan ˈʔɪznɪk",
+  "g": "Excuse me (to a woman)",
+  "r": "ʿan iznik"
+ },
+ "بحبِّك كتير.": {
+  "l": "ar",
+  "w": "بحبِّك كتير.",
+  "ipa": "ˈbħɪbbɪk ktiːr",
+  "g": "I love you very much (to a woman)",
+  "r": "bḥibbik ktīr"
+ },
+ "إنتَ": {
+  "l": "ar",
+  "w": "إنتَ",
+  "ipa": "ˈʔɪnta",
+  "g": "you (a man)",
+  "r": "inta"
+ },
+ "إنتِ": {
+  "l": "ar",
+  "w": "إنتِ",
+  "ipa": "ˈʔɪnti",
+  "g": "you (a woman)",
+  "r": "inti"
+ },
+ "كيف حالِك؟": {
+  "l": "ar",
+  "w": "كيف حالِك؟",
+  "ipa": "kiːf ˈħaːlɪk",
+  "g": "How are you? (to a woman)",
+  "r": "kīf ḥālik?"
+ },
+ "أهلا وسهلا": {
+  "l": "ar",
+  "w": "أهلا وسهلا",
+  "ipa": "ˈʔahla wˈsahla",
+  "g": "welcome",
+  "r": "ahla w-sahla"
+ },
+ "إي": {
+  "l": "ar",
+  "w": "إي",
+  "ipa": "ʔeː",
+  "g": "yes",
+  "r": "ʾē"
+ },
+ "لأ": {
+  "l": "ar",
+  "w": "لأ",
+  "ipa": "laʔ",
+  "g": "no",
+  "r": "laʾ"
+ },
+ "منيح، الحمد لله": {
+  "l": "ar",
+  "w": "منيح، الحمد لله",
+  "ipa": "mniːħ ɪlħamˈdɪlla",
+  "g": "I'm well, thank God (a man speaking)",
+  "r": "mnīḥ, il-ḥamdilla"
+ },
+ "منيحة، الحمد لله": {
+  "l": "ar",
+  "w": "منيحة، الحمد لله",
+  "ipa": "ˈmniːħa lħamˈdɪlla",
+  "g": "I'm well, thank God (a woman speaking)",
+  "r": "mnīḥa, l-ḥamdilla"
+ },
+ "وإنتَ؟": {
+  "l": "ar",
+  "w": "وإنتَ؟",
+  "ipa": "ˈwɪnta",
+  "g": "and you? (to a man)",
+  "r": "w-inta?"
+ },
+ "وإنتِ؟": {
+  "l": "ar",
+  "w": "وإنتِ؟",
+  "ipa": "ˈwɪnti",
+  "g": "and you? (to a woman)",
+  "r": "w-inti?"
+ },
+ "لو سمحت": {
+  "l": "ar",
+  "w": "لو سمحت",
+  "ipa": "law saˈmaħt",
+  "g": "please; excuse me (to a man)",
+  "r": "law samaḥt"
+ },
+ "لو سمحتي": {
+  "l": "ar",
+  "w": "لو سمحتي",
+  "ipa": "law saˈmaħti",
+  "g": "please; excuse me (to a woman)",
+  "r": "law samaḥti"
+ },
+ "شكراً": {
+  "l": "ar",
+  "w": "شكراً",
+  "ipa": "ˈʃʊkran",
+  "g": "thank you",
+  "r": "shukran"
+ },
+ "عفواً": {
+  "l": "ar",
+  "w": "عفواً",
+  "ipa": "ˈʕafwan",
+  "g": "you're welcome",
+  "r": "ʿafwan"
+ },
+ "مع السلامة": {
+  "l": "ar",
+  "w": "مع السلامة",
+  "ipa": "maʕ ɪssaˈlaːme",
+  "g": "goodbye",
+  "r": "maʿ is-salāme"
+ },
+ "كاسة": {
+  "l": "ar",
+  "w": "كاسة",
+  "ipa": "ˈkaːse",
+  "g": "a glass",
+  "r": "kāse"
+ },
+ "كاسة ميّ": {
+  "l": "ar",
+  "w": "كاسة ميّ",
+  "ipa": "ˈkaːset majj",
+  "g": "a glass of water",
+  "r": "kāset mayy"
+ },
+ "ما بفهم": {
+  "l": "ar",
+  "w": "ما بفهم",
+  "ipa": "ma ˈbɪfham",
+  "g": "I don't understand",
+  "r": "ma bifham"
+ },
+ "شوي شوي": {
+  "l": "ar",
+  "w": "شوي شوي",
+  "ipa": "ʃwajj ʃwajj",
+  "g": "slowly; bit by bit",
+  "r": "shwayy shwayy"
+ },
+ "اسم": {
+  "l": "ar",
+  "w": "اسم",
+  "ipa": "ˈʔesem",
+  "g": "name",
+  "r": "esem"
+ },
+ "اسمي": {
+  "l": "ar",
+  "w": "اسمي",
+  "ipa": "ˈʔɪsmi",
+  "g": "my name",
+  "r": "ismi"
+ },
+ "شغلي": {
+  "l": "ar",
+  "w": "شغلي",
+  "ipa": "ˈʃʊɣli",
+  "g": "my work",
+  "r": "shughli"
+ },
  "هرم": {
   "l": "ar",
   "w": "هرم",
-  "ipa": "haram",
+  "ipa": "ˈharam",
   "g": "pyramid",
   "r": "haram"
  },
  "حرم": {
   "l": "ar",
   "w": "حرم",
-  "ipa": "ħaram",
+  "ipa": "ˈħaram",
   "g": "sanctuary",
   "r": "ḥaram"
  },
  "ألم": {
   "l": "ar",
   "w": "ألم",
-  "ipa": "ʔalam",
+  "ipa": "ˈʔalam",
   "g": "pain",
   "r": "ʾalam"
  },
  "حمل": {
   "l": "ar",
   "w": "حمل",
-  "ipa": "ħamal",
-  "g": "lamb",
+  "ipa": "ˈħamal",
+  "g": "he carried",
   "r": "ḥamal"
  },
  "خيمة": {
   "l": "ar",
   "w": "خيمة",
-  "ipa": "xeːme",
+  "ipa": "ˈxeːme",
   "g": "tent",
   "r": "khēme"
  },
  "غيمة": {
   "l": "ar",
   "w": "غيمة",
-  "ipa": "ɣeːme",
+  "ipa": "ˈɣeːme",
   "g": "cloud",
   "r": "ghēme"
  },
@@ -2077,7 +2315,7 @@
  "طاب": {
   "l": "ar",
   "w": "طاب",
-  "ipa": "tˤaːb",
+  "ipa": "tˤɑːb",
   "g": "became pleasant",
   "r": "ṭāb"
  },
@@ -2105,7 +2343,7 @@
  "صدّ": {
   "l": "ar",
   "w": "صدّ",
-  "ipa": "sˤadd",
+  "ipa": "sˤɑdd",
   "g": "pushed back",
   "r": "ṣadd"
  },
@@ -2119,35 +2357,35 @@
  "ضلّ": {
   "l": "ar",
   "w": "ضلّ",
-  "ipa": "dˤall",
+  "ipa": "dˤɑll",
   "g": "kept on",
   "r": "ḍall"
  },
  "عامل": {
   "l": "ar",
   "w": "عامل",
-  "ipa": "ʕaːmel",
+  "ipa": "ˈʕaːmel",
   "g": "worker",
   "r": "ʿāmel"
  },
  "خبز": {
   "l": "ar",
   "w": "خبز",
-  "ipa": "xebez",
+  "ipa": "ˈxebez",
   "g": "bread",
   "r": "khebez"
  },
  "مطبخ": {
   "l": "ar",
   "w": "مطبخ",
-  "ipa": "matˤbax",
+  "ipa": "ˈmɑtˤbɑx",
   "g": "kitchen",
   "r": "maṭbakh"
  },
  "شغل": {
   "l": "ar",
   "w": "شغل",
-  "ipa": "ʃeɣel",
+  "ipa": "ˈʃeɣel",
   "g": "work",
   "r": "sheghel"
  },
@@ -2161,7 +2399,7 @@
  "ولد": {
   "l": "ar",
   "w": "ولد",
-  "ipa": "walad",
+  "ipa": "ˈwalad",
   "g": "boy",
   "r": "walad"
  },
@@ -2175,21 +2413,21 @@
  "جوّا": {
   "l": "ar",
   "w": "جوّا",
-  "ipa": "ʒuwwa",
+  "ipa": "ˈʒʊwwa",
   "g": "inside",
   "r": "juwwa"
  },
  "سيّارة": {
   "l": "ar",
   "w": "سيّارة",
-  "ipa": "sajjaːra",
+  "ipa": "sajˈjaːra",
   "g": "car",
   "r": "sayyāra"
  },
  "قهوة": {
   "l": "ar",
   "w": "قهوة",
-  "ipa": "ʔahwe",
+  "ipa": "ˈʔahwe",
   "g": "coffee",
   "r": "ʾahwe"
  },
@@ -2203,65 +2441,65 @@
  "دقيقة": {
   "l": "ar",
   "w": "دقيقة",
-  "ipa": "dʔiːʔa",
+  "ipa": "ˈdʔiːʔa",
   "g": "minute",
   "r": "dʾīʾa"
  },
  "القدس": {
   "l": "ar",
   "w": "القدس",
-  "ipa": "ilʔuds",
+  "ipa": "ɪlˈʔʊds",
   "g": "Jerusalem",
   "r": "il-ʾuds"
  },
  "قمر": {
   "l": "ar",
   "w": "قمر",
-  "ipa": "ʔamar",
+  "ipa": "ˈʔamar",
   "g": "moon",
   "r": "ʾamar"
  },
  "كبيرة": {
   "l": "ar",
   "w": "كبيرة",
-  "ipa": "kbiːre",
+  "ipa": "ˈkbiːre",
   "g": "big (f.)",
   "r": "kbīre"
  },
  "بيضة": {
   "l": "ar",
   "w": "بيضة",
-  "ipa": "beːdˤa",
+  "ipa": "ˈbeːdˤɑ",
   "g": "egg",
   "r": "bēḍa"
  },
  "ساعة": {
   "l": "ar",
   "w": "ساعة",
-  "ipa": "saːʕa",
+  "ipa": "ˈsaːʕa",
   "g": "hour; watch",
   "r": "sāʿa"
  },
  "شجرة": {
   "l": "ar",
   "w": "شجرة",
-  "ipa": "ʃaʒara",
+  "ipa": "ˈʃaʒara",
   "g": "tree",
   "r": "shajara"
  },
  "ذكي": {
   "l": "ar",
   "w": "ذكي",
-  "ipa": "zaki",
+  "ipa": "ˈzaki",
   "g": "smart",
   "r": "zaki"
  },
  "ثقافة": {
   "l": "ar",
   "w": "ثقافة",
-  "ipa": "saʔaːfe",
+  "ipa": "saˈqɑːfe",
   "g": "culture",
-  "r": "saʾāfe"
+  "r": "saqāfe"
  },
  "كتاب": {
   "l": "ar",
@@ -2280,78 +2518,78 @@
  "بالبيت": {
   "l": "ar",
   "w": "بالبيت",
-  "ipa": "bilbeːt",
+  "ipa": "bɪlˈbeːt",
   "g": "at home",
   "r": "bil-bēt"
  },
  "بنت كبيرة": {
   "l": "ar",
   "w": "بنت كبيرة",
-  "ipa": "bint ikbiːre",
+  "ipa": "bɪnt ɪkˈbiːre",
   "g": "a big girl",
   "r": "bint ikbīre"
  },
  "من بيروت": {
   "l": "ar",
   "w": "من بيروت",
-  "ipa": "mim beːruːt",
+  "ipa": "mɪm beːˈruːt",
   "g": "from Beirut",
   "r": "mim bērūt"
  },
  "شو عم تعمل؟": {
   "l": "ar",
   "w": "شو عم تعمل؟",
-  "ipa": "ʃuː ʕam taʕmel",
-  "g": "What are you doing?",
+  "ipa": "ʃuː ʕam ˈtaʕmel",
+  "g": "What are you doing? (to a man)",
   "r": "shū ʿam taʿmel?"
  },
  "وين رايح؟": {
   "l": "ar",
   "w": "وين رايح؟",
-  "ipa": "weːn raːjeħ",
-  "g": "Where are you going?",
+  "ipa": "weːn ˈraːjeħ",
+  "g": "Where are you going? (to a man)",
   "r": "wēn rāyeḥ?"
  },
  "بدّي قهوة": {
   "l": "ar",
   "w": "بدّي قهوة",
-  "ipa": "biddi ʔahwe",
+  "ipa": "ˈbɪddi ˈʔahwe",
   "g": "I want coffee",
   "r": "biddi ʾahwe"
  },
  "ما بعرف": {
   "l": "ar",
   "w": "ما بعرف",
-  "ipa": "ma baʕref",
+  "ipa": "ma ˈbaʕref",
   "g": "I don't know",
   "r": "ma baʿref"
  },
  "الحمد لله": {
   "l": "ar",
   "w": "الحمد لله",
-  "ipa": "ilħamdilla",
+  "ipa": "ɪlħamˈdɪlla",
   "g": "thank God",
   "r": "il-ḥamdilla"
  },
  "إن شاء الله": {
   "l": "ar",
   "w": "إن شاء الله",
-  "ipa": "inʃaˈlla",
+  "ipa": "ɪnˈʃɑllɑ",
   "g": "God willing",
   "r": "inshalla"
  },
  "تشرّفنا": {
   "l": "ar",
   "w": "تشرّفنا",
-  "ipa": "tʃarrafna",
+  "ipa": "tʃarˈrafna",
   "g": "nice to meet you",
   "r": "tsharrafna"
  },
  "كيف حالك؟": {
   "l": "ar",
   "w": "كيف حالك؟",
-  "ipa": "keːf ħaːlak",
-  "g": "How are you?",
+  "ipa": "keːf ˈħaːlak",
+  "g": "How are you? (to a man)",
   "r": "kēf ḥālak?"
  },
  "叫": {
@@ -3344,16 +3582,16 @@
  "صباح الخير": {
   "l": "ar",
   "w": "صباح الخير",
-  "ipa": "sˤɑˈbɑːħ ilˈxeːr",
+  "ipa": "sˤɑˈbɑːħ ɪlˈxeːr",
   "g": "Good morning",
-  "r": "ṣabāḥ il-xēr",
+  "r": "ṣabāḥ il-khēr",
   "ph": {
    "id": "ar6a",
    "l": "ar",
    "lesson": "ar6",
    "w": "صباح الخير",
-   "r": "ṣabāḥ il-xēr",
-   "ipa": "sˤɑˈbɑːħ ilˈxeːr",
+   "r": "ṣabāḥ il-khēr",
+   "ipa": "sˤɑˈbɑːħ ɪlˈxeːr",
    "g": "Good morning",
    "note": "The emphatic ṣ darkens both a's in ṣabāḥ."
   }
@@ -3361,7 +3599,7 @@
  "الطقس حلو اليوم": {
   "l": "ar",
   "w": "الطقس حلو اليوم",
-  "ipa": "itˤˈtˤɑʔs ˈħilu lˈjoːm",
+  "ipa": "ɪtˤˈtˤɑʔs ˈħɪlu lˈjoːm",
   "g": "The weather is nice today",
   "r": "iṭ-ṭaʾs ḥilu l-yōm",
   "ph": {
@@ -3370,7 +3608,7 @@
    "lesson": "ar6",
    "w": "الطقس حلو اليوم",
    "r": "iṭ-ṭaʾs ḥilu l-yōm",
-   "ipa": "itˤˈtˤɑʔs ˈħilu lˈjoːm",
+   "ipa": "ɪtˤˈtˤɑʔs ˈħɪlu lˈjoːm",
    "g": "The weather is nice today",
    "note": "ṭ darkens the vowel after it; ق is a glottal stop."
   }
@@ -3378,17 +3616,17 @@
  "شو بدّك؟": {
   "l": "ar",
   "w": "شو بدّك؟",
-  "ipa": "ʃuː ˈbiddak",
-  "g": "What do you want?",
-  "r": "šū biddak",
+  "ipa": "ʃuː ˈbɪddak",
+  "g": "What do you want? (to a man)",
+  "r": "shū biddak",
   "ph": {
    "id": "ar8a",
    "l": "ar",
    "lesson": "ar8",
    "w": "شو بدّك؟",
-   "r": "šū biddak",
-   "ipa": "ʃuː ˈbiddak",
-   "g": "What do you want?",
+   "r": "shū biddak",
+   "ipa": "ʃuː ˈbɪddak",
+   "g": "What do you want? (to a man)",
    "note": "Hold the dd a beat longer."
   }
  },
@@ -3412,7 +3650,7 @@
  "صباح النور": {
   "l": "ar",
   "w": "صباح النور",
-  "ipa": "sˤɑˈbɑːħ inˈnuːr",
+  "ipa": "sˤɑˈbɑːħ ɪnˈnuːr",
   "g": "Good morning (reply)",
   "r": "ṣabāḥ in-nūr",
   "ph": {
@@ -3421,7 +3659,7 @@
    "lesson": "ar9",
    "w": "صباح النور",
    "r": "ṣabāḥ in-nūr",
-   "ipa": "sˤɑˈbɑːħ inˈnuːr",
+   "ipa": "sˤɑˈbɑːħ ɪnˈnuːr",
    "g": "Good morning (reply)",
    "note": "ن is a sun letter, so il- becomes in-nūr."
   }
@@ -3429,16 +3667,16 @@
  "الدنيا شوب": {
   "l": "ar",
   "w": "الدنيا شوب",
-  "ipa": "idˈdinja ʃoːb",
+  "ipa": "ɪdˈdɪnja ʃoːb",
   "g": "It's hot (lit. the world is hot)",
-  "r": "id-dinya šōb",
+  "r": "id-dinya shōb",
   "ph": {
    "id": "ar9b",
    "l": "ar",
    "lesson": "ar9",
    "w": "الدنيا شوب",
-   "r": "id-dinya šōb",
-   "ipa": "idˈdinja ʃoːb",
+   "r": "id-dinya shōb",
+   "ipa": "ɪdˈdɪnja ʃoːb",
    "g": "It's hot (lit. the world is hot)",
    "note": "د is a sun letter: id-dinya, not il-dinya."
   }
@@ -3446,16 +3684,16 @@
  "شو اسمك؟": {
   "l": "ar",
   "w": "شو اسمك؟",
-  "ipa": "ʃuː ˈismak",
+  "ipa": "ʃuː ˈɪsmak",
   "g": "What's your name? (to a man)",
-  "r": "šū ismak",
+  "r": "shū ismak",
   "ph": {
    "id": "ar10a",
    "l": "ar",
    "lesson": "ar10",
    "w": "شو اسمك؟",
-   "r": "šū ismak",
-   "ipa": "ʃuː ˈismak",
+   "r": "shū ismak",
+   "ipa": "ʃuː ˈɪsmak",
    "g": "What's your name? (to a man)",
    "note": "شو is Levantine for MSA ماذا."
   }
@@ -3463,16 +3701,16 @@
  "هلّق مش فاضي": {
   "l": "ar",
   "w": "هلّق مش فاضي",
-  "ipa": "ˈhallaʔ miʃ ˈfaːdˤi",
+  "ipa": "ˈhallaʔ mɪʃ ˈfɑːdˤi",
   "g": "I'm busy right now",
-  "r": "hallaʾ miš fāḍi",
+  "r": "hallaʾ mish fāḍi",
   "ph": {
    "id": "ar10b",
    "l": "ar",
    "lesson": "ar10",
    "w": "هلّق مش فاضي",
-   "r": "hallaʾ miš fāḍi",
-   "ipa": "ˈhallaʔ miʃ ˈfaːdˤi",
+   "r": "hallaʾ mish fāḍi",
+   "ipa": "ˈhallaʔ mɪʃ ˈfɑːdˤi",
    "g": "I'm busy right now",
    "note": "ق at the end of hallaʾ is a glottal stop."
   }
@@ -3482,13 +3720,13 @@
   "w": "قدّيش حقّه؟",
   "ipa": "ʔadˈdeːʃ ˈħaʔʔo",
   "g": "How much is it?",
-  "r": "ʾaddēš ḥaʾʾo",
+  "r": "ʾaddēsh ḥaʾʾo",
   "ph": {
    "id": "ar10c",
    "l": "ar",
    "lesson": "ar10",
    "w": "قدّيش حقّه؟",
-   "r": "ʾaddēš ḥaʾʾo",
+   "r": "ʾaddēsh ḥaʾʾo",
    "ipa": "ʔadˈdeːʃ ˈħaʔʔo",
    "g": "How much is it?",
    "note": "Both ق's are glottal stops, and the doubled one is held."
@@ -3514,7 +3752,7 @@
  "بدّي كاسة مي": {
   "l": "ar",
   "w": "بدّي كاسة مي",
-  "ipa": "ˈbiddi ˈkaːset majj",
+  "ipa": "ˈbɪddi ˈkaːset majj",
   "g": "I want a glass of water",
   "r": "biddi kāset mayy",
   "ph": {
@@ -3523,7 +3761,7 @@
    "lesson": "ar11",
    "w": "بدّي كاسة مي",
    "r": "biddi kāset mayy",
-   "ipa": "ˈbiddi ˈkaːset majj",
+   "ipa": "ˈbɪddi ˈkaːset majj",
    "g": "I want a glass of water",
    "note": "Stress falls on the long vowel in kāset."
   }
@@ -3779,14 +4017,14 @@
  "كيفك اليوم؟": {
   "l": "ar",
   "w": "كيفك اليوم؟",
-  "ipa": "ˈkiːfak ilˈjoːm",
+  "ipa": "ˈkiːfak ɪlˈjoːm",
   "g": "How are you today? (to a man)",
   "r": "kīfak il-yōm",
   "ph": {
    "id": "arx1",
    "l": "ar",
    "w": "كيفك اليوم؟",
-   "ipa": "ˈkiːfak ilˈjoːm",
+   "ipa": "ˈkiːfak ɪlˈjoːm",
    "g": "How are you today? (to a man)",
    "r": "kīfak il-yōm",
    "note": "Two long vowels: ī in kīfak and ō in yōm."
@@ -3795,14 +4033,14 @@
  "من وين إنت؟": {
   "l": "ar",
   "w": "من وين إنت؟",
-  "ipa": "min weːn ˈʔinta",
+  "ipa": "mɪn weːn ˈʔɪnta",
   "g": "Where are you from? (to a man)",
   "r": "min wēn inta",
   "ph": {
    "id": "arx2",
    "l": "ar",
    "w": "من وين إنت؟",
-   "ipa": "min weːn ˈʔinta",
+   "ipa": "mɪn weːn ˈʔɪnta",
    "g": "Where are you from? (to a man)",
    "r": "min wēn inta",
    "note": "wēn has a pure long [eː], not the glide of English \"wane\"."
@@ -3827,16 +4065,16 @@
  "شكراً كتير.": {
   "l": "ar",
   "w": "شكراً كتير.",
-  "ipa": "ˈʃukran ktiːr",
+  "ipa": "ˈʃʊkran ktiːr",
   "g": "Thanks a lot.",
-  "r": "šukran ktīr",
+  "r": "shukran ktīr",
   "ph": {
    "id": "arx4",
    "l": "ar",
    "w": "شكراً كتير.",
-   "ipa": "ˈʃukran ktiːr",
+   "ipa": "ˈʃʊkran ktiːr",
    "g": "Thanks a lot.",
-   "r": "šukran ktīr",
+   "r": "shukran ktīr",
    "note": "ktīr starts with two consonants and no vowel between them."
   }
  },
@@ -3859,14 +4097,14 @@
  "وين الحمّام؟": {
   "l": "ar",
   "w": "وين الحمّام؟",
-  "ipa": "weːn ilħamˈmaːm",
+  "ipa": "weːn ɪlħamˈmaːm",
   "g": "Where is the bathroom?",
   "r": "wēn il-ḥammām",
   "ph": {
    "id": "arx6",
    "l": "ar",
    "w": "وين الحمّام؟",
-   "ipa": "weːn ilħamˈmaːm",
+   "ipa": "weːn ɪlħamˈmaːm",
    "g": "Where is the bathroom?",
    "r": "wēn il-ḥammām",
    "note": "Doubled mm, then a long ā that takes the stress."
@@ -3875,14 +4113,14 @@
  "عن إذنك.": {
   "l": "ar",
   "w": "عن إذنك.",
-  "ipa": "ʕan ˈʔiznak",
+  "ipa": "ʕan ˈʔɪznak",
   "g": "Excuse me (to a man).",
   "r": "ʿan iznak",
   "ph": {
    "id": "arx7",
    "l": "ar",
    "w": "عن إذنك.",
-   "ipa": "ʕan ˈʔiznak",
+   "ipa": "ʕan ˈʔɪznak",
    "g": "Excuse me (to a man).",
    "r": "ʿan iznak",
    "note": "ذ is said as [z] here; the phrase opens with ʿ."
@@ -3893,15 +4131,15 @@
   "w": "خلّيني شوف.",
   "ipa": "xalˈliːni ʃuːf",
   "g": "Let me see.",
-  "r": "xallīni šūf",
+  "r": "khallīni shūf",
   "ph": {
    "id": "arx8",
    "l": "ar",
    "w": "خلّيني شوف.",
    "ipa": "xalˈliːni ʃuːf",
    "g": "Let me see.",
-   "r": "xallīni šūf",
-   "note": "x is the back-of-throat [x]; hold the doubled ll."
+   "r": "khallīni shūf",
+   "note": "kh is the back-of-throat [x]; hold the doubled ll."
   }
  },
  "Nada de nada.": {
@@ -4055,7 +4293,7 @@
  "بحبّك كتير.": {
   "l": "ar",
   "w": "بحبّك كتير.",
-  "ipa": "baˈħibbak ktiːr",
+  "ipa": "baˈħɪbbak ktiːr",
   "g": "I love you very much (to a man).",
   "r": "baḥibbak ktīr",
   "ph": {
@@ -4063,7 +4301,7 @@
    "l": "ar",
    "lesson": "ar8",
    "w": "بحبّك كتير.",
-   "ipa": "baˈħibbak ktiːr",
+   "ipa": "baˈħɪbbak ktiːr",
    "g": "I love you very much (to a man).",
    "r": "baḥibbak ktīr",
    "note": "Hold the bb a beat longer; ktīr starts with two consonants."
@@ -4072,41 +4310,41 @@
  "كلّ شي تمام.": {
   "l": "ar",
   "w": "كلّ شي تمام.",
-  "ipa": "kill ʃi taˈmaːm",
+  "ipa": "kɪll ʃi taˈmaːm",
   "g": "Everything is fine.",
-  "r": "kill ši tamām",
+  "r": "kill shi tamām",
   "ph": {
    "id": "ar8d",
    "l": "ar",
    "lesson": "ar8",
    "w": "كلّ شي تمام.",
-   "ipa": "kill ʃi taˈmaːm",
+   "ipa": "kɪll ʃi taˈmaːm",
    "g": "Everything is fine.",
-   "r": "kill ši tamām",
-   "note": "Hold the ll of kill before moving on to š."
+   "r": "kill shi tamām",
+   "note": "Hold the ll of kill before moving on to sh."
   }
  },
  "وين الشنطة؟": {
   "l": "ar",
   "w": "وين الشنطة؟",
-  "ipa": "weːn iʃˈʃantˤɑ",
+  "ipa": "weːn ɪʃˈʃɑntˤɑ",
   "g": "Where is the bag?",
-  "r": "wēn iš-šanṭa",
+  "r": "wēn ish-shanṭa",
   "ph": {
    "id": "ar9c",
    "l": "ar",
    "lesson": "ar9",
    "w": "وين الشنطة؟",
-   "ipa": "weːn iʃˈʃantˤɑ",
+   "ipa": "weːn ɪʃˈʃɑntˤɑ",
    "g": "Where is the bag?",
-   "r": "wēn iš-šanṭa",
-   "note": "ش is a sun letter: iš-šanṭa, not il-šanṭa. ṭ darkens the last a."
+   "r": "wēn ish-shanṭa",
+   "note": "ش is a sun letter: ish-shanṭa, not il-shanṭa. ṭ darkens the last a."
   }
  },
  "السلام عليكم.": {
   "l": "ar",
   "w": "السلام عليكم.",
-  "ipa": "issaˈlaːmu ʕaˈlajkum",
+  "ipa": "ɪssaˈlaːmu ʕaˈlajkʊm",
   "g": "Peace be upon you (a greeting).",
   "r": "is-salāmu ʿalaykum",
   "ph": {
@@ -4114,7 +4352,7 @@
    "l": "ar",
    "lesson": "ar9",
    "w": "السلام عليكم.",
-   "ipa": "issaˈlaːmu ʕaˈlajkum",
+   "ipa": "ɪssaˈlaːmu ʕaˈlajkʊm",
    "g": "Peace be upon you (a greeting).",
    "r": "is-salāmu ʿalaykum",
    "note": "س is a sun letter: is-salām, not il-salām. In relaxed speech ʿalaykum often becomes ʿalēkum."
@@ -4123,7 +4361,7 @@
  "بتحكي إنكليزي؟": {
   "l": "ar",
   "w": "بتحكي إنكليزي؟",
-  "ipa": "ˈbtiħki ʔinɡˈliːzi",
+  "ipa": "ˈbtɪħki ʔɪnɡˈliːzi",
   "g": "Do you speak English?",
   "r": "btiḥki inglīzi",
   "ph": {
@@ -4131,7 +4369,7 @@
    "l": "ar",
    "lesson": "ar11",
    "w": "بتحكي إنكليزي؟",
-   "ipa": "ˈbtiħki ʔinɡˈliːzi",
+   "ipa": "ˈbtɪħki ʔɪnɡˈliːzi",
    "g": "Do you speak English?",
    "r": "btiḥki inglīzi",
    "note": "btiḥki starts with two consonants, bt, with no vowel between them."

@@ -38,7 +38,7 @@
     "l": "ar",
     "w": "راس",
     "r": "rās",
-    "ipa": "raːs",
+    "ipa": "rɑːs",
     "g": "head",
     "f": "ر"
    }
@@ -151,8 +151,8 @@
    {
     "l": "ar",
     "w": "خلص",
-    "r": "xalaṣ",
-    "ipa": "xalasˤ",
+    "r": "khalaṣ",
+    "ipa": "ˈxɑlɑsˤ",
     "g": "enough; done",
     "f": "خ"
    }
@@ -216,7 +216,7 @@
     "l": "ar",
     "w": "غالي",
     "r": "ghāli",
-    "ipa": "ɣaːli",
+    "ipa": "ˈɣaːli",
     "g": "expensive",
     "f": "غ"
    }
@@ -516,7 +516,7 @@
     "l": "ar",
     "w": "كتير",
     "r": "ktīr",
-    "ipa": "kt̪iːr",
+    "ipa": "ktiːr",
     "g": "a lot; very",
     "f": "ت"
    }
@@ -1094,7 +1094,7 @@
     "l": "ar",
     "w": "أنا",
     "r": "ana",
-    "ipa": "ʔana",
+    "ipa": "ˈʔana",
     "g": "I",
     "f": "أ"
    },
@@ -1111,7 +1111,7 @@
     "l": "ar",
     "w": "هلق",
     "r": "hallaʾ",
-    "ipa": "hallaʔ",
+    "ipa": "ˈhallaʔ",
     "g": "now",
     "f": "ق (end)",
     "t": "هلّأ"
@@ -1148,7 +1148,7 @@
     "l": "ar",
     "w": "مرحبا",
     "r": "marḥaba",
-    "ipa": "marħaba",
+    "ipa": "ˈmarħaba",
     "g": "hello",
     "f": "ح"
    },
@@ -1156,7 +1156,7 @@
     "l": "ar",
     "w": "حلو",
     "r": "ḥilu",
-    "ipa": "ħilu",
+    "ipa": "ˈħɪlu",
     "g": "sweet; nice",
     "f": "ح"
    },
@@ -1164,7 +1164,7 @@
     "l": "ar",
     "w": "حبيبي",
     "r": "ḥabībi",
-    "ipa": "ħabiːbi",
+    "ipa": "ħaˈbiːbi",
     "g": "my dear",
     "f": "ح"
    }
@@ -1208,7 +1208,7 @@
     "l": "ar",
     "w": "معليش",
     "r": "maʿlēsh",
-    "ipa": "maʕleːʃ",
+    "ipa": "maʕˈleːʃ",
     "g": "never mind",
     "f": "ع"
    },
@@ -1216,7 +1216,7 @@
     "l": "ar",
     "w": "سبعة",
     "r": "sabʿa",
-    "ipa": "sabʕa",
+    "ipa": "ˈsabʕa",
     "g": "seven",
     "f": "ع"
    }
@@ -1250,7 +1250,7 @@
     "l": "ar",
     "w": "قرآن",
     "r": "qurʾān",
-    "ipa": "qurʔaːn",
+    "ipa": "qʊrˈʔaːn",
     "g": "Quran",
     "f": "ق"
    },
@@ -1258,7 +1258,7 @@
     "l": "ar",
     "w": "استقلال",
     "r": "istiqlāl",
-    "ipa": "ʔist̪iqlaːl",
+    "ipa": "ʔɪstɪqˈlaːl",
     "g": "independence",
     "f": "ق"
    }
@@ -1294,7 +1294,7 @@
     "l": "ar",
     "w": "صباح",
     "r": "ṣabāḥ",
-    "ipa": "sˤabaːħ",
+    "ipa": "sˤɑˈbɑːħ",
     "g": "morning",
     "f": "ص"
    },
@@ -1339,7 +1339,7 @@
     "l": "ar",
     "w": "طيب",
     "r": "ṭayyeb",
-    "ipa": "tˤajjeb",
+    "ipa": "ˈtˤɑjjeb",
     "g": "OK; good",
     "f": "ط"
    },
@@ -1347,7 +1347,7 @@
     "l": "ar",
     "w": "طاولة",
     "r": "ṭāwle",
-    "ipa": "tˤaːwle",
+    "ipa": "ˈtˤɑːwle",
     "g": "table",
     "f": "ط"
    }
@@ -1384,7 +1384,7 @@
     "l": "ar",
     "w": "ضروري",
     "r": "ḍarūri",
-    "ipa": "dˤaruːri",
+    "ipa": "dˤɑˈruːri",
     "g": "necessary",
     "f": "ض"
    },
@@ -1392,7 +1392,7 @@
     "l": "ar",
     "w": "أبيض",
     "r": "abyaḍ",
-    "ipa": "ʔabjadˤ",
+    "ipa": "ˈʔɑbjɑdˤ",
     "g": "white",
     "f": "ض"
    }
@@ -1428,7 +1428,7 @@
     "l": "ar",
     "w": "ظريف",
     "r": "ẓarīf",
-    "ipa": "zˤariːf",
+    "ipa": "zˤɑˈriːf",
     "g": "charming; funny",
     "f": "ظ"
    },
@@ -1436,7 +1436,7 @@
     "l": "ar",
     "w": "مظبوط",
     "r": "maẓbūṭ",
-    "ipa": "mazˤbuːtˤ",
+    "ipa": "mɑzˤˈbuːtˤ",
     "g": "correct; exactly",
     "f": "ظ"
    }
@@ -1504,14 +1504,14 @@
   "how": [
    "Say \"measure\" and hold the middle sound.",
    "Now start words with it: جميل ʒamīl.",
-   "Don't add a \"d\" in front. That would be [dʒ], like English \"j\", which is what MSA and many Jordanians and Palestinians use."
+   "Don't add a \"d\" in front. That would be [dʒ], like English \"j\", which is what Standard Arabic and some cities, such as Amman and Aleppo, use."
   ],
   "ex": [
    {
     "l": "ar",
     "w": "جميل",
     "r": "jamīl",
-    "ipa": "ʒamiːl",
+    "ipa": "ʒaˈmiːl",
     "g": "beautiful",
     "f": "ج"
    },
@@ -1527,12 +1527,12 @@
     "l": "ar",
     "w": "رجّال",
     "r": "rijjāl",
-    "ipa": "riʒʒaːl",
+    "ipa": "rɪʒˈʒaːl",
     "g": "man",
     "f": "ج"
    }
   ],
-  "note": "Syrian and Lebanese speakers say ج as [ʒ]. Many Palestinians and Jordanians say [dʒ], and Egyptians say [ɡ].",
+  "note": "Damascus, Beirut, Jerusalem and Haifa say ج as [ʒ]. Amman, Hebron and Aleppo say [dʒ], and Egyptians say [ɡ].",
   "rel": [
    "h"
   ]
@@ -1575,11 +1575,11 @@
    },
    {
     "l": "ar",
-    "w": "بِنْت",
-    "r": "bint",
-    "ipa": "bint",
-    "g": "girl",
-    "f": "ِ"
+    "w": "تين",
+    "r": "tīn",
+    "ipa": "tiːn",
+    "g": "figs",
+    "f": "ي"
    }
   ],
   "rel": [

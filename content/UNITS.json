@@ -7768,7 +7768,7 @@
   "id": "ar",
   "l": "ar",
   "title": "The IPA, vowels and familiar sounds",
-  "sub": "How IPA writes Levantine Arabic, the vowel system, and the consonants you can already make.",
+  "sub": "How IPA writes Levantine Arabic, the vowel system, the consonants you can already make, and a first conversation.",
   "lessons": [
    {
     "id": "a01",
@@ -7779,22 +7779,43 @@
      {
       "t": "text",
       "h": "Three ways to write a word",
-      "html": "You'll meet Arabic words in three forms:<ol><li><b>Arabic script</b>, the real spelling (see the Read Arabic page). It usually leaves out short vowels.</li><li><b>Transliteration</b> into Latin letters, like <i>ḥabībi</i> or <i>ʿēn</i>. Every book uses a different system.</li><li><b>IPA</b>, which shows exactly what's said: حبيبي is <span class=\"ipa\">[ħabiːbi]</span>.</li></ol>This course teaches <b>Levantine Arabic</b>, the spoken Arabic of Syria, Lebanon, Jordan and Palestine. It differs from Modern Standard Arabic (the written language) in some sounds, and you'll learn both forms where they differ."
+      "html": "You'll meet Arabic words in three forms:<ol><li><b>Arabic script</b>, the real spelling (see the Read Arabic page). It usually leaves out short vowels.</li><li><b>Transliteration</b> into Latin letters, like <i>ḥabībi</i> or <i>ʿēn</i>. Every book uses a different system; the next page shows ours.</li><li><b>IPA</b>, which shows exactly what's said: حبيبي is <span class=\"ipa\">[ħaˈbiːbi]</span>.</li></ol>This course teaches <b>Levantine Arabic</b>, the spoken Arabic of Syria, Lebanon, Jordan and Palestine. It differs from Modern Standard Arabic (the written language) in some sounds, and you'll learn both forms where they differ."
+     },
+     {
+      "t": "text",
+      "h": "How this app spells Arabic in Latin letters",
+      "html": "You don't need to read Arabic script to start. Every word also has a spelling in Latin letters:<ul><li><b>A line over a vowel</b> means it's long: <i>ā ī ū ē ō</i>.</li><li><b>A dot under a letter</b> means a sound English doesn't have: <i>ḥ</i> is a squeezed h, and <i>ṣ ṭ ḍ ẓ</i> are the dark, \"emphatic\" s, t, d and z.</li><li><b>kh</b> is a scrape at the back of the mouth, <b>gh</b> is a gargle, <b>sh</b> is as in English, and <b>j</b> is the s of \"measure\".</li><li><b>ʾ</b> and <b>ʿ</b> look alike but are different sounds. <b>ʾ</b> curls like a closing quote: it's the catch in \"uh-oh\". <b>ʿ</b> curls like an opening quote: it's the throat sound ʿayn.</li></ul>All of these get their own lessons. To learn the script too, do one group on the <a href=\"#read\">Read Arabic</a> page after each of the first six lessons."
      },
      {
       "t": "sym",
-      "h": "Marks you'll see in Arabic IPA",
-      "intro": "Arabic uses a few IPA marks constantly. Tap the words to hear them.",
+      "h": "Two marks on almost every word",
+      "intro": "",
       "items": [
+       {
+        "s": "ˈ",
+        "n": "Stress mark",
+        "t": "The syllable right after it is the loudest one. Words with only one syllable don't need it.",
+        "k": [
+         "مرحبا",
+         "حبيبي"
+        ]
+       },
        {
         "s": "ː",
         "n": "Length mark",
-        "t": "The vowel is held about twice as long. Length changes meaning in Arabic.",
+        "t": "The vowel before it is held about twice as long. Length changes meaning in Arabic.",
         "k": [
          "جمل",
          "جمال"
         ]
-       },
+       }
+      ]
+     },
+     {
+      "t": "sym",
+      "h": "Marks for Arabic consonants",
+      "intro": "Arabic uses a few IPA marks constantly. Tap the words to hear them.",
+      "items": [
        {
         "s": "ˤ",
         "n": "Raised reversed glottal stop",
@@ -7840,7 +7861,7 @@
       "qs": [
        {
         "p": "Read the transcription. Which word is it?",
-        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ʒamaːl]</span>",
+        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ʒaˈmaːl]</span>",
         "o": [
          "جمل jamal (camel)",
          "جمال jamāl (beauty)"
@@ -7911,7 +7932,7 @@
      {
       "t": "text",
       "h": "Six vowels, plus two",
-      "html": "Arabic has three short vowels <span class=\"ipa\">[a i u]</span> and three long ones <span class=\"ipa\">[aː iː uː]</span>. Levantine adds two long vowels of its own, <span class=\"ipa\">[eː]</span> and <span class=\"ipa\">[oː]</span>: بيت <i>bēt</i> \"house\" and يوم <i>yōm</i> \"day\" (Standard Arabic has <i>bayt</i>, <i>yawm</i>).<br><br>Two habits to fix:<ul><li><b>Length matters.</b> كتب <i>katab</i> \"he wrote\" vs كاتب <i>kāteb</i> \"writer\". Hold long vowels about twice as long.</li><li><b>No glides.</b> Like Spanish, <span class=\"ipa\">[eː]</span> and <span class=\"ipa\">[oː]</span> hold still. English \"say\" and \"no\" glide.</li></ul>The vowel a also changes colour: bright, near \"cat\", next to most consonants, but deep, near \"father\", next to emphatics and q."
+      "html": "Arabic has three short vowels, a, i and u, and three long ones, <span class=\"ipa\">[aː iː uː]</span>. Levantine adds two long vowels of its own, <span class=\"ipa\">[eː]</span> and <span class=\"ipa\">[oː]</span>: بيت <i>bēt</i> \"house\" and يوم <i>yōm</i> \"day\" (Standard Arabic has <i>bayt</i>, <i>yawm</i>).<br><br>Two habits to fix:<ul><li><b>Length matters.</b> كتب <i>katab</i> \"he wrote\" vs كاتب <i>kāteb</i> \"writer\". Hold long vowels about twice as long.</li><li><b>No glides.</b> Like Spanish, <span class=\"ipa\">[eː]</span> and <span class=\"ipa\">[oː]</span> hold still. English \"say\" and \"no\" glide.</li><li><b>Short i and u aren't \"ee\" and \"oo\".</b> Inside a word they are looser: <span class=\"ipa\">[ɪ]</span> as in \"bin\" and <span class=\"ipa\">[ʊ]</span> as in \"put\". Only at the end of a word is a short i or u a clear <span class=\"ipa\">[i]</span> or <span class=\"ipa\">[u]</span>, as in <i>ḥabībi</i>.</li></ul>The vowel a also changes colour: bright, near \"cat\", next to most consonants, but deep, near \"father\", next to the emphatic consonants you'll meet later."
      },
      {
       "t": "cmp",
@@ -7948,7 +7969,7 @@
      },
      {
       "t": "listen",
-      "h": "Short vs long",
+      "h": "Short vs long a",
       "keys": [
        "جمل",
        "جمال",
@@ -7957,9 +7978,29 @@
       ]
      },
      {
+      "t": "listen",
+      "h": "Short i and u inside a word",
+      "keys": [
+       "بِنْت",
+       "بدي",
+       "القدس",
+       "جوّا"
+      ],
+      "note": "In Syria and Lebanon, a stressed short i or u often slides toward the \"uh\" of \"about\". You may hear bint sound like \"bənt\". That is normal, not a mistake."
+     },
+     {
+      "t": "listen",
+      "h": "Short i and u at the end of a word",
+      "keys": [
+       "حبيبي",
+       "ذكي",
+       "حلو"
+      ]
+     },
+     {
       "t": "feel",
       "h": "Count the length",
-      "html": "Tap your finger once for a short vowel and twice for a long one as you say <i>ja-mal</i> (camel) and <i>ja-māal</i> (beauty). The second a in <i>jamāl</i> gets two taps. Then try <i>katab / kāteb</i>.",
+      "html": "Tap your finger once for a short vowel and twice for a long one as you say <i>ja-mal</i> (camel) and <i>ja-māal</i> (beauty). The second a in <i>jamāl</i> gets two taps.",
       "keys": [
        "جمل",
        "جمال"
@@ -7983,8 +8024,8 @@
         "p": "Listen. Which transcription matches?",
         "q": "Which transcription matches what you hear?",
         "o": [
-         "[ʒamaːl]",
-         "[ʒamal]"
+         "[ʒaˈmaːl]",
+         "[ˈʒamal]"
         ],
         "a": 0,
         "oi": true,
@@ -7992,7 +8033,7 @@
        },
        {
         "p": "Read the transcription. Which word is it?",
-        "q": "<span class=\"ipa\" style=\"font-size:30px\">[kaːteb]</span>",
+        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ˈkaːteb]</span>",
         "o": [
          "كتب katab (he wrote)",
          "كاتب kāteb (writer)"
@@ -8012,6 +8053,18 @@
         "a": 0,
         "oi": true,
         "why": "Levantine ē holds still."
+       },
+       {
+        "w": "بِنْت",
+        "p": "Listen. Which transcription matches?",
+        "q": "Which transcription matches what you hear?",
+        "o": [
+         "[bɪnt]",
+         "[biːnt]"
+        ],
+        "a": 0,
+        "oi": true,
+        "why": "A short, loose i, as in \"bin\". Not \"ee\"."
        },
        {
         "w": null,
@@ -8073,7 +8126,7 @@
      {
       "t": "text",
       "h": "Where ē and ō come from",
-      "html": "Standard Arabic has two diphthongs, <span class=\"ipa\">[aj]</span> and <span class=\"ipa\">[aw]</span>. In Levantine they have become long, steady vowels:<ul><li><span class=\"ipa\">[aj]</span> → <span class=\"ipa\">[eː]</span>: <i>bayt</i> → بيت <i>bēt</i> \"house\", <i>ʿayn</i> → عين <i>ʿēn</i> \"eye\"</li><li><span class=\"ipa\">[aw]</span> → <span class=\"ipa\">[oː]</span>: <i>yawm</i> → يوم <i>yōm</i> \"day\", <i>tawb</i> → توب <i>tōb</i> \"garment\"</li></ul>The script writes them with ي and و, the same letters used for <span class=\"ipa\">[iː]</span> and <span class=\"ipa\">[uː]</span>. Nothing in normal spelling tells you which one a word has: تين is <i>tīn</i> but بيت is <i>bēt</i>. You learn it with each word, by ear."
+      "html": "Standard Arabic has two diphthongs, <span class=\"ipa\">[aj]</span> and <span class=\"ipa\">[aw]</span>. In Levantine they have become long, steady vowels:<ul><li><span class=\"ipa\">[aj]</span> → <span class=\"ipa\">[eː]</span>: <i>bayt</i> → بيت <i>bēt</i> \"house\", <i>zayt</i> → زيت <i>zēt</i> \"oil\"</li><li><span class=\"ipa\">[aw]</span> → <span class=\"ipa\">[oː]</span>: <i>yawm</i> → يوم <i>yōm</i> \"day\", <i>thawb</i> → توب <i>tōb</i> \"garment\"</li></ul>The script writes them with ي and و, the same letters used for <span class=\"ipa\">[iː]</span> and <span class=\"ipa\">[uː]</span>. Nothing in normal spelling tells you which one a word has: تين is <i>tīn</i> but بيت is <i>bēt</i>. You learn it with each word, by ear."
      },
      {
       "t": "cmp",
@@ -8097,11 +8150,8 @@
       "h": "ē",
       "keys": [
        "بيت",
-       "عين",
-       "صيف",
-       "خيمة",
-       "غيمة",
-       "زيت"
+       "زيت",
+       "هيك"
       ]
      },
      {
@@ -8110,7 +8160,7 @@
       "keys": [
        "يوم",
        "توب",
-       "طوب"
+       "هون"
       ]
      },
      {
@@ -8126,7 +8176,7 @@
      {
       "t": "feel",
       "h": "Hold it still",
-      "html": "Say <i>bēt</i> and hold the vowel for two full seconds: \"beeeeet\" with the \"e\" of \"bed\" made long. Watch your jaw in a mirror: it shouldn't rise at the end. Then do <i>yōm</i>, keeping your lips in the same rounded shape until the m.",
+      "html": "Say <i>bēt</i> and hold the vowel for two full seconds: start to say \"bait\", freeze before the \"y\" glide, and keep that vowel going. Watch your jaw in a mirror: it shouldn't rise at the end. Then do <i>yōm</i>, keeping your lips in the same rounded shape until the m.",
       "keys": [
        "بيت",
        "يوم"
@@ -8134,6 +8184,13 @@
       "yes": "That's it: long, steady vowels.",
       "no": "Exaggerate the length first, then make sure nothing moves. If your jaw closes at the end, you're saying the English \"ay\".",
       "q": "Could you keep the vowel steady?"
+     },
+     {
+      "t": "pairs",
+      "ids": [
+       "ar-vey"
+      ],
+      "n": 6
      },
      {
       "t": "ruleq",
@@ -8166,14 +8223,14 @@
        },
        {
         "p": "Read the transcription. Which word is it?",
-        "q": "<span class=\"ipa\" style=\"font-size:30px\">[xeːme]</span>",
+        "q": "<span class=\"ipa\" style=\"font-size:30px\">[zeːt]</span>",
         "o": [
-         "خيمة (tent)",
-         "غيمة (cloud)"
+         "زيت zēt (oil)",
+         "تين tīn (figs)"
         ],
         "a": 0,
-        "fw": "خيمة",
-        "why": "[x] is خ."
+        "fw": "زيت",
+        "why": "[eː] is ē, and [z] is as in English."
        },
        {
         "w": null,
@@ -8197,10 +8254,10 @@
         "why": "ي is the consonant [j]; و is the long vowel [oː]."
        },
        {
-        "w": "خيمة",
-        "a": "x eː m e",
-        "x": "aj a",
-        "why": "ē, and the feminine ending -e."
+        "w": "زيت",
+        "a": "z eː t",
+        "x": "aj iː",
+        "why": "ي is the long vowel [eː] here."
        }
       ]
      },
@@ -8209,158 +8266,16 @@
       "keys": [
        "بيت",
        "يوم",
-       "عين"
+       "هون"
       ]
      }
     ],
     "adds": [
+     "p:ar-vey",
      "r:a18"
     ],
     "unit": "ar",
     "n": 3
-   },
-   {
-    "id": "a19",
-    "title": "Bright and dark a; the -a / -e ending",
-    "kind": "sounds",
-    "min": 8,
-    "steps": [
-     {
-      "t": "text",
-      "h": "Two colours of a",
-      "html": "Arabic a changes colour depending on its neighbours:<ul><li><b>Bright</b>, close to the a of \"cat\": next to most consonants. باب, جمال, كتب.</li><li><b>Dark</b>, close to the a of \"father\": next to the emphatics ص ض ط ظ, and usually ق, خ, غ and ر. صار, طيب, راس.</li></ul>Transcriptions (including this app) write both as <span class=\"ipa\">[a]</span> because the colour is predictable. Letting the consonant colour the vowel is a big part of sounding natural."
-     },
-     {
-      "t": "listen",
-      "h": "Bright a",
-      "keys": [
-       "باب",
-       "جمال",
-       "كتب"
-      ]
-     },
-     {
-      "t": "listen",
-      "h": "Dark a",
-      "keys": [
-       "صار",
-       "طيب",
-       "راس"
-      ]
-     },
-     {
-      "t": "text",
-      "h": "The feminine ending ة",
-      "html": "Many nouns and adjectives end in ة (tāʾ marbūṭa). Levantine says it as <span class=\"ipa\">[e]</span> after most consonants: مدرسة <i>madrase</i>, كبيرة <i>kbīre</i>, قهوة <i>ʾahwe</i>. But after the \"back\" consonants (emphatics, ح ع خ غ, ق) and usually after ر, it stays <span class=\"ipa\">[a]</span>: بيضة <i>bēḍa</i>, منيحة <i>mnīḥa</i>, ساعة <i>sāʿa</i>, شجرة <i>shajara</i>.<br><br>It's the same rule as the colour of a: back consonants pull the vowel back. (Lebanese speakers raise it even further, toward <span class=\"ipa\">[i]</span>.)"
-     },
-     {
-      "t": "listen",
-      "h": "Ending in -e",
-      "keys": [
-       "مدرسة",
-       "كبيرة",
-       "قهوة",
-       "طاولة"
-      ]
-     },
-     {
-      "t": "listen",
-      "h": "Ending in -a",
-      "keys": [
-       "سبعة",
-       "بيضة",
-       "ساعة",
-       "شجرة"
-      ]
-     },
-     {
-      "t": "ruleq",
-      "qs": [
-       {
-        "w": "بيضة",
-        "q": "How does بيضة end?",
-        "o": [
-         "-e",
-         "-a"
-        ],
-        "a": 1,
-        "why": "After the emphatic ض, -a."
-       },
-       {
-        "w": "كبيرة",
-        "q": "How does كبيرة end?",
-        "o": [
-         "-e",
-         "-a"
-        ],
-        "a": 0,
-        "why": "After plain r in this word, -e."
-       },
-       {
-        "w": "ساعة",
-        "q": "How does ساعة end?",
-        "o": [
-         "-e",
-         "-a"
-        ],
-        "a": 1,
-        "why": "After ع, -a."
-       },
-       {
-        "w": "مدرسة",
-        "p": "Listen. Which transcription matches?",
-        "q": "Which transcription matches what you hear?",
-        "o": [
-         "[ˈmadrase]",
-         "[ˈmadrasa]"
-        ],
-        "a": 0,
-        "oi": true,
-        "why": "After s, -e."
-       },
-       {
-        "w": null,
-        "q": "Next to an emphatic consonant, a sounds…",
-        "o": [
-         "brighter, like \"cat\"",
-         "darker, like \"father\""
-        ],
-        "a": 1,
-        "why": ""
-       }
-      ]
-     },
-     {
-      "t": "build",
-      "items": [
-       {
-        "w": "كبيرة",
-        "a": "k b iː r e",
-        "x": "a i",
-        "why": "-e ending."
-       },
-       {
-        "w": "بيضة",
-        "a": "b eː dˤ a",
-        "x": "e d",
-        "why": "-a after ض."
-       }
-      ]
-     },
-     {
-      "t": "speak",
-      "keys": [
-       "مدرسة",
-       "بيضة",
-       "قهوة"
-      ]
-     }
-    ],
-    "adds": [
-     "r:a19"
-    ],
-    "unit": "ar",
-    "n": 4
    },
    {
     "id": "a03",
@@ -8371,7 +8286,7 @@
      {
       "t": "text",
       "h": "A head start",
-      "html": "Much of Arabic is familiar:<ul><li><b>From English:</b> b, f, m, n, l, w, y, s, z, k, h, and ش <span class=\"ipa\">[ʃ]</span> (sh).</li><li><b>Levantine ج</b> is <span class=\"ipa\">[ʒ]</span>, the s in \"measure\". Standard Arabic and some regions say <span class=\"ipa\">[dʒ]</span>, as in \"jam\".</li><li><b>ت and د</b> are dental, like Spanish: the tongue touches the back of the teeth, and t has little puff.</li><li><b>No p or v.</b> Arabic speakers often say \"b\" and \"f\" for them in foreign words.</li></ul>"
+      "html": "Much of Arabic is familiar:<ul><li><b>From English:</b> b, f, m, n, l, w, y, s, z, k, h, and ش <span class=\"ipa\">[ʃ]</span> (sh).</li><li><b>Levantine ج</b> is <span class=\"ipa\">[ʒ]</span>, the s in \"measure\". Standard Arabic and some regions say <span class=\"ipa\">[dʒ]</span>, as in \"jam\".</li><li><b>ت and د</b> are dental, like Spanish: the tongue touches the back of the teeth. A small puff of air after t is fine; you'll hear one in the recordings.</li><li><b>No p or v.</b> Arabic speakers often say \"b\" and \"f\" for them in foreign words.</li></ul>"
      },
      {
       "t": "cmp",
@@ -8419,8 +8334,8 @@
         "p": "Listen. Which transcription matches?",
         "q": "Which transcription matches what you hear?",
         "o": [
-         "[ʒamiːl]",
-         "[dʒamiːl]"
+         "[ʒaˈmiːl]",
+         "[dʒaˈmiːl]"
         ],
         "a": 0,
         "oi": true,
@@ -8482,7 +8397,7 @@
      "r:a03"
     ],
     "unit": "ar",
-    "n": 5
+    "n": 4
    },
    {
     "id": "a20",
@@ -8493,7 +8408,7 @@
      {
       "t": "text",
       "h": "Consonant or vowel?",
-      "html": "و and ي do three different jobs:<ul><li>و: the consonant <span class=\"ipa\">[w]</span> (ولد <i>walad</i> \"boy\"), the long vowel <span class=\"ipa\">[uː]</span> (نُور <i>nūr</i>), or Levantine <span class=\"ipa\">[oː]</span> (يوم <i>yōm</i>).</li><li>ي: the consonant <span class=\"ipa\">[j]</span> (يوم, جاي), the long vowel <span class=\"ipa\">[iː]</span> (تين), or Levantine <span class=\"ipa\">[eː]</span> (بيت).</li></ul>With shadda they're doubled consonants, held longer: جوّا <i>juwwa</i> \"inside\", سيّارة <i>sayyāra</i> \"car\"."
+      "html": "و and ي do three different jobs:<ul><li>و: the consonant <span class=\"ipa\">[w]</span> (ولد <i>walad</i> \"boy\"), the long vowel <span class=\"ipa\">[uː]</span> (نُور <i>nūr</i>), or Levantine <span class=\"ipa\">[oː]</span> (يوم <i>yōm</i>).</li><li>ي: the consonant <span class=\"ipa\">[j]</span> (يوم <i>yōm</i>, جاي <i>jāy</i>), the long vowel <span class=\"ipa\">[iː]</span> (تين <i>tīn</i>), or Levantine <span class=\"ipa\">[eː]</span> (بيت <i>bēt</i>).</li></ul>With shadda they're doubled consonants, held longer: جوّا <i>juwwa</i> \"inside\", سيّارة <i>sayyāra</i> \"car\"."
      },
      {
       "t": "sym",
@@ -8558,10 +8473,10 @@
       "qs": [
        {
         "p": "Read the transcription. Which word is it?",
-        "q": "<span class=\"ipa\" style=\"font-size:30px\">[walad]</span>",
+        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ˈwalad]</span>",
         "o": [
-         "ولد (boy)",
-         "ورد (roses)"
+         "ولد walad (boy)",
+         "ورد ward (roses)"
         ],
         "a": 0,
         "fw": "ولد",
@@ -8572,8 +8487,8 @@
         "p": "Listen. Which transcription matches?",
         "q": "Which transcription matches what you hear?",
         "o": [
-         "[sajjaːra]",
-         "[sajaːra]"
+         "[sajˈjaːra]",
+         "[saˈjaːra]"
         ],
         "a": 0,
         "oi": true,
@@ -8614,7 +8529,7 @@
        },
        {
         "w": "جوّا",
-        "a": "ʒ u w w a",
+        "a": "ʒ ʊ w w a",
         "x": "uː",
         "why": "Doubled w."
        }
@@ -8633,7 +8548,7 @@
      "r:a20"
     ],
     "unit": "ar",
-    "n": 6
+    "n": 5
    },
    {
     "id": "a04",
@@ -8671,7 +8586,7 @@
        "كبير",
        "مرة",
        "مرّة",
-       "ضروري"
+       "ورد"
       ]
      },
      {
@@ -8682,8 +8597,8 @@
         "p": "Listen. Which transcription matches?",
         "q": "Which transcription matches what you hear?",
         "o": [
-         "[raːs]",
-         "[ɹaːs]"
+         "[rɑːs]",
+         "[ɹɑːs]"
         ],
         "a": 0,
         "oi": true,
@@ -8706,7 +8621,7 @@
       "items": [
        {
         "w": "راس",
-        "a": "r aː s",
+        "a": "r ɑː s",
         "x": "ɹ a",
         "why": "Trilled r, long a."
        },
@@ -8730,6 +8645,158 @@
     "adds": [
      "s:r",
      "r:a04"
+    ],
+    "unit": "ar",
+    "n": 6
+   },
+   {
+    "id": "a29",
+    "title": "Your first conversation",
+    "kind": "rule",
+    "min": 8,
+    "steps": [
+     {
+      "t": "text",
+      "h": "Enough to say hello",
+      "html": "You can already hold a tiny conversation. Some of these words have throat sounds (ḥ and ʿ) that you'll only learn in the next unit. Don't worry about them yet: copy what you hear, get the long vowels and the rhythm right, and people will understand you."
+     },
+     {
+      "t": "listen",
+      "h": "Hello",
+      "keys": [
+       "مرحبا",
+       "أهلا وسهلا"
+      ]
+     },
+     {
+      "t": "listen",
+      "h": "How are you?",
+      "keys": [
+       "كيفك",
+       "كيفِك؟",
+       "منيح، الحمد لله",
+       "منيحة، الحمد لله",
+       "وإنتَ؟",
+       "وإنتِ؟"
+      ],
+      "note": "\"You\" changes with the person: kīfak to a man, kīfik to a woman. A man says mnīḥ about himself, a woman says mnīḥa. A later lesson covers this."
+     },
+     {
+      "t": "listen",
+      "h": "Being polite",
+      "keys": [
+       "لو سمحت",
+       "لو سمحتي",
+       "شكراً",
+       "عفواً"
+      ]
+     },
+     {
+      "t": "listen",
+      "h": "Yes and no",
+      "keys": [
+       "إي",
+       "لأ"
+      ],
+      "note": "In Jordan and Palestine you'll also hear āh for yes. The no ends in a catch, as in \"uh-oh\"."
+     },
+     {
+      "t": "listen",
+      "h": "When you're lost",
+      "keys": [
+       "ما بفهم",
+       "شوي شوي"
+      ]
+     },
+     {
+      "t": "listen",
+      "h": "Goodbye",
+      "keys": [
+       "مع السلامة"
+      ]
+     },
+     {
+      "t": "listen",
+      "h": "Put it together",
+      "keys": [
+       "مرحبا",
+       "أهلا وسهلا",
+       "كيفِك؟",
+       "منيحة، الحمد لله",
+       "وإنتَ؟",
+       "منيح، الحمد لله",
+       "مع السلامة"
+      ],
+      "note": "A man greets a woman. He says lines 1, 3 and 6, she says lines 2, 4 and 5, and the goodbye is for both. Play a line, then try to say the next one before you play it."
+     },
+     {
+      "t": "ruleq",
+      "qs": [
+       {
+        "w": "كيفِك؟",
+        "q": "Which reply fits?",
+        "o": [
+         "mnīḥa, l-ḥamdilla",
+         "maʿ is-salāme",
+         "ʿafwan"
+        ],
+        "a": 0,
+        "why": "\"I'm well, thank God\", said by a woman."
+       },
+       {
+        "w": "شكراً",
+        "q": "Which reply fits?",
+        "o": [
+         "ahla w-sahla",
+         "ʿafwan",
+         "laʾ"
+        ],
+        "a": 1,
+        "why": "ʿafwan is \"you're welcome\"."
+       },
+       {
+        "w": "إي",
+        "q": "What does this mean?",
+        "o": [
+         "yes",
+         "no"
+        ],
+        "a": 0,
+        "why": "ʾē is yes."
+       },
+       {
+        "w": "لو سمحت",
+        "q": "When do you say this?",
+        "o": [
+         "To get a man's attention, or to say please",
+         "To say goodbye"
+        ],
+        "a": 0,
+        "why": "To a woman: law samaḥti."
+       },
+       {
+        "w": "ما بفهم",
+        "q": "What does this mean?",
+        "o": [
+         "Slowly",
+         "I don't understand"
+        ],
+        "a": 1,
+        "why": ""
+       }
+      ]
+     },
+     {
+      "t": "speak",
+      "keys": [
+       "مرحبا",
+       "شكراً",
+       "مع السلامة"
+      ]
+     }
+    ],
+    "adds": [
+     "r:a29"
     ],
     "unit": "ar",
     "n": 7
@@ -8758,7 +8825,7 @@
       "h": "From k to x",
       "html": "Say \"k\" and hold the back of your tongue where it touches the roof of your mouth. Lower it a hair and push air through: \"kkkhhh\". Now slide that scrape further back, as if clearing your throat gently. Say خبز <b>khebez</b>.",
       "keys": [
-       "خلص",
+       "خال",
        "خبز"
       ],
       "yes": "That's خ. Don't be shy: it's a strong sound.",
@@ -8771,15 +8838,15 @@
      },
      {
       "t": "listen",
-      "h": "خ at the start, middle and end",
+      "h": "خ at the start and at the end",
       "keys": [
-       "خلص",
        "خال",
        "خالي",
        "خبز",
        "خيمة",
        "مطبخ"
-      ]
+      ],
+      "note": "The ṭ in maṭbakh gets its own lesson later. For now, listen for the kh at the end."
      },
      {
       "t": "ruleq",
@@ -8789,9 +8856,9 @@
         "p": "Listen. Which transcription matches?",
         "q": "Which transcription matches what you hear?",
         "o": [
-         "[xebez]",
-         "[hebez]",
-         "[kebez]"
+         "[ˈxebez]",
+         "[ˈhebez]",
+         "[ˈkebez]"
         ],
         "a": 0,
         "oi": true,
@@ -8799,14 +8866,14 @@
        },
        {
         "p": "Read the transcription. Which word is it?",
-        "q": "<span class=\"ipa\" style=\"font-size:30px\">[matˤbax]</span>",
+        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ˈxeːme]</span>",
         "o": [
-         "مطبخ (kitchen)",
-         "مكتب (office)"
+         "خيمة khēme (tent)",
+         "هيك hēk (like this)"
         ],
         "a": 0,
-        "fw": "مطبخ",
-        "why": "Ends in [x]."
+        "fw": "خيمة",
+        "why": "Starts with [x]."
        },
        {
         "w": "خال",
@@ -8833,19 +8900,19 @@
         "why": "خ = [x]."
        },
        {
-        "w": "مطبخ",
-        "a": "m a tˤ b a x",
-        "x": "t h",
-        "why": "Emphatic ط, final خ."
+        "w": "خيمة",
+        "a": "x eː m e",
+        "x": "h k",
+        "why": "خ = [x], then a long ē."
        }
       ]
      },
      {
       "t": "speak",
       "keys": [
-       "خلص",
+       "خال",
        "خبز",
-       "مطبخ"
+       "خيمة"
       ]
      }
     ],
@@ -8890,7 +8957,6 @@
       "keys": [
        "غالي",
        "غيمة",
-       "صغير",
        "شغل",
        "مشغول"
       ]
@@ -8910,9 +8976,9 @@
         "p": "Listen. Which transcription matches?",
         "q": "Which transcription matches what you hear?",
         "o": [
-         "[ɣeːme]",
-         "[xeːme]",
-         "[ɡeːme]"
+         "[ˈɣeːme]",
+         "[ˈxeːme]",
+         "[ˈɡeːme]"
         ],
         "a": 0,
         "oi": true,
@@ -8920,10 +8986,10 @@
        },
        {
         "p": "Read the transcription. Which word is it?",
-        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ʃeɣel]</span>",
+        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ˈʃeɣel]</span>",
         "o": [
-         "شغل (work)",
-         "شكل (shape)"
+         "شغل sheghel (work)",
+         "شكل shakl (shape)"
         ],
         "a": 0,
         "fw": "شغل",
@@ -8934,8 +9000,8 @@
         "p": "Listen. Which transcription matches?",
         "q": "Which transcription matches what you hear?",
         "o": [
-         "[ɣaːli]",
-         "[ɡaːli]"
+         "[ˈɣaːli]",
+         "[ˈɡaːli]"
         ],
         "a": 0,
         "oi": true,
@@ -8963,10 +9029,10 @@
         "why": "غ = [ɣ]."
        },
        {
-        "w": "صغير",
-        "a": "sˤ ɣ iː r",
-        "x": "ɡ s",
-        "why": "Emphatic s, then غ."
+        "w": "غالي",
+        "a": "ɣ aː l i",
+        "x": "x ɡ",
+        "why": "غ = [ɣ], long a, short final i."
        }
       ]
      },
@@ -9043,8 +9109,7 @@
        "حلو",
        "حبيبي",
        "مرحبا",
-       "منيح",
-       "صباح"
+       "منيح"
       ]
      },
      {
@@ -9100,8 +9165,8 @@
       "items": [
        {
         "w": "حلو",
-        "a": "ħ i l u",
-        "x": "h x",
+        "a": "ħ ɪ l u",
+        "x": "h x i",
         "why": "ح = [ħ]."
        },
        {
@@ -9117,7 +9182,7 @@
       "keys": [
        "حلو",
        "مرحبا",
-       "صباح"
+       "منيح"
       ]
      }
     ],
@@ -9202,7 +9267,7 @@
        },
        {
         "p": "Read the transcription. Which word is it?",
-        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ʔamal]</span>",
+        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ˈʔamal]</span>",
         "o": [
          "عمل ʿamal (work)",
          "أمل ʾamal (hope)"
@@ -9329,7 +9394,7 @@
         "o": [
          "[ʔalb]",
          "[kalb]",
-         "[qalb]"
+         "[qɑlb]"
         ],
         "a": 0,
         "oi": true,
@@ -9396,14 +9461,14 @@
    },
    {
     "id": "a23",
-    "title": "ق: three pronunciations",
+    "title": "ق: four pronunciations",
     "kind": "sounds",
     "min": 7,
     "steps": [
      {
       "t": "text",
-      "h": "One letter, three sounds",
-      "html": "ق is pronounced differently depending on who's talking and what they're saying:<ul><li><b>City Levantine</b> (Damascus, Beirut, Jerusalem, Amman): <span class=\"ipa\">[ʔ]</span>, the glottal stop. قال <i>ʾāl</i> \"he said\", قهوة <i>ʾahwe</i> \"coffee\".</li><li><b>Formal, religious and Standard words</b>: <span class=\"ipa\">[q]</span>, made with the very back of the tongue against the uvula. قرآن <i>qurʾān</i>, استقلال <i>istiqlāl</i>.</li><li><b>Rural and Bedouin speech</b>, common in Jordan and Palestine: <span class=\"ipa\">[ɡ]</span>, so قال is <i>gāl</i>.</li></ul>This course uses the city <span class=\"ipa\">[ʔ]</span>, but you'll hear all three."
+      "h": "One letter, four sounds",
+      "html": "ق is pronounced differently depending on who's talking and what they're saying:<ul><li><b>City Levantine</b> (Damascus, Beirut, Jerusalem, Amman): <span class=\"ipa\">[ʔ]</span>, the glottal stop. قال <i>ʾāl</i> \"he said\", قهوة <i>ʾahwe</i> \"coffee\".</li><li><b>Formal, religious and Standard words</b>: <span class=\"ipa\">[q]</span>, made with the very back of the tongue against the uvula. قرآن <i>qurʾān</i>, استقلال <i>istiqlāl</i>, ثقافة <i>saqāfe</i> \"culture\". Druze speakers and some villages keep this [q] in everyday words too.</li><li><b>Bedouin speech and much of Jordan</b>: <span class=\"ipa\">[ɡ]</span>, so قال is <i>gāl</i>. In Amman you'll hear both <i>gāl</i> and <i>ʾāl</i>.</li><li><b>Villages in central Palestine</b>: <span class=\"ipa\">[k]</span>, so قال is <i>kāl</i>.</li></ul>This course uses the city <span class=\"ipa\">[ʔ]</span>, which is understood everywhere."
      },
      {
       "t": "listen",
@@ -9422,7 +9487,8 @@
       "h": "ق = [q]",
       "keys": [
        "قرآن",
-       "استقلال"
+       "استقلال",
+       "ثقافة"
       ]
      },
      {
@@ -9433,9 +9499,9 @@
         "p": "Listen. Which transcription matches?",
         "q": "Which transcription matches what you hear?",
         "o": [
-         "[ʔahwe]",
-         "[qahwe]",
-         "[kahwe]"
+         "[ˈʔahwe]",
+         "[ˈqɑhwe]",
+         "[ˈkahwe]"
         ],
         "a": 0,
         "oi": true,
@@ -9443,10 +9509,10 @@
        },
        {
         "p": "Read the transcription. Which word is it?",
-        "q": "<span class=\"ipa\" style=\"font-size:30px\">[dʔiːʔa]</span>",
+        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ˈdʔiːʔa]</span>",
         "o": [
-         "دقيقة (minute)",
-         "دكيكة"
+         "دقيقة dʾīʾa (minute)",
+         "حديقة ḥadīʾa (garden)"
         ],
         "a": 0,
         "fw": "دقيقة",
@@ -9454,14 +9520,14 @@
        },
        {
         "w": null,
-        "q": "In rural Jordanian speech, قال is often…",
+        "q": "In Bedouin speech and much of Jordan, قال is often…",
         "o": [
          "[ɡaːl]",
          "[xaːl]",
-         "[kaːl]"
+         "[ʔaːl]"
         ],
         "a": 0,
-        "why": ""
+        "why": "City speakers say [ʔaːl]. Some Palestinian villages say [kaːl]."
        },
        {
         "w": "قرآن",
@@ -9561,10 +9627,10 @@
       "qs": [
        {
         "p": "Read the transcription. Which word is it?",
-        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ħaram]</span>",
+        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ˈħaram]</span>",
         "o": [
-         "هرم (pyramid)",
-         "حرم (sanctuary)"
+         "هرم haram (pyramid)",
+         "حرم ḥaram (sanctuary)"
         ],
         "a": 1,
         "fw": "حرم",
@@ -9572,10 +9638,10 @@
        },
        {
         "p": "Read the transcription. Which word is it?",
-        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ʔalam]</span>",
+        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ˈʔalam]</span>",
         "o": [
-         "ألم (pain)",
-         "علم (flag)"
+         "ألم ʾalam (pain)",
+         "علم ʿalam (flag)"
         ],
         "a": 0,
         "fw": "ألم",
@@ -9583,10 +9649,10 @@
        },
        {
         "p": "Read the transcription. Which word is it?",
-        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ħamal]</span>",
+        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ˈħamal]</span>",
         "o": [
-         "حمل (lamb)",
-         "عمل (work)"
+         "حمل ḥamal (he carried)",
+         "عمل ʿamal (work)"
         ],
         "a": 0,
         "fw": "حمل",
@@ -9597,9 +9663,9 @@
         "p": "Listen. Which transcription matches?",
         "q": "Which transcription matches what you hear?",
         "o": [
-         "[ʕalam]",
-         "[ʔalam]",
-         "[ħalam]"
+         "[ˈʕalam]",
+         "[ˈʔalam]",
+         "[ˈħalam]"
         ],
         "a": 0,
         "oi": true,
@@ -9658,7 +9724,7 @@
      {
       "t": "text",
       "h": "A second, darker s and t",
-      "html": "Arabic has \"emphatic\" versions of s, t, d and z. You make the normal consonant while <b>pulling the root of your tongue back toward your throat</b> (and lowering the middle of the tongue). IPA marks this with <span class=\"ipa\">ˤ</span>: ص <span class=\"ipa\">[sˤ]</span>, ط <span class=\"ipa\">[tˤ]</span>.<br><br>The consonant itself only changes a little. The bigger clue is the vowels next to it: they become deeper and darker. سار <i>sār</i> has a bright a, near \"cat\"; صار <i>ṣār</i> has a deep a, near \"father\"."
+      "html": "Arabic has \"emphatic\" versions of s, t, d and z. You make the normal consonant while <b>pulling the root of your tongue back toward your throat</b> (and lowering the middle of the tongue). IPA marks this with <span class=\"ipa\">ˤ</span>: ص <span class=\"ipa\">[sˤ]</span>, ط <span class=\"ipa\">[tˤ]</span>.<br><br>The consonant itself only changes a little. The bigger clue is the vowels next to it: they become deeper and darker. سار <i>sār</i> has a bright <span class=\"ipa\">[a]</span>, near \"cat\"; صار <i>ṣār</i> has a dark <span class=\"ipa\">[ɑ]</span>, near \"father\"."
      },
      {
       "t": "feel",
@@ -9763,14 +9829,14 @@
       "items": [
        {
         "w": "صار",
-        "a": "sˤ aː r",
-        "x": "s ʃ",
+        "a": "sˤ ɑː r",
+        "x": "s aː",
         "why": "ص = [sˤ]."
        },
        {
         "w": "طين",
         "a": "tˤ iː n",
-        "x": "t̪ t",
+        "x": "t ʃ",
         "why": "ط = [tˤ]."
        }
       ]
@@ -9810,7 +9876,7 @@
      {
       "t": "text",
       "h": "Emphasis spreads",
-      "html": "The dark colour doesn't stay on one consonant. It spreads across the vowels next to it and often across the whole word: in صغير <i>ṣɣīr</i> even the ī sounds lower. So when you see ص ط ض ظ (and often ق, خ, غ and ر), darken the whole syllable, not just one letter."
+      "html": "The dark colour doesn't stay on one consonant. It spreads across the vowels next to it and often across the whole word: in صغير <i>ṣghīr</i> even the ī sounds lower. So when you see ص ط ض ظ (and often ر), darken the whole syllable, not just one letter."
      },
      {
       "t": "listen",
@@ -9836,7 +9902,7 @@
       "qs": [
        {
         "w": "صغير",
-        "q": "In صغير ṣɣīr, the ī sounds…",
+        "q": "In صغير ṣghīr, the ī sounds…",
         "o": [
          "bright, like \"ee\"",
          "darker and lower, coloured by ṣ"
@@ -9888,14 +9954,14 @@
       "t": "build",
       "items": [
        {
-        "w": "ضار",
-        "a": "dˤ aː r",
-        "x": "d̪ d",
-        "why": "ض = [dˤ]."
+        "w": "ضلّ",
+        "a": "dˤ ɑ l l",
+        "x": "d a",
+        "why": "ض = [dˤ], and it darkens the a."
        },
        {
         "w": "ظريف",
-        "a": "zˤ a r iː f",
+        "a": "zˤ ɑ r iː f",
         "x": "z ð",
         "why": "Levantine ظ = [zˤ]."
        }
@@ -9911,104 +9977,143 @@
     "n": 2
    },
    {
-    "id": "a24",
-    "title": "ث ذ ظ: the Standard th sounds",
+    "id": "a19",
+    "title": "Bright and dark a; the -a / -e ending",
     "kind": "sounds",
     "min": 8,
     "steps": [
      {
       "t": "text",
-      "h": "Three sounds Levantine replaced",
-      "html": "Standard Arabic has three \"th\" sounds: ث <span class=\"ipa\">[θ]</span> as in \"think\", ذ <span class=\"ipa\">[ð]</span> as in \"this\", and ظ <span class=\"ipa\">[ðˤ]</span>, an emphatic version of ð.<br><br>Levantine replaced them in two ways:<ul><li><b>Everyday words</b>: <span class=\"ipa\">[t] [d] [dˤ]</span>. تلاتة <i>tlāte</i> \"three\", دهب <i>dahab</i> \"gold\", ضهر <i>ḍahr</i> \"back\".</li><li><b>Words borrowed from Standard Arabic</b>: <span class=\"ipa\">[s] [z] [zˤ]</span>. ثقافة <i>saʾāfe</i> \"culture\", ذكي <i>zaki</i> \"smart\", ظريف <i>ẓarīf</i> \"nice\".</li></ul>You'll hear the original th sounds in the news, in formal speech and in the Quran, so it's worth knowing all three versions."
+      "h": "Two colours of a",
+      "html": "Arabic a changes colour depending on its neighbours:<ul><li><b>Bright</b>, close to the a of \"cat\": next to most consonants. <i>bāb</i>, <i>jamāl</i>, <i>katab</i>.</li><li><b>Dark</b>, close to the a of \"father\": next to the emphatics ص ض ط ظ you've just learned, and often next to ر. <i>ṣār</i>, <i>ṭayyeb</i>, <i>rās</i>.</li></ul>This app writes bright a as <span class=\"ipa\">[a]</span> and dark a as <span class=\"ipa\">[ɑ]</span>. Many dictionaries write <span class=\"ipa\">[a]</span> for both, because the neighbours tell you which one it is. Letting the consonant colour the vowel is a big part of sounding natural.<br><br>City Levantine ق is only a catch, so it doesn't darken a: قال <i>ʾāl</i> and قلب <i>ʾalb</i> are bright."
      },
      {
-      "t": "cmp",
-      "h": "English has them",
-      "html": "",
-      "rows": [
-       [
-        "think (EN)",
-        "ثَلاثة",
-        "ث = [θ]"
-       ],
-       [
-        "this (EN)",
-        "ذَهَب",
-        "ذ = [ð]"
-       ]
+      "t": "listen",
+      "h": "Bright a",
+      "keys": [
+       "باب",
+       "جمال",
+       "كتب"
       ]
      },
      {
       "t": "listen",
-      "h": "Standard Arabic",
+      "h": "Dark a",
       "keys": [
-       "ثَلاثة",
-       "ذَهَب",
-       "ظُهْر"
+       "صار",
+       "طيب",
+       "راس"
+      ]
+     },
+     {
+      "t": "text",
+      "h": "The feminine ending ة",
+      "html": "Many nouns and adjectives end in ة (tāʾ marbūṭa). Levantine says it as <span class=\"ipa\">[e]</span> after most consonants: مدرسة <i>madrase</i>, كبيرة <i>kbīre</i>, قهوة <i>ʾahwe</i>. But after the consonants made at the back or in the throat (the emphatics, ح ع خ غ ه ء and ق), it stays <span class=\"ipa\">[a]</span>: بيضة <i>bēḍa</i>, منيحة <i>mnīḥa</i>, ساعة <i>sāʿa</i>.<br><br><b>After ر</b> it is <span class=\"ipa\">[a]</span>, as in شجرة <i>shajara</i>, unless the word ends in <i>-īr</i>: then it is <span class=\"ipa\">[e]</span>, as in كبيرة <i>kbīre</i>. (Lebanese speakers raise it even further, toward <span class=\"ipa\">[i]</span>.)"
+     },
+     {
+      "t": "listen",
+      "h": "Ending in -e",
+      "keys": [
+       "مدرسة",
+       "كبيرة",
+       "قهوة",
+       "طاولة"
       ]
      },
      {
       "t": "listen",
-      "h": "Everyday Levantine",
+      "h": "Ending in -a",
       "keys": [
-       "تلاتة",
-       "دهب",
-       "ضهر"
+       "سبعة",
+       "بيضة",
+       "ساعة",
+       "شجرة"
       ]
      },
      {
+      "t": "text",
+      "h": "ة turns into -et before another noun",
+      "html": "When two nouns join to mean \"a … of …\", a hidden t comes out: كاسة <i>kāse</i> \"a glass\", but كاسة ميّ <i>kās<b>et</b> mayy</i> \"a glass of water\". The spelling doesn't change. Before an ordinary adjective nothing happens: the ending stays -a or -e."
+     },
+     {
       "t": "listen",
-      "h": "Learned words",
+      "h": "Alone, then joined",
       "keys": [
-       "ثقافة",
-       "ذكي",
-       "ظريف"
+       "كاسة",
+       "كاسة ميّ"
       ]
      },
      {
       "t": "ruleq",
       "qs": [
        {
-        "p": "Read the transcription. Which word is it?",
-        "q": "<span class=\"ipa\" style=\"font-size:30px\">[tlaːte]</span>",
+        "w": "بيضة",
+        "q": "How does بيضة end?",
         "o": [
-         "تلاتة (Levantine \"three\")",
-         "ثَلاثة (Standard \"three\")"
+         "-e",
+         "-a"
         ],
-        "a": 0,
-        "fw": "تلاتة",
-        "why": "ث → [t] in everyday words."
+        "a": 1,
+        "why": "After the emphatic ض, -a."
        },
        {
-        "w": "ذكي",
+        "w": "كبيرة",
+        "q": "How does كبيرة end?",
+        "o": [
+         "-e",
+         "-a"
+        ],
+        "a": 0,
+        "why": "After -īr the ending is -e. After any other r it is -a, as in shajara."
+       },
+       {
+        "w": "شجرة",
+        "q": "How does شجرة end?",
+        "o": [
+         "-e",
+         "-a"
+        ],
+        "a": 1,
+        "why": "After ر the ending is -a, unless the word ends in -īr."
+       },
+       {
+        "w": "ساعة",
+        "q": "How does ساعة end?",
+        "o": [
+         "-e",
+         "-a"
+        ],
+        "a": 1,
+        "why": "After ع, -a."
+       },
+       {
+        "w": "مدرسة",
         "p": "Listen. Which transcription matches?",
         "q": "Which transcription matches what you hear?",
         "o": [
-         "[zaki]",
-         "[ðaki]",
-         "[daki]"
+         "[ˈmadrase]",
+         "[ˈmadrasa]"
         ],
         "a": 0,
         "oi": true,
-        "why": "A learned word: ذ → [z]."
+        "why": "After s, -e."
        },
        {
-        "w": null,
-        "q": "In everyday Levantine words, ث usually becomes…",
+        "w": "كاسة ميّ",
+        "q": "What do you hear between kās- and mayy?",
         "o": [
-         "[t]",
-         "[f]",
-         "[ʃ]"
+         "-e, with no t",
+         "-et"
         ],
-        "a": 0,
-        "why": ""
+        "a": 1,
+        "why": "Joined to another noun, ة is said -et (or -at)."
        },
        {
         "w": null,
-        "q": "Where will you hear [θ] and [ð]?",
+        "q": "Next to an emphatic consonant, a sounds…",
         "o": [
-         "In everyday Levantine chat",
-         "In news, formal speech and the Quran"
+         "brighter, like \"cat\"",
+         "darker, like \"father\""
         ],
         "a": 1,
         "why": ""
@@ -10019,30 +10124,30 @@
       "t": "build",
       "items": [
        {
-        "w": "تلاتة",
-        "a": "t l aː t e",
-        "x": "θ a",
-        "why": "Levantine: ث → t, and the -e ending."
+        "w": "كبيرة",
+        "a": "k b iː r e",
+        "x": "a i",
+        "why": "-e ending."
        },
        {
-        "w": "ذكي",
-        "a": "z a k i",
-        "x": "ð d",
-        "why": "Learned word: ذ → z."
+        "w": "بيضة",
+        "a": "b eː dˤ ɑ",
+        "x": "e d a",
+        "why": "-a after ض."
        }
       ]
      },
      {
       "t": "speak",
       "keys": [
-       "تلاتة",
-       "دهب",
-       "ذكي"
+       "مدرسة",
+       "بيضة",
+       "قهوة"
       ]
      }
     ],
     "adds": [
-     "r:a24"
+     "r:a19"
     ],
     "unit": "ar-e",
     "n": 3
@@ -10103,8 +10208,8 @@
        {
         "s": "d dˤ",
         "k": [
-         "دار",
-         "ضار"
+         "دلّ",
+         "ضلّ"
         ]
        }
       ]
@@ -10128,9 +10233,9 @@
         "p": "Read the transcription. Which word is it?",
         "q": "<span class=\"ipa\" style=\"font-size:30px\">[ħaːl]</span>",
         "o": [
-         "هال",
-         "حال",
-         "خال"
+         "هال hāl (cardamom)",
+         "حال ḥāl (state)",
+         "خال khāl (maternal uncle)"
         ],
         "a": 1,
         "fw": "حال",
@@ -10140,9 +10245,9 @@
         "p": "Read the transcription. Which word is it?",
         "q": "<span class=\"ipa\" style=\"font-size:30px\">[xaːl]</span>",
         "o": [
-         "هال",
-         "حال",
-         "خال"
+         "هال hāl (cardamom)",
+         "حال ḥāl (state)",
+         "خال khāl (maternal uncle)"
         ],
         "a": 2,
         "fw": "خال",
@@ -10150,10 +10255,10 @@
        },
        {
         "p": "Read the transcription. Which word is it?",
-        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ʕamal]</span>",
+        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ˈʕamal]</span>",
         "o": [
-         "أمل",
-         "عمل"
+         "أمل ʾamal (hope)",
+         "عمل ʿamal (work)"
         ],
         "a": 1,
         "fw": "عمل",
@@ -10161,13 +10266,13 @@
        },
        {
         "p": "Read the transcription. Which word is it?",
-        "q": "<span class=\"ipa\" style=\"font-size:30px\">[dˤaːr]</span>",
+        "q": "<span class=\"ipa\" style=\"font-size:30px\">[dˤɑll]</span>",
         "o": [
-         "دار",
-         "ضار"
+         "دلّ dall (pointed out)",
+         "ضلّ ḍall (kept on)"
         ],
         "a": 1,
-        "fw": "ضار",
+        "fw": "ضلّ",
         "why": "[dˤ] = ض."
        },
        {
@@ -10202,7 +10307,7 @@
        "حال",
        "عمل",
        "صيف",
-       "ضار"
+       "ضلّ"
       ]
      }
     ],
@@ -10218,7 +10323,7 @@
   "id": "ar-w",
   "l": "ar",
   "title": "Words, rules and phrases",
-  "sub": "Doubled consonants, the article, consonant clusters, stress, Standard vs Levantine, and real phrases.",
+  "sub": "Doubled consonants, the article, consonant clusters, stress, real phrases, and a look at Standard Arabic.",
   "lessons": [
    {
     "id": "a12",
@@ -10330,7 +10435,7 @@
      {
       "t": "text",
       "h": "il-, and when the l disappears",
-      "html": "Levantine \"the\" is <b>il-</b> (or l- before a vowel or a consonant cluster). Before letters made with the tongue tip, called <b>sun letters</b> (ت ث د ذ ر ز س ش ص ض ط ظ ل ن, and in Levantine often ج), the l merges into the next consonant, which doubles: الشمس is <i>iš-šams</i>, not \"il-shams\". Before the other letters, the <b>moon letters</b>, the l stays: الباب <i>il-bāb</i>.<br><br>Spelling always shows ال, so you have to apply this yourself."
+      "html": "Levantine \"the\" is <b>il-</b> (just <b>l-</b> after a vowel). If the word starts with two consonants, a helping vowel comes in: الكتاب is <i>li-ktāb</i> \"the book\". Before letters made with the tongue tip, called <b>sun letters</b> (ت ث د ذ ر ز س ش ص ض ط ظ ل ن, and in Levantine often ج), the l merges into the next consonant, which doubles: الشمس is <i>ish-shams</i>, not \"il-shams\". Before the other letters, the <b>moon letters</b>, the l stays: الباب <i>il-bāb</i>.<br><br>Spelling always shows ال, so you have to apply this yourself."
      },
      {
       "t": "listen",
@@ -10366,8 +10471,8 @@
         "w": "الشمس",
         "q": "الشمس is said…",
         "o": [
-         "il-šams",
-         "iš-šams"
+         "il-shams",
+         "ish-shams"
         ],
         "a": 1,
         "why": "ش is a sun letter, so the l merges."
@@ -10411,13 +10516,13 @@
       "items": [
        {
         "w": "الشمس",
-        "a": "i ʃ ʃ a m s",
+        "a": "ɪ ʃ ʃ a m s",
         "x": "l",
         "why": "ش is a sun letter: l becomes ʃ."
        },
        {
         "w": "البيت",
-        "a": "i l b eː t",
+        "a": "ɪ l b eː t",
         "x": "b",
         "why": "ب is a moon letter: l stays."
        }
@@ -10432,41 +10537,38 @@
    },
    {
     "id": "a14",
-    "title": "Rule: consonant clusters and stress",
+    "title": "Rule: consonant clusters",
     "kind": "rule",
     "min": 7,
     "steps": [
      {
       "t": "text",
-      "h": "Clusters",
-      "html": "Levantine often drops short vowels, so words can start with two consonants: كتير <i>ktīr</i>, منيح <i>mnīḥ</i>, صغير <i>ṣɣīr</i>, كبير <i>kbīr</i>. English speakers tend to slip a vowel in (\"kitīr\"), so practise going straight from one consonant to the next."
+      "h": "Two consonants, no vowel between",
+      "html": "Levantine often drops short vowels, so words can start with two consonants: كتير <i>ktīr</i>, منيح <i>mnīḥ</i>, صغير <i>ṣghīr</i>, كبير <i>kbīr</i>, تلاتة <i>tlāte</i>. English speakers tend to slip a vowel in (\"kitīr\"), so practise going straight from one consonant to the next."
      },
      {
       "t": "listen",
       "h": "Clusters",
       "keys": [
        "كتير",
+       "كبير",
+       "كتاب",
        "منيح",
        "صغير",
-       "كبير",
        "تلاتة"
       ]
      },
      {
-      "t": "text",
-      "h": "Where the stress goes",
-      "html": "Count syllables from the end:<ol><li>If the <b>last</b> syllable has a long vowel plus a consonant, or ends in two consonants, stress it: <i>bē-RŪT</i>.</li><li>Otherwise, if the <b>second-to-last</b> has a long vowel or ends in a consonant, stress that: <i>ḥa-BĪ-bi</i>.</li><li>Otherwise stress the <b>third-to-last</b>: <i>MAD-ra-se</i>, <i>MAK-ta-be</i>.</li></ol>"
-     },
-     {
-      "t": "listen",
-      "h": "Stress",
+      "t": "feel",
+      "h": "Close the gap",
+      "html": "Say <i>mnīḥ</i> in slow motion: close your lips for m, hum, and move your tongue straight to n without opening your mouth. Then do <i>ktīr</i>: set your tongue for t while you are still holding the k.",
       "keys": [
-       "بيروت",
-       "كبير",
-       "حبيبي",
-       "مدرسة",
-       "مكتبة"
-      ]
+       "منيح",
+       "كتير"
+      ],
+      "yes": "Good: two consonants, one beat.",
+      "no": "Whisper the two consonants on their own first, k-t, k-t, then add the rest of the word.",
+      "q": "Could you say both consonants without a vowel between them?"
      },
      {
       "t": "shadow",
@@ -10490,36 +10592,39 @@
         "why": "Levantine allows the cluster."
        },
        {
-        "w": "مدرسة",
-        "q": "Where is the stress in مدرسة?",
+        "w": "منيح",
+        "p": "Listen. Which transcription matches?",
+        "q": "Which transcription matches what you hear?",
         "o": [
-         "MAD-ra-se",
-         "mad-RA-se",
-         "mad-ra-SE"
+         "[mniːħ]",
+         "[mɪˈniːħ]"
         ],
         "a": 0,
-        "why": "ra is light (short vowel, no final consonant), so the stress moves back."
+        "oi": true,
+        "why": "m goes straight into n."
        },
        {
-        "w": "بيروت",
-        "q": "Where is the stress in بيروت?",
+        "p": "Read the transcription. Which word is it?",
+        "q": "<span class=\"ipa\" style=\"font-size:30px\">[kbiːr]</span>",
         "o": [
-         "BĒ-rūt",
-         "bē-RŪT"
+         "كتير ktīr (a lot; very)",
+         "كبير kbīr (big)"
         ],
         "a": 1,
-        "why": "A last syllable with a long vowel plus a consonant takes the stress."
+        "fw": "كبير",
+        "why": "k and b, with nothing between them."
        },
        {
-        "w": "حبيبي",
-        "q": "Where is the stress in حبيبي?",
+        "w": "تلاتة",
+        "p": "Listen. Which transcription matches?",
+        "q": "Which transcription matches what you hear?",
         "o": [
-         "ḤA-bī-bi",
-         "ḥa-BĪ-bi",
-         "ḥa-bī-BI"
+         "[ˈtlaːte]",
+         "[tɪˈlaːte]"
         ],
-        "a": 1,
-        "why": "bī has a long vowel, so it takes the stress."
+        "a": 0,
+        "oi": true,
+        "why": "t goes straight into l."
        }
       ]
      },
@@ -10528,7 +10633,7 @@
       "keys": [
        "كتير",
        "منيح",
-       "مدرسة"
+       "تلاتة"
       ]
      },
      {
@@ -10536,9 +10641,15 @@
       "items": [
        {
         "w": "كتير",
-        "a": "k t̪ iː r",
+        "a": "k t iː r",
         "x": "i ə",
         "why": "Levantine drops the first vowel: k-t-ī-r."
+       },
+       {
+        "w": "منيح",
+        "a": "m n iː ħ",
+        "x": "ɪ h",
+        "why": "No vowel between m and n, and a squeezed ḥ at the end."
        }
       ]
      }
@@ -10558,7 +10669,7 @@
      {
       "t": "text",
       "h": "Where the stress goes",
-      "html": "Levantine stress is predictable from the shape of the word. Check from the end:<ol><li>If the <b>last syllable</b> has a long vowel plus a consonant, or ends in two consonants, stress it: جميل <i>ja-<b>MĪL</b></i>, كتاب <i><b>KTĀB</b></i>, مشغول <i>mash-<b>GHŪL</b></i>.</li><li>Otherwise, if the <b>second-to-last</b> syllable is heavy (long vowel, or ends in a consonant), stress it: حبيبي <i>ḥa-<b>BĪ</b>-bi</i>, سيّارة <i>say-<b>YĀ</b>-ra</i>, قهوة <i><b>ʾAH</b>-we</i>.</li><li>Otherwise, stress the <b>third-to-last</b>: مدرسة <i><b>MAD</b>-ra-se</i>, مرحبا <i><b>MAR</b>-ḥa-ba</i>, مكتبة <i><b>MAK</b>-ta-be</i>.</li></ol>English speakers tend to stress the wrong long vowel. Long vowels attract stress, but only in the positions above."
+      "html": "Levantine stress is predictable from the shape of the word. Check from the end:<ol><li>If the <b>last syllable</b> has a long vowel plus a consonant, or ends in two consonants, stress it: جميل <i>ja-<b>MĪL</b></i>, كتاب <i><b>KTĀB</b></i>, مشغول <i>mash-<b>GHŪL</b></i>.</li><li>Otherwise, if the <b>second-to-last</b> syllable is heavy (long vowel, or ends in a consonant), stress it: حبيبي <i>ḥa-<b>BĪ</b>-bi</i>, سيّارة <i>say-<b>YĀ</b>-ra</i>, قهوة <i><b>ʾAH</b>-we</i>.</li><li>Otherwise, stress the <b>third-to-last</b>: مدرسة <i><b>MAD</b>-ra-se</i>, مرحبا <i><b>MAR</b>-ḥa-ba</i>, مكتبة <i><b>MAK</b>-ta-be</i>. If there are only two syllables, stress the first: ولد <i><b>WA</b>-lad</i>.</li></ol>English speakers tend to stress the wrong long vowel. Long vowels attract stress, but only in the positions above."
      },
      {
       "t": "listen",
@@ -10580,11 +10691,12 @@
      },
      {
       "t": "listen",
-      "h": "Rule 3: third-to-last",
+      "h": "Rule 3: third-to-last, or the first of two",
       "keys": [
        "مدرسة",
        "مرحبا",
-       "مكتبة"
+       "مكتبة",
+       "ولد"
       ]
      },
      {
@@ -10625,8 +10737,8 @@
         "p": "Read the transcription. Which word is it?",
         "q": "<span class=\"ipa\" style=\"font-size:30px\">[ˈmaktab]</span>",
         "o": [
-         "مكتب (office)",
-         "كتاب (book)"
+         "مكتب maktab (office)",
+         "كتاب ktāb (book)"
         ],
         "a": 0,
         "fw": "مكتب",
@@ -10675,13 +10787,45 @@
      {
       "t": "text",
       "h": "How words join",
-      "html": "<ul><li><b>il- loses its i after a vowel or a preposition</b>: ب + البيت → بالبيت <i>bil-bēt</i> \"at home\". The i only appears at the start of a phrase.</li><li><b>Helping vowel</b>: Levantine doesn't allow three consonants in a row, even across words. A short <span class=\"ipa\">[i]</span> slips in: بنت كبيرة → <i>bint <b>i</b>kbīre</i> \"a big girl\".</li><li><b>n before b becomes m</b>, just like in Spanish: من بيروت → <i>mim bērūt</i> \"from Beirut\".</li></ul>"
+      "html": "<ul><li><b>il- loses its i after a vowel</b>: حلو اليوم → <i>ḥilu <b>l</b>-yōm</i> \"nice today\", and ب + البيت → بالبيت <i>bil-bēt</i> \"at home\". After a consonant the i stays: صباح الخير → <i>ṣabāḥ <b>il</b>-khēr</i> \"good morning\".</li><li><b>Helping vowel</b>: Levantine doesn't allow three consonants in a row, even across words. A short <span class=\"ipa\">[ɪ]</span> slips in: بنت كبيرة → <i>bint <b>i</b>kbīre</i> \"a big girl\".</li><li><b>n before b becomes m</b>, just like in Spanish: من بيروت → <i>mim bērūt</i> \"from Beirut\".</li></ul>"
+     },
+     {
+      "t": "text",
+      "h": "Helping vowels inside a word",
+      "html": "The same thing happens inside words. Many short words end in two consonants, and Levantine often slips a vowel between them: خبز is <i>kheb<b>e</b>z</i> \"bread\" and شغل is <i>shegh<b>e</b>l</i> \"work\", where Standard Arabic has <i>khubz</i> and <i>shughl</i>.<br><br>Add an ending that starts with a vowel and the helper is no longer needed, so it goes: اسم <i>es<b>e</b>m</i> \"name\" → اسمي <i>ismi</i> \"my name\".<br><br>Not every word does this. بنت is usually just <i>bint</i>, and some speakers say <i>khebz</i> and <i>shughl</i> without the helper."
      },
      {
       "t": "listen",
-      "h": "Linking in action",
+      "h": "Helper in, helper out",
+      "keys": [
+       "خبز",
+       "اسم",
+       "اسمي",
+       "شغل",
+       "شغلي"
+      ],
+      "note": "When the helper goes, the first vowel changes a little too: sheghel, but shughli."
+     },
+     {
+      "t": "listen",
+      "h": "The i of il- drops after a vowel",
       "keys": [
        "بالبيت",
+       "الطقس حلو اليوم"
+      ]
+     },
+     {
+      "t": "listen",
+      "h": "The i of il- stays after a consonant",
+      "keys": [
+       "صباح الخير",
+       "وين الحمّام؟"
+      ]
+     },
+     {
+      "t": "listen",
+      "h": "Helping vowel, and n before b",
+      "keys": [
        "بنت كبيرة",
        "من بيروت"
       ]
@@ -10694,7 +10838,7 @@
         "q": "What do you hear between بنت and كبيرة?",
         "o": [
          "Nothing",
-         "A short helping vowel [i]"
+         "A short helping vowel [ɪ]"
         ],
         "a": 1,
         "why": "Three consonants n-t-k would meet."
@@ -10703,8 +10847,8 @@
         "w": "من بيروت",
         "q": "How is من pronounced here?",
         "o": [
-         "[min]",
-         "[mim]"
+         "[mɪn]",
+         "[mɪm]"
         ],
         "a": 1,
         "why": "n → m before b."
@@ -10717,7 +10861,37 @@
          "bil-bēt"
         ],
         "a": 1,
-        "why": "The i of il- drops after a vowel."
+        "why": "bi- ends in a vowel, so il- loses its i."
+       },
+       {
+        "w": "اسم",
+        "q": "How many syllables do you hear in اسم?",
+        "o": [
+         "One: ism",
+         "Two: e-sem"
+        ],
+        "a": 1,
+        "why": "A helping vowel splits s and m."
+       },
+       {
+        "w": "شغلي",
+        "q": "Why is there no helping vowel in shughli?",
+        "o": [
+         "The ending -i already gives l a vowel",
+         "gh can never take one"
+        ],
+        "a": 0,
+        "why": "Only two consonants meet in the middle, so no helper is needed."
+       },
+       {
+        "w": "وين الحمّام؟",
+        "q": "Why does il- keep its i here?",
+        "o": [
+         "It comes after a consonant",
+         "It is a question"
+        ],
+        "a": 0,
+        "why": "wēn ends in n, a consonant: wēn il-ḥammām."
        }
       ]
      },
@@ -10737,126 +10911,158 @@
     "n": 5
    },
    {
-    "id": "a15",
-    "title": "Rule: Levantine vs Standard Arabic",
+    "id": "a28",
+    "title": "Talking to a man or a woman",
     "kind": "rule",
-    "min": 7,
+    "min": 9,
     "steps": [
      {
       "t": "text",
-      "h": "Same words, different sounds",
-      "html": "Books, news and signs use Modern Standard Arabic (MSA). People in Damascus, Beirut, Amman and Jerusalem speak Levantine, which changes some sounds in regular ways:<ul><li>ق [q] → <b>[ʔ]</b></li><li>ث [θ] → <b>[t]</b> (or [s] in learned words)</li><li>ذ [ð] → <b>[d]</b> (or [z])</li><li>ظ [ðˤ] → <b>[zˤ]</b> or [dˤ]</li><li>ج [dʒ] → <b>[ʒ]</b> in Syria and Lebanon</li><li>ay → <b>ē</b>, aw → <b>ō</b></li><li>final -a → often <b>-e</b></li></ul>Below, each pair is the MSA recording first, then the Levantine one."
+      "h": "\"You\" depends on who you're talking to",
+      "html": "Arabic has a different \"you\" for a man and a woman, and it shows up in almost every phrase. Two patterns cover most of it:<ol><li><b>-ak to a man, -ik to a woman.</b> The ending means \"you\" or \"your\": كيفَك <i>kīf<b>ak</b></i>, كيفِك <i>kīf<b>ik</b></i> \"how are you?\"</li><li><b>Add -a or -e for a woman.</b> Words that describe the person take the feminine ending from the lesson on ة: <i>taʿbān</i> → <i>taʿbān<b>e</b></i> \"tired\", <i>rāyeḥ</i> → <i>rāyḥ<b>a</b></i> \"going\".</li></ol>Normal spelling writes كيفك for both, so you choose by who is in front of you."
      },
      {
       "t": "listen",
-      "h": "MSA → Levantine",
+      "h": "You",
       "keys": [
-       "قَلْب",
-       "قلب",
-       "ثَلاثة",
-       "تلاتة",
-       "ذَهَب",
-       "دهب",
-       "ظُهْر",
-       "ضهر",
-       "جَمِيل",
-       "جميل",
-       "عَيْن",
-       "عين",
-       "صَيْف",
-       "صيف",
-       "ضَوْء",
-       "ضو"
+       "إنتَ",
+       "إنتِ"
+      ],
+      "note": "Listen to the last vowel. In a quick phrase the a of inta can sound closer to e, but inti always ends in a clear i."
+     },
+     {
+      "t": "listen",
+      "h": "-ak to a man, -ik to a woman",
+      "keys": [
+       "كيفك",
+       "كيفِك؟",
+       "شو اسمك؟",
+       "شو اسمِك؟",
+       "شو بدّك؟",
+       "شو بدِّك؟",
+       "عن إذنك.",
+       "عن إذنِك."
       ]
      },
      {
-      "t": "shadow",
-      "ids": [
-       "ar10a",
-       "ar10b",
-       "ar10c"
+      "t": "listen",
+      "h": "Add -a or -e for a woman",
+      "keys": [
+       "إنت تعبان؟",
+       "إنتِ تعبانة؟",
+       "وين رايح؟",
+       "وين رايحة؟"
+      ],
+      "note": "rāyeḥ loses its short e when the ending is added: rāyeḥ, rāyḥa."
+     },
+     {
+      "t": "listen",
+      "h": "Commands and requests add -i",
+      "keys": [
+       "تفضّل.",
+       "تفضّلي.",
+       "لو سمحت",
+       "لو سمحتي"
       ]
+     },
+     {
+      "t": "feel",
+      "h": "Say both",
+      "html": "Pick a man and a woman you know. Ask each one <i>kīfak?</i> or <i>kīfik?</i>, then <i>shū ismak?</i> or <i>shū ismik?</i> Make the last vowel clear: open a for him, short i for her.",
+      "keys": [
+       "كيفك",
+       "كيفِك؟"
+      ],
+      "yes": "That one vowel is all that changes.",
+      "no": "Say only the endings first: ak, ik, ak, ik. Then put them back on the word.",
+      "q": "Could you hear yourself switch between -ak and -ik?"
      },
      {
       "t": "ruleq",
       "qs": [
        {
+        "w": "كيفِك؟",
+        "q": "Who is being asked?",
+        "o": [
+         "a man",
+         "a woman"
+        ],
+        "a": 1,
+        "why": "-ik is for a woman."
+       },
+       {
+        "w": "شو اسمك؟",
+        "q": "Who is being asked?",
+        "o": [
+         "a man",
+         "a woman"
+        ],
+        "a": 0,
+        "why": "-ak is for a man."
+       },
+       {
+        "w": "وين رايحة؟",
+        "q": "Who is being asked?",
+        "o": [
+         "a man",
+         "a woman"
+        ],
+        "a": 1,
+        "why": "rāyḥa has the feminine ending."
+       },
+       {
+        "w": "تفضّل.",
+        "q": "Who is being spoken to?",
+        "o": [
+         "a man",
+         "a woman"
+        ],
+        "a": 0,
+        "why": "To a woman it would be tfaḍḍali."
+       },
+       {
+        "w": "من وين إنتِ؟",
+        "q": "Who is being asked?",
+        "o": [
+         "a man",
+         "a woman"
+        ],
+        "a": 1,
+        "why": "inti ends in -i."
+       },
+       {
+        "w": "شو بدِّك؟",
+        "q": "Who is being asked?",
+        "o": [
+         "a man",
+         "a woman"
+        ],
+        "a": 1,
+        "why": "biddik, with -ik."
+       },
+       {
         "w": null,
-        "q": "MSA ثلاثة θalāθa (\"three\") in Levantine is…",
+        "q": "You want to ask a woman if she is tired. You say…",
         "o": [
-         "θalāθa",
-         "tlāte",
-         "salāse"
+         "inta taʿbān?",
+         "inti taʿbāne?"
         ],
         "a": 1,
-        "why": "ث → t, the vowels shorten, and final -a → -e."
-       },
-       {
-        "w": "قلب",
-        "q": "This Levantine قلب starts with…",
-        "o": [
-         "[q]",
-         "[ʔ]",
-         "[k]"
-        ],
-        "a": 1,
-        "why": "ق → ʔ."
-       },
-       {
-        "w": "جميل",
-        "q": "In Damascus or Beirut, the ج in جميل is…",
-        "o": [
-         "[dʒ], like \"jam\"",
-         "[ʒ], like \"measure\"",
-         "[ɡ]"
-        ],
-        "a": 1,
-        "why": "Egyptian uses [ɡ]; MSA and Jordan use [dʒ]."
-       },
-       {
-        "w": "عين",
-        "q": "MSA ʿayn becomes Levantine…",
-        "o": [
-         "ʿēn",
-         "ʿīn",
-         "ʿān"
-        ],
-        "a": 0,
-        "why": "ay → ē."
-       },
-       {
-        "w": "دهب",
-        "q": "MSA ذهب ðahab becomes…",
-        "o": [
-         "dahab",
-         "zahab",
-         "θahab"
-        ],
-        "a": 0,
-        "why": "In everyday words ذ → d."
+        "why": "Both words change."
        }
       ]
      },
      {
-      "t": "cmp",
-      "h": "Standard Arabic's th sounds",
-      "html": "Standard Arabic keeps two sounds English has. Levantine usually replaces them with t/s and d/z.",
-      "rows": [
-       [
-        "think (EN)",
-        "ثَلاثة",
-        "ث = [θ]"
-       ],
-       [
-        "this (EN)",
-        "ذَهَب",
-        "ذ = [ð]"
-       ]
+      "t": "speak",
+      "keys": [
+       "كيفك",
+       "كيفِك؟",
+       "وين رايحة؟"
       ]
      }
     ],
     "adds": [
-     "r:ar10"
+     "r:a28"
     ],
     "unit": "ar-w",
     "n": 6
@@ -10870,7 +11076,7 @@
      {
       "t": "text",
       "h": "Questions by intonation",
-      "html": "Unlike Mandarin, Levantine (like English) can turn a statement into a yes/no question just with <b>rising intonation</b>: إنت تعبان. \"You're tired.\" vs إنت تعبان؟ \"Are you tired?\"<br><br>Question-word questions (شو \"what\", وين \"where\", كيف \"how\") usually fall at the end, as in English."
+      "html": "Unlike Mandarin, Levantine (like English) can turn a statement into a yes/no question just with <b>rising intonation</b>: <i>inta taʿbān.</i> \"You're tired.\" vs <i>inta taʿbān?</i> \"Are you tired?\"<br><br>Question-word questions (شو <i>shū</i> \"what\", وين <i>wēn</i> \"where\", كيف <i>kīf</i> \"how\") usually fall at the end, as in English."
      },
      {
       "t": "listen",
@@ -10883,7 +11089,7 @@
      {
       "t": "text",
       "h": "Greetings come in pairs",
-      "html": "Many greetings have a fixed reply. صباح الخير \"morning of goodness\" is answered with صباح النور \"morning of light\". Shadow these until they come out smoothly: play, and speak along at the same time."
+      "html": "Many greetings have a fixed reply. صباح الخير <i>ṣabāḥ il-khēr</i> \"morning of goodness\" is answered with صباح النور <i>ṣabāḥ in-nūr</i> \"morning of light\". Shadow these until they come out smoothly: play, and speak along at the same time."
      },
      {
       "t": "listen",
@@ -10957,7 +11163,7 @@
      {
       "t": "text",
       "h": "Rhythm",
-      "html": "Unlike Spanish, Levantine rhythm is closer to English: stressed syllables stand out and unstressed short vowels are quick (or drop out altogether). Long vowels keep their full length even when unstressed.<br><br>Shadow each phrase below: play it, then play it again and speak along at the same time, matching the rhythm and the throat sounds."
+      "html": "Unlike Spanish, Levantine rhythm is closer to English: stressed syllables stand out and unstressed short vowels are quick (or drop out altogether). Long vowels keep their full length even when unstressed, at least in Damascus. Palestinian and Lebanese speakers usually shorten them.<br><br>You'll meet two ways to say \"how\": <i>kīf</i> in كيفك <i>kīfak</i>, and <i>kēf</i> in كيف حالك؟ <i>kēf ḥālak?</i> below. Both are common; it depends on the region.<br><br>Shadow each phrase below: play it, then play it again and speak along at the same time, matching the rhythm and the throat sounds.<br><br>One surprise: the l in <i>Allah</i> is dark, like an emphatic, so <i>inshalla</i> has dark a's: <span class=\"ipa\">[ɪnˈʃɑllɑ]</span>. After an i it stays light: <i>il-ḥamdilla</i>."
      },
      {
       "t": "listen",
@@ -11034,15 +11240,306 @@
     "n": 8
    },
    {
+    "id": "a30",
+    "title": "What changes from place to place",
+    "kind": "rule",
+    "min": 7,
+    "steps": [
+     {
+      "t": "text",
+      "h": "One language, many accents",
+      "html": "People from Damascus, Beirut, Jerusalem and Amman understand each other easily. The recordings in this course are mostly by a Syrian speaker. These are the differences you'll notice most:<ul><li><b>Long ā in Lebanon</b> moves toward <span class=\"ipa\">[ɛː]</span>, the vowel of \"bed\" held long, unless a dark consonant is next to it. <i>kamān</i> \"also\" sounds close to <i>kamēn</i>.</li><li><b>Stressed short i and u</b> blur into one \"uh\" sound in Lebanon and Syria: <i>bint</i> sounds like \"bənt\". Jordanians and Palestinians usually keep them apart.</li><li><b>Final ā</b> becomes e in Damascus and Beirut: <i>shita</i> \"winter; rain\" is <i>shite</i>.</li><li><b>ج</b> is <span class=\"ipa\">[ʒ]</span> in Damascus, Beirut and Jerusalem, and <span class=\"ipa\">[dʒ]</span>, like \"jam\", in Amman and Aleppo.</li><li><b>ق</b> is a catch in the cities, and <span class=\"ipa\">[ɡ]</span> in much of Jordan and among Bedouin.</li></ul>Pick the accent of the people you talk to most, and copy them."
+     },
+     {
+      "t": "listen",
+      "h": "Yasmine, from Lebanon",
+      "keys": [
+       "جمال",
+       "كاتب",
+       "كلب",
+       "قلب"
+      ],
+      "note": "",
+      "v": "yasmine"
+     },
+     {
+      "t": "listen",
+      "h": "Ghaidā', from Syria",
+      "keys": [
+       "جمال",
+       "كاتب",
+       "كلب",
+       "قلب"
+      ],
+      "note": "",
+      "v": "ghaida"
+     },
+     {
+      "t": "listen",
+      "h": "Samir, from Jordan",
+      "keys": [
+       "جمال",
+       "كاتب",
+       "كلب",
+       "قلب"
+      ],
+      "note": "All three are reading single words carefully, so they sound closer to each other here than they would in a real conversation.",
+      "v": "samir"
+     },
+     {
+      "t": "ruleq",
+      "qs": [
+       {
+        "w": null,
+        "q": "Someone says kamēn instead of kamān. They are probably from…",
+        "o": [
+         "Lebanon",
+         "Jordan"
+        ],
+        "a": 0,
+        "why": "Lebanese speakers raise long ā."
+       },
+       {
+        "w": null,
+        "q": "You hear [dʒ], as in \"jam\", for ج. The speaker could be from…",
+        "o": [
+         "Amman",
+         "Beirut"
+        ],
+        "a": 0,
+        "why": "Beirut, Damascus and Jerusalem have [ʒ]."
+       },
+       {
+        "w": null,
+        "q": "You hear gāl for \"he said\". This is typical of…",
+        "o": [
+         "Beirut",
+         "Bedouin speech and much of Jordan"
+        ],
+        "a": 1,
+        "why": "In the cities it is ʾāl."
+       },
+       {
+        "w": null,
+        "q": "\"Bənt\" for bint is…",
+        "o": [
+         "a mistake",
+         "normal in Syria and Lebanon"
+        ],
+        "a": 1,
+        "why": "Stressed short i and u blur there."
+       }
+      ]
+     }
+    ],
+    "adds": [
+     "r:a30"
+    ],
+    "unit": "ar-w",
+    "n": 9
+   },
+   {
+    "id": "a15",
+    "title": "Standard Arabic, for signs and news",
+    "kind": "rule",
+    "min": 9,
+    "steps": [
+     {
+      "t": "text",
+      "h": "An optional extra",
+      "html": "You don't need this lesson to talk to people. Books, news and signs use Modern Standard Arabic (MSA). People in Damascus, Beirut, Amman and Jerusalem speak Levantine, which changes some sounds in regular ways:<ul><li>ق [q] → <b>[ʔ]</b></li><li>ث [θ] → <b>[t]</b> (or [s] in learned words)</li><li>ذ [ð] → <b>[d]</b> (or [z])</li><li>ظ [ðˤ] → <b>[dˤ]</b> (or [zˤ])</li><li>ج [dʒ] → <b>[ʒ]</b> in Damascus, Beirut and Jerusalem (Amman and Aleppo keep [dʒ])</li><li>ay → <b>ē</b>, aw → <b>ō</b> (but ضو \"light\" keeps its glide: <i>ḍaww</i>)</li><li>final -a → often <b>-e</b></li></ul>"
+     },
+     {
+      "t": "listen",
+      "h": "MSA first, then Levantine",
+      "keys": [
+       "قَلْب",
+       "قلب",
+       "ثَلاثة",
+       "تلاتة",
+       "ذَهَب",
+       "دهب",
+       "جَمِيل",
+       "جميل",
+       "عَيْن",
+       "عين",
+       "صَيْف",
+       "صيف",
+       "ضَوْء",
+       "ضو"
+      ]
+     },
+     {
+      "t": "text",
+      "h": "Three sounds Levantine replaced",
+      "html": "Standard Arabic has three \"th\" sounds: ث <span class=\"ipa\">[θ]</span> as in \"think\", ذ <span class=\"ipa\">[ð]</span> as in \"this\", and ظ <span class=\"ipa\">[ðˤ]</span>, an emphatic version of ð.<br><br>Levantine replaced them in two ways:<ul><li><b>Everyday words</b>: <span class=\"ipa\">[t] [d] [dˤ]</span>. تلاتة <i>tlāte</i> \"three\", دهب <i>dahab</i> \"gold\", ضهر <i>ḍuhr</i> \"noon\".</li><li><b>Words borrowed from Standard Arabic</b>: <span class=\"ipa\">[s] [z] [zˤ]</span>. ثقافة <i>saqāfe</i> \"culture\", ذكي <i>zaki</i> \"smart\", ظريف <i>ẓarīf</i> \"nice\".</li></ul>Borrowed words often keep the deep ق too: it's <i>saqāfe</i>, not <i>saʾāfe</i>.<br><br>You'll hear the original th sounds in the news, in formal speech and in the Quran, so it's worth knowing all three versions."
+     },
+     {
+      "t": "cmp",
+      "h": "English has them",
+      "html": "",
+      "rows": [
+       [
+        "think (EN)",
+        "ثَلاثة",
+        "ث = [θ]"
+       ],
+       [
+        "this (EN)",
+        "ذَهَب",
+        "ذ = [ð]"
+       ]
+      ]
+     },
+     {
+      "t": "listen",
+      "h": "Standard Arabic",
+      "keys": [
+       "ثَلاثة",
+       "ذَهَب",
+       "ظُهْر"
+      ]
+     },
+     {
+      "t": "listen",
+      "h": "Everyday Levantine",
+      "keys": [
+       "تلاتة",
+       "دهب",
+       "ضُهر"
+      ]
+     },
+     {
+      "t": "listen",
+      "h": "Learned words",
+      "keys": [
+       "ثقافة",
+       "ذكي",
+       "ظريف"
+      ]
+     },
+     {
+      "t": "shadow",
+      "ids": [
+       "ar10a",
+       "ar10b",
+       "ar10c"
+      ]
+     },
+     {
+      "t": "ruleq",
+      "qs": [
+       {
+        "p": "Read the transcription. Which word is it?",
+        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ˈtlaːte]</span>",
+        "o": [
+         "تلاتة (Levantine \"three\")",
+         "ثَلاثة (Standard \"three\")"
+        ],
+        "a": 0,
+        "fw": "تلاتة",
+        "why": "ث → [t] in everyday words."
+       },
+       {
+        "w": "ذكي",
+        "p": "Listen. Which transcription matches?",
+        "q": "Which transcription matches what you hear?",
+        "o": [
+         "[ˈzaki]",
+         "[ˈðaki]",
+         "[ˈdaki]"
+        ],
+        "a": 0,
+        "oi": true,
+        "why": "A learned word: ذ → [z]."
+       },
+       {
+        "w": "جميل",
+        "q": "In Damascus or Beirut, the ج in جميل is…",
+        "o": [
+         "[dʒ], like \"jam\"",
+         "[ʒ], like \"measure\"",
+         "[ɡ]"
+        ],
+        "a": 1,
+        "why": "Egyptian uses [ɡ]; Standard Arabic and Amman use [dʒ]."
+       },
+       {
+        "w": "عين",
+        "q": "MSA ʿayn becomes Levantine…",
+        "o": [
+         "ʿēn",
+         "ʿīn",
+         "ʿān"
+        ],
+        "a": 0,
+        "why": "ay → ē."
+       },
+       {
+        "w": "دهب",
+        "q": "MSA dhahab \"gold\" becomes…",
+        "o": [
+         "dahab",
+         "zahab",
+         "thahab"
+        ],
+        "a": 0,
+        "why": "In everyday words ذ → d."
+       },
+       {
+        "w": null,
+        "q": "Where will you hear [θ] and [ð]?",
+        "o": [
+         "In everyday Levantine chat",
+         "In news, formal speech and the Quran"
+        ],
+        "a": 1,
+        "why": ""
+       }
+      ]
+     },
+     {
+      "t": "build",
+      "items": [
+       {
+        "w": "تلاتة",
+        "a": "t l aː t e",
+        "x": "θ a",
+        "why": "Levantine: ث → t, and the -e ending."
+       },
+       {
+        "w": "ذكي",
+        "a": "z a k i",
+        "x": "ð d",
+        "why": "Learned word: ذ → z."
+       }
+      ]
+     },
+     {
+      "t": "speak",
+      "keys": [
+       "تلاتة",
+       "دهب",
+       "ذكي"
+      ]
+     }
+    ],
+    "adds": [
+     "r:ar10"
+    ],
+    "unit": "ar-w",
+    "n": 10
+   },
+   {
     "id": "a17",
     "title": "Arabic checkpoint",
     "kind": "review",
-    "min": 10,
+    "min": 14,
     "steps": [
      {
       "t": "text",
       "h": "Putting it together",
-      "html": "Mixed review of the Arabic sounds and contrasts."
+      "html": "Mixed review of the sounds, the word pairs and the rules."
      },
      {
       "t": "quiz",
@@ -11056,23 +11553,33 @@
        "ems",
        "emt",
        "emd",
-       "emz"
+       "emz",
+       "r",
+       "x",
+       "gh",
+       "va",
+       "vi",
+       "vu",
+       "ve",
+       "vo"
       ],
-      "n": 8
+      "n": 12
      },
      {
       "t": "pairs",
       "ids": [
        "ar-h",
        "ar-hx",
+       "ar-hain",
        "ar-emph",
        "ar-kq",
        "ar-ain",
        "ar-xg",
        "ar-len",
+       "ar-vey",
        "ar-gem"
       ],
-      "n": 10
+      "n": 14
      },
      {
       "t": "shadow",
@@ -11098,10 +11605,10 @@
       "qs": [
        {
         "p": "Read the transcription. Which word is it?",
-        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ħabiːbi]</span>",
+        "q": "<span class=\"ipa\" style=\"font-size:30px\">[ħaˈbiːbi]</span>",
         "o": [
-         "حبيبي",
-         "هبيبي"
+         "حبيبي ḥabībi (my dear)",
+         "حليب ḥalīb (milk)"
         ],
         "a": 0,
         "fw": "حبيبي",
@@ -11111,8 +11618,8 @@
         "p": "Read the transcription. Which word is it?",
         "q": "<span class=\"ipa\" style=\"font-size:30px\">[ʕeːn]</span>",
         "o": [
-         "عين",
-         "أين"
+         "عين ʿēn (eye)",
+         "وين wēn (where)"
         ],
         "a": 0,
         "fw": "عين",
@@ -11123,9 +11630,9 @@
         "p": "Listen. Which transcription matches?",
         "q": "Which transcription matches what you hear?",
         "o": [
-         "[sˤabaːħ]",
-         "[sabaːh]",
-         "[sˤabaːx]"
+         "[sˤɑˈbɑːħ]",
+         "[saˈbaːh]",
+         "[sˤɑˈbɑːx]"
         ],
         "a": 0,
         "oi": true,
@@ -11136,9 +11643,9 @@
         "p": "Listen. Which transcription matches?",
         "q": "Which transcription matches what you hear?",
         "o": [
-         "[xalasˤ]",
-         "[ħalas]",
-         "[kalas]"
+         "[ˈxɑlɑsˤ]",
+         "[ˈħalas]",
+         "[ˈkalas]"
         ],
         "a": 0,
         "oi": true,
@@ -11147,11 +11654,86 @@
       ]
      },
      {
+      "t": "ruleq",
+      "qs": [
+       {
+        "w": "الشمس",
+        "q": "Why is it ish-shams and not il-shams?",
+        "o": [
+         "sh is a sun letter, so the l merges into it",
+         "The word starts with a vowel"
+        ],
+        "a": 0,
+        "why": "Sun letters are made with the front of the tongue."
+       },
+       {
+        "w": "الباب",
+        "q": "الباب is said…",
+        "o": [
+         "il-bāb",
+         "ib-bāb"
+        ],
+        "a": 0,
+        "why": "b is a moon letter, so the l stays."
+       },
+       {
+        "w": "مشغول",
+        "q": "Where is the stress in مشغول?",
+        "o": [
+         "MASH-ghūl",
+         "mash-GHŪL"
+        ],
+        "a": 1,
+        "why": "The last syllable has a long vowel plus a consonant."
+       },
+       {
+        "w": "مكتبة",
+        "q": "Where is the stress in مكتبة?",
+        "o": [
+         "MAK-ta-be",
+         "mak-TA-be"
+        ],
+        "a": 0,
+        "why": "ta is light, so the stress moves back."
+       },
+       {
+        "w": "شجرة",
+        "q": "How does شجرة end?",
+        "o": [
+         "-e",
+         "-a"
+        ],
+        "a": 1,
+        "why": "After r the ending is -a, unless the word ends in -īr."
+       },
+       {
+        "w": "بنت كبيرة",
+        "q": "What slips in between bint and kbīre?",
+        "o": [
+         "Nothing",
+         "A short helping vowel"
+        ],
+        "a": 1,
+        "why": "Three consonants would meet."
+       },
+       {
+        "w": "وين رايحة؟",
+        "q": "Who is being asked?",
+        "o": [
+         "a man",
+         "a woman"
+        ],
+        "a": 1,
+        "why": "rāyḥa has the feminine ending."
+       }
+      ]
+     },
+     {
       "t": "build",
       "items": [
        {
         "w": "صباح",
-        "a": "sˤ a b aː ħ",
+        "a": "sˤ ɑ b ɑː ħ",
         "x": "s h x",
         "why": "Emphatic s, long a, final ħ."
        },
@@ -11166,7 +11748,7 @@
     ],
     "adds": [],
     "unit": "ar-w",
-    "n": 9
+    "n": 11
    }
   ]
  }

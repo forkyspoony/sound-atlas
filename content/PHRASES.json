@@ -193,8 +193,8 @@
   "l": "ar",
   "lesson": "ar6",
   "w": "صباح الخير",
-  "r": "ṣabāḥ il-xēr",
-  "ipa": "sˤɑˈbɑːħ ilˈxeːr",
+  "r": "ṣabāḥ il-khēr",
+  "ipa": "sˤɑˈbɑːħ ɪlˈxeːr",
   "g": "Good morning",
   "note": "The emphatic ṣ darkens both a's in ṣabāḥ."
  },
@@ -204,7 +204,7 @@
   "lesson": "ar6",
   "w": "الطقس حلو اليوم",
   "r": "iṭ-ṭaʾs ḥilu l-yōm",
-  "ipa": "itˤˈtˤɑʔs ˈħilu lˈjoːm",
+  "ipa": "ɪtˤˈtˤɑʔs ˈħɪlu lˈjoːm",
   "g": "The weather is nice today",
   "note": "ṭ darkens the vowel after it; ق is a glottal stop."
  },
@@ -213,9 +213,9 @@
   "l": "ar",
   "lesson": "ar8",
   "w": "شو بدّك؟",
-  "r": "šū biddak",
-  "ipa": "ʃuː ˈbiddak",
-  "g": "What do you want?",
+  "r": "shū biddak",
+  "ipa": "ʃuː ˈbɪddak",
+  "g": "What do you want? (to a man)",
   "note": "Hold the dd a beat longer."
  },
  {
@@ -234,7 +234,7 @@
   "lesson": "ar9",
   "w": "صباح النور",
   "r": "ṣabāḥ in-nūr",
-  "ipa": "sˤɑˈbɑːħ inˈnuːr",
+  "ipa": "sˤɑˈbɑːħ ɪnˈnuːr",
   "g": "Good morning (reply)",
   "note": "ن is a sun letter, so il- becomes in-nūr."
  },
@@ -243,8 +243,8 @@
   "l": "ar",
   "lesson": "ar9",
   "w": "الدنيا شوب",
-  "r": "id-dinya šōb",
-  "ipa": "idˈdinja ʃoːb",
+  "r": "id-dinya shōb",
+  "ipa": "ɪdˈdɪnja ʃoːb",
   "g": "It's hot (lit. the world is hot)",
   "note": "د is a sun letter: id-dinya, not il-dinya."
  },
@@ -253,8 +253,8 @@
   "l": "ar",
   "lesson": "ar10",
   "w": "شو اسمك؟",
-  "r": "šū ismak",
-  "ipa": "ʃuː ˈismak",
+  "r": "shū ismak",
+  "ipa": "ʃuː ˈɪsmak",
   "g": "What's your name? (to a man)",
   "note": "شو is Levantine for MSA ماذا."
  },
@@ -263,8 +263,8 @@
   "l": "ar",
   "lesson": "ar10",
   "w": "هلّق مش فاضي",
-  "r": "hallaʾ miš fāḍi",
-  "ipa": "ˈhallaʔ miʃ ˈfaːdˤi",
+  "r": "hallaʾ mish fāḍi",
+  "ipa": "ˈhallaʔ mɪʃ ˈfɑːdˤi",
   "g": "I'm busy right now",
   "note": "ق at the end of hallaʾ is a glottal stop."
  },
@@ -273,7 +273,7 @@
   "l": "ar",
   "lesson": "ar10",
   "w": "قدّيش حقّه؟",
-  "r": "ʾaddēš ḥaʾʾo",
+  "r": "ʾaddēsh ḥaʾʾo",
   "ipa": "ʔadˈdeːʃ ˈħaʔʔo",
   "g": "How much is it?",
   "note": "Both ق's are glottal stops, and the doubled one is held."
@@ -294,7 +294,7 @@
   "lesson": "ar11",
   "w": "بدّي كاسة مي",
   "r": "biddi kāset mayy",
-  "ipa": "ˈbiddi ˈkaːset majj",
+  "ipa": "ˈbɪddi ˈkaːset majj",
   "g": "I want a glass of water",
   "note": "Stress falls on the long vowel in kāset."
  },
@@ -438,7 +438,7 @@
   "id": "arx1",
   "l": "ar",
   "w": "كيفك اليوم؟",
-  "ipa": "ˈkiːfak ilˈjoːm",
+  "ipa": "ˈkiːfak ɪlˈjoːm",
   "g": "How are you today? (to a man)",
   "r": "kīfak il-yōm",
   "note": "Two long vowels: ī in kīfak and ō in yōm."
@@ -447,7 +447,7 @@
   "id": "arx2",
   "l": "ar",
   "w": "من وين إنت؟",
-  "ipa": "min weːn ˈʔinta",
+  "ipa": "mɪn weːn ˈʔɪnta",
   "g": "Where are you from? (to a man)",
   "r": "min wēn inta",
   "note": "wēn has a pure long [eː], not the glide of English \"wane\"."
@@ -465,9 +465,9 @@
   "id": "arx4",
   "l": "ar",
   "w": "شكراً كتير.",
-  "ipa": "ˈʃukran ktiːr",
+  "ipa": "ˈʃʊkran ktiːr",
   "g": "Thanks a lot.",
-  "r": "šukran ktīr",
+  "r": "shukran ktīr",
   "note": "ktīr starts with two consonants and no vowel between them."
  },
  {
@@ -483,7 +483,7 @@
   "id": "arx6",
   "l": "ar",
   "w": "وين الحمّام؟",
-  "ipa": "weːn ilħamˈmaːm",
+  "ipa": "weːn ɪlħamˈmaːm",
   "g": "Where is the bathroom?",
   "r": "wēn il-ḥammām",
   "note": "Doubled mm, then a long ā that takes the stress."
@@ -492,7 +492,7 @@
   "id": "arx7",
   "l": "ar",
   "w": "عن إذنك.",
-  "ipa": "ʕan ˈʔiznak",
+  "ipa": "ʕan ˈʔɪznak",
   "g": "Excuse me (to a man).",
   "r": "ʿan iznak",
   "note": "ذ is said as [z] here; the phrase opens with ʿ."
@@ -503,8 +503,8 @@
   "w": "خلّيني شوف.",
   "ipa": "xalˈliːni ʃuːf",
   "g": "Let me see.",
-  "r": "xallīni šūf",
-  "note": "x is the back-of-throat [x]; hold the doubled ll."
+  "r": "khallīni shūf",
+  "note": "kh is the back-of-throat [x]; hold the doubled ll."
  },
  {
   "id": "es4d",
@@ -606,7 +606,7 @@
   "l": "ar",
   "lesson": "ar8",
   "w": "بحبّك كتير.",
-  "ipa": "baˈħibbak ktiːr",
+  "ipa": "baˈħɪbbak ktiːr",
   "g": "I love you very much (to a man).",
   "r": "baḥibbak ktīr",
   "note": "Hold the bb a beat longer; ktīr starts with two consonants."
@@ -616,27 +616,27 @@
   "l": "ar",
   "lesson": "ar8",
   "w": "كلّ شي تمام.",
-  "ipa": "kill ʃi taˈmaːm",
+  "ipa": "kɪll ʃi taˈmaːm",
   "g": "Everything is fine.",
-  "r": "kill ši tamām",
-  "note": "Hold the ll of kill before moving on to š."
+  "r": "kill shi tamām",
+  "note": "Hold the ll of kill before moving on to sh."
  },
  {
   "id": "ar9c",
   "l": "ar",
   "lesson": "ar9",
   "w": "وين الشنطة؟",
-  "ipa": "weːn iʃˈʃantˤɑ",
+  "ipa": "weːn ɪʃˈʃɑntˤɑ",
   "g": "Where is the bag?",
-  "r": "wēn iš-šanṭa",
-  "note": "ش is a sun letter: iš-šanṭa, not il-šanṭa. ṭ darkens the last a."
+  "r": "wēn ish-shanṭa",
+  "note": "ش is a sun letter: ish-shanṭa, not il-shanṭa. ṭ darkens the last a."
  },
  {
   "id": "ar9d",
   "l": "ar",
   "lesson": "ar9",
   "w": "السلام عليكم.",
-  "ipa": "issaˈlaːmu ʕaˈlajkum",
+  "ipa": "ɪssaˈlaːmu ʕaˈlajkʊm",
   "g": "Peace be upon you (a greeting).",
   "r": "is-salāmu ʿalaykum",
   "note": "س is a sun letter: is-salām, not il-salām. In relaxed speech ʿalaykum often becomes ʿalēkum."
@@ -646,7 +646,7 @@
   "l": "ar",
   "lesson": "ar11",
   "w": "بتحكي إنكليزي؟",
-  "ipa": "ˈbtiħki ʔinɡˈliːzi",
+  "ipa": "ˈbtɪħki ʔɪnɡˈliːzi",
   "g": "Do you speak English?",
   "r": "btiḥki inglīzi",
   "note": "btiḥki starts with two consonants, bt, with no vowel between them."

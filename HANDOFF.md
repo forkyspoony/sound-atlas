@@ -29,7 +29,7 @@ target languages:
 |---|---|---|---|
 | `es` | Spanish | Latin American Spanish | 23 |
 | `zh` | Mandarin | Mainland Mandarin (Beijing standard) | 24 |
-| `ar` | Arabic | Levantine Arabic (Syria, Lebanon, Jordan, Palestine) | 27 |
+| `ar` | Arabic | Levantine Arabic (Syria, Lebanon, Jordan, Palestine) | 29 |
 
 **Who it's for.** The owner (a native English speaker learning all three languages) uses it
 to learn to produce each language's sounds correctly. One friend uses it too. It is
@@ -40,9 +40,9 @@ personal-scale: no accounts beyond optional Google sign-in, and no analytics.
 | Hash | Tab | What it does |
 |---|---|---|
 | `#today` | Today | Daily spaced-repetition review. New items per day (default 4) plus items that are due. |
-| `#lessons` | Lessons | 74 guided lessons, one course at a time. A lesson is made of steps (types listed below). |
+| `#lessons` | Lessons | 76 guided lessons, one course at a time. A lesson is made of steps (types listed below). |
 | `#learn` | Sounds | A card for each of 40 sounds. Each card has a mouth diagram, how-to steps, examples with audio, and **Diagram / Animation / MRI** tabs (Seeing Speech videos; if a video fails to load the diagram is shown instead). A **weak spots** table at the top lists, per sound, how well you know the symbol, hear it and say it. |
-| `#pairs` | Pairs | Minimal-pair listening drills (20 sets), plus an **adaptive drill** that leans toward the contrasts and words you miss most. |
+| `#pairs` | Pairs | Minimal-pair listening drills (26 sets), plus an **adaptive drill** that leans toward the contrasts and words you miss most. |
 | `#speak` | Speak | Record yourself and compare with a native speaker: word pitch compare, phrase shadowing, and a **vowel coach** that does live formant analysis on the mic. Added 2026-11-09: **Tone coach** (Mandarin, live pitch line over the target tone), **Puff meter** (Mandarin and Spanish, measures the puff of air after p/t/k) and **Trill check** (Spanish, counts tongue flicks in r/rr). Recordings of each word are kept on the device so earlier tries can be replayed. |
 | `#vowels` | Vowels | Interactive vowel chart with side panel and MRI video. |
 | `#tones` | Tones | Mandarin only. Tone contours and tone drills. |
@@ -85,8 +85,8 @@ Cross-cutting features:
 ## 2. Current status
 
 ### Working (deployed and checked on the live site)
-- All 12 views. All 74 lessons and a full review session in each course ran without errors
-  in a headless regression test (2026-11-08).
+- All 12 views and a full review session in each course ran without errors in a headless
+  regression test (2026-11-08). All 76 lessons ran without errors on 2026-12-25 (local copy).
 - SRS review, including the "📖 Revisit" button that jumps from a review card to the lesson
   that taught it.
 - Google sign-in and Firestore sync on the web, plus the manual progress-code transfer.
@@ -487,6 +487,11 @@ signal to measure).
   `cleanPitch` was written for single syllables and throws away the second syllable when the
   pitch leaps between them; two-syllable work must use `tpClean`. Pitch still jumps an
   octave on some creaky third tones, which is why no per-syllable verdict is given.
+- **Arabic audit finished (2026-12-25):** see `notes/arabic-course-audit.md` for findings, spelling
+  conventions, recordings and what is still open (E8, F3). The course is Levantine-focused; Standard
+  Arabic is one optional lesson (a15). New lessons a28, a29, a30; new pair set `ar-vey`; clips in
+  `audio/p_ar1.mp3` and `p_ar2.mp3`. `lst(h,keys,note,v)` takes an optional speaker such as
+  `"yasmine"`. `#lesson/<id>` links open a lesson directly.
 - **Mandarin audit finished (2026-11-22):** last optional items D9, C3, F8 (see
   `notes/mandarin-course-audit.md`). Clips in `audio/p_g4_zh.mp3` (来 闹, Alina) and `audio/p_g4_en.mp3`
   (pizza, rung, now: ElevenLabs Bella `hpp4J3VqNfWAUOO0d1Us`, an American voice; older English clips
@@ -629,6 +634,11 @@ sound-atlas/
 ```
 
 ### Map of `index.html` (approximate line numbers)
+
+The numbers in the table are out of date (the file has grown to about 5,700 lines); use them for the
+order of things. Checked on 2026-12-25: `AUDIO` 777, `TERMS` 825, `PAIRS` 1663, `LW` 1745, `UNITS` 2183,
+`LESSON_ALIAS` 3246, `openLesson` 3711, `VIEWS` 4011, `AUDIO_V` 4408, `PHRASES` 4490.
+
 | Lines | What |
 |---|---|
 | 1–498 | `<head>`, CSS (variables in `:root`), and all view markup (`#v-<view>` sections, `#nav`) |
@@ -667,10 +677,10 @@ important ones:
 | File | What |
 |---|---|
 | `S.json` | 40 sounds: `id, sym, name, desc, cat, place[], langs[], st (new/tricky/familiar), anchor, how[], ex[], note, rel[]` |
-| `UNITS.json` | 11 units → 74 lessons → steps (`unit` is reduced to its id) |
-| `LW.json` | 371-word lexicon `{l, w, ipa, g (gloss), r (romanization)}` used by lessons |
-| `PAIRS.json` | 20 minimal-pair sets |
-| `PHRASES.json` | 31 shadowing phrases |
+| `UNITS.json` | 11 units → 76 lessons → steps (`unit` is reduced to its id) |
+| `LW.json` | 532-word lexicon `{l, w, ipa, g (gloss), r (romanization)}` used by lessons |
+| `PAIRS.json` | 26 minimal-pair sets |
+| `PHRASES.json` | 70 shadowing phrases |
 | `TERMS.json` | 37 glossary terms (tooltips) |
 | `AR_LETTERS.json`, `READ_GROUPS.json`, `READ_WORDS.json` | Read Arabic data |
 | `TONES.json`, `TONESETS.json`, `TPAIRS.json` | Mandarin tone data |

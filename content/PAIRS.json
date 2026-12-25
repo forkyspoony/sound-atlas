@@ -1302,14 +1302,14 @@
     {
      "l": "ar",
      "w": "هرم",
-     "ipa": "haram",
+     "ipa": "ˈharam",
      "g": "pyramid",
      "r": "haram"
     },
     {
      "l": "ar",
      "w": "حرم",
-     "ipa": "ħaram",
+     "ipa": "ˈħaram",
      "g": "sanctuary",
      "r": "ḥaram"
     }
@@ -1346,16 +1346,32 @@
     {
      "l": "ar",
      "w": "حمل",
-     "ipa": "ħamal",
-     "g": "lamb",
+     "ipa": "ˈħamal",
+     "g": "he carried",
      "r": "ḥamal"
     },
     {
      "l": "ar",
      "w": "عمل",
-     "ipa": "ʕamal",
+     "ipa": "ˈʕamal",
      "g": "work",
      "r": "ʿamal"
+    }
+   ],
+   [
+    {
+     "l": "ar",
+     "w": "حدّ",
+     "ipa": "ħadd",
+     "g": "limit; border",
+     "r": "ḥadd"
+    },
+    {
+     "l": "ar",
+     "w": "عدّ",
+     "ipa": "ʕadd",
+     "g": "he counted",
+     "r": "ʿadd"
     }
    ]
   ]
@@ -1383,7 +1399,39 @@
      "w": "خال",
      "ipa": "xaːl",
      "g": "maternal uncle",
-     "r": "xāl"
+     "r": "khāl"
+    }
+   ],
+   [
+    {
+     "l": "ar",
+     "w": "حيط",
+     "ipa": "ħeːtˤ",
+     "g": "wall",
+     "r": "ḥēṭ"
+    },
+    {
+     "l": "ar",
+     "w": "خيط",
+     "ipa": "xeːtˤ",
+     "g": "thread",
+     "r": "khēṭ"
+    }
+   ],
+   [
+    {
+     "l": "ar",
+     "w": "نحل",
+     "ipa": "naħl",
+     "g": "bees",
+     "r": "naḥl"
+    },
+    {
+     "l": "ar",
+     "w": "نخل",
+     "ipa": "naxl",
+     "g": "palm trees",
+     "r": "nakhl"
     }
    ]
   ]
@@ -1410,7 +1458,7 @@
     {
      "l": "ar",
      "w": "طاب",
-     "ipa": "tˤaːb",
+     "ipa": "tˤɑːb",
      "g": "became pleasant",
      "r": "ṭāb"
     }
@@ -1442,7 +1490,7 @@
     {
      "l": "ar",
      "w": "صدّ",
-     "ipa": "sˤadd",
+     "ipa": "sˤɑdd",
      "g": "pushed back",
      "r": "ṣadd"
     }
@@ -1458,7 +1506,7 @@
     {
      "l": "ar",
      "w": "ضلّ",
-     "ipa": "dˤall",
+     "ipa": "dˤɑll",
      "g": "kept on",
      "r": "ḍall"
     }
@@ -1490,7 +1538,7 @@
     {
      "l": "ar",
      "w": "صار",
-     "ipa": "sˤaːr",
+     "ipa": "sˤɑːr",
      "g": "it became",
      "r": "ṣār"
     }
@@ -1499,7 +1547,7 @@
     {
      "l": "ar",
      "w": "تين",
-     "ipa": "t̪iːn",
+     "ipa": "tiːn",
      "g": "figs",
      "r": "tīn"
     },
@@ -1515,14 +1563,14 @@
     {
      "l": "ar",
      "w": "دار",
-     "ipa": "d̪aːr",
+     "ipa": "daːr",
      "g": "house",
      "r": "dār"
     },
     {
      "l": "ar",
      "w": "ضار",
-     "ipa": "dˤaːr",
+     "ipa": "dˤɑːr",
      "g": "harmful",
      "r": "ḍār"
     }
@@ -1534,8 +1582,7 @@
   "l": "ar",
   "label": "k vs ق [ʔ]",
   "ids": [
-   "gs",
-   "q"
+   "gs"
   ],
   "tip": "In Levantine, ق is usually a glottal stop. كلب has a k; قلب starts with a catch in the throat and no k at all.",
   "pairs": [
@@ -1554,6 +1601,38 @@
      "g": "heart",
      "r": "ʾalb"
     }
+   ],
+   [
+    {
+     "l": "ar",
+     "w": "كاس",
+     "ipa": "kaːs",
+     "g": "glass; cup",
+     "r": "kās"
+    },
+    {
+     "l": "ar",
+     "w": "قاس",
+     "ipa": "ʔaːs",
+     "g": "he measured",
+     "r": "ʾās"
+    }
+   ],
+   [
+    {
+     "l": "ar",
+     "w": "شكّ",
+     "ipa": "ʃakk",
+     "g": "he doubted",
+     "r": "shakk"
+    },
+    {
+     "l": "ar",
+     "w": "شقّ",
+     "ipa": "ʃaʔʔ",
+     "g": "he tore",
+     "r": "shaʾʾ"
+    }
    ]
   ]
  },
@@ -1571,14 +1650,14 @@
     {
      "l": "ar",
      "w": "ألم",
-     "ipa": "ʔalam",
+     "ipa": "ˈʔalam",
      "g": "pain",
      "r": "ʾalam"
     },
     {
      "l": "ar",
      "w": "علم",
-     "ipa": "ʕalam",
+     "ipa": "ˈʕalam",
      "g": "flag",
      "r": "ʿalam"
     }
@@ -1587,16 +1666,32 @@
     {
      "l": "ar",
      "w": "أمل",
-     "ipa": "ʔamal",
+     "ipa": "ˈʔamal",
      "g": "hope",
      "r": "ʾamal"
     },
     {
      "l": "ar",
      "w": "عمل",
-     "ipa": "ʕamal",
+     "ipa": "ˈʕamal",
      "g": "work",
      "r": "ʿamal"
+    }
+   ],
+   [
+    {
+     "l": "ar",
+     "w": "سأل",
+     "ipa": "ˈsaʔal",
+     "g": "he asked",
+     "r": "saʾal"
+    },
+    {
+     "l": "ar",
+     "w": "سعل",
+     "ipa": "ˈsaʕal",
+     "g": "he coughed",
+     "r": "saʿal"
     }
    ]
   ]
@@ -1615,14 +1710,14 @@
     {
      "l": "ar",
      "w": "خيمة",
-     "ipa": "xeːme",
+     "ipa": "ˈxeːme",
      "g": "tent",
      "r": "khēme"
     },
     {
      "l": "ar",
      "w": "غيمة",
-     "ipa": "ɣeːme",
+     "ipa": "ˈɣeːme",
      "g": "cloud",
      "r": "ghēme"
     }
@@ -1631,16 +1726,32 @@
     {
      "l": "ar",
      "w": "خالي",
-     "ipa": "xaːli",
+     "ipa": "ˈxaːli",
      "g": "empty",
-     "r": "xāli"
+     "r": "khāli"
     },
     {
      "l": "ar",
      "w": "غالي",
-     "ipa": "ɣaːli",
+     "ipa": "ˈɣaːli",
      "g": "expensive",
      "r": "ghāli"
+    }
+   ],
+   [
+    {
+     "l": "ar",
+     "w": "خير",
+     "ipa": "xeːr",
+     "g": "good; goodness",
+     "r": "khēr"
+    },
+    {
+     "l": "ar",
+     "w": "غير",
+     "ipa": "ɣeːr",
+     "g": "other; except",
+     "r": "ghēr"
     }
    ]
   ]
@@ -1762,31 +1873,15 @@
    [
     {
      "l": "ar",
-     "w": "عمل",
-     "ipa": "ʕamal",
-     "g": "work",
-     "r": "ʿamal"
-    },
-    {
-     "l": "ar",
-     "w": "عامل",
-     "ipa": "ʕaːmel",
-     "g": "worker",
-     "r": "ʿāmel"
-    }
-   ],
-   [
-    {
-     "l": "ar",
      "w": "جمل",
-     "ipa": "ʒamal",
+     "ipa": "ˈʒamal",
      "g": "camel",
      "r": "jamal"
     },
     {
      "l": "ar",
      "w": "جمال",
-     "ipa": "ʒamaːl",
+     "ipa": "ʒaˈmaːl",
      "g": "beauty",
      "r": "jamāl"
     }
@@ -1794,17 +1889,33 @@
    [
     {
      "l": "ar",
-     "w": "كتب",
-     "ipa": "katab",
-     "g": "he wrote",
-     "r": "katab"
+     "w": "مطر",
+     "ipa": "ˈmɑtˤɑr",
+     "g": "rain",
+     "r": "maṭar"
     },
     {
      "l": "ar",
-     "w": "كاتب",
-     "ipa": "kaːteb",
-     "g": "writer",
-     "r": "kāteb"
+     "w": "مطار",
+     "ipa": "mɑˈtˤɑːr",
+     "g": "airport",
+     "r": "maṭār"
+    }
+   ],
+   [
+    {
+     "l": "ar",
+     "w": "من",
+     "ipa": "mɪn",
+     "g": "from",
+     "r": "min"
+    },
+    {
+     "l": "ar",
+     "w": "مين",
+     "ipa": "miːn",
+     "g": "who",
+     "r": "mīn"
     }
    ]
   ]
@@ -1820,14 +1931,14 @@
     {
      "l": "ar",
      "w": "مرة",
-     "ipa": "mara",
+     "ipa": "ˈmara",
      "g": "woman",
      "r": "mara"
     },
     {
      "l": "ar",
      "w": "مرّة",
-     "ipa": "marra",
+     "ipa": "ˈmarra",
      "g": "once",
      "r": "marra"
     }
@@ -1836,14 +1947,14 @@
     {
      "l": "ar",
      "w": "علم",
-     "ipa": "ʕalam",
+     "ipa": "ˈʕalam",
      "g": "flag",
      "r": "ʿalam"
     },
     {
      "l": "ar",
      "w": "علّم",
-     "ipa": "ʕallam",
+     "ipa": "ˈʕallam",
      "g": "he taught",
      "r": "ʿallam"
     }
@@ -1852,16 +1963,73 @@
     {
      "l": "ar",
      "w": "حمام",
-     "ipa": "ħamaːm",
+     "ipa": "ħaˈmaːm",
      "g": "pigeons",
      "r": "ḥamām"
     },
     {
      "l": "ar",
      "w": "حمّام",
-     "ipa": "ħammaːm",
+     "ipa": "ħamˈmaːm",
      "g": "bathroom",
      "r": "ḥammām"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "ar-vey",
+  "l": "ar",
+  "label": "ē vs ī, ō vs ū",
+  "ids": [],
+  "tip": "Same letters, different vowels: ي can be ē or ī, and و can be ō or ū. For ē and ō the mouth is a little more open. Normal spelling writes both the same; the small marks here are only to help you.",
+  "pairs": [
+   [
+    {
+     "l": "ar",
+     "w": "دَين",
+     "ipa": "deːn",
+     "g": "debt",
+     "r": "dēn"
+    },
+    {
+     "l": "ar",
+     "w": "دِين",
+     "ipa": "diːn",
+     "g": "religion",
+     "r": "dīn"
+    }
+   ],
+   [
+    {
+     "l": "ar",
+     "w": "جَيب",
+     "ipa": "ʒeːb",
+     "g": "pocket",
+     "r": "jēb"
+    },
+    {
+     "l": "ar",
+     "w": "جِيب",
+     "ipa": "ʒiːb",
+     "g": "bring! (to a man)",
+     "r": "jīb"
+    }
+   ],
+   [
+    {
+     "l": "ar",
+     "w": "دَور",
+     "ipa": "doːr",
+     "g": "turn; role",
+     "r": "dōr"
+    },
+    {
+     "l": "ar",
+     "w": "دُور",
+     "ipa": "duːr",
+     "g": "turn around! (to a man)",
+     "r": "dūr"
     }
    ]
   ]
