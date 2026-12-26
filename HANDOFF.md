@@ -161,6 +161,17 @@ owner what comes next.
 | L9 | Your words reach the phone through Google sign-in sync (`takeShuru`) | Sync, Today | 2026-11-21 |
 | L10 | "From your reading" on sound cards: your Shuru words with that sound (`mineCardHTML`) | Sounds | 2026-11-21 |
 
+**Mango Languages (2026-12-26):** `tools/mango-sound-atlas.user.js` is a Tampermonkey script for the
+owner's Levantine Arabic course on Mango. Hovering over an Arabic word shows its IPA; each symbol
+links to `#sound/<id>` or, for sounds with no card, `#lesson/<id>`. Things to know:
+- The lesson runs in an iframe on the same site, so the script must keep running in frames.
+- IPA comes from Sound Atlas words first (`LEX`, a copy of the Arabic words here on 2026-12-26), then
+  Mango's own spelling from its hover bubble ("SabaaH"), then the vowelled Arabic by rule. Mango says
+  its spelling follows Damascus pronunciation. "≈" marks a guess where vowels are not written.
+- If an Arabic sound id or lesson id changes here, change `SOUND` there too. Raise `@version` with
+  every edit, or Tampermonkey will not update the owner's copy.
+- The box opens below the word because Mango's bubble opens above it.
+
 The owner said (2026-11-21) not to pursue other Shuru ideas (Shuru words in Transcribe or
 lessons, Migaku two-way, Arabic in the bridge). **Still to check with the owner:** whether
 Your words questions feel useful, and whether device TTS for those words is good enough.
